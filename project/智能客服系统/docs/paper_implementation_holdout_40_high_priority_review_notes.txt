@@ -1,0 +1,355 @@
+IMPLEMENTATION HOLDOUT HIGH-PRIORITY REVIEW NOTES
+================================================
+
+Scope: data/eval/paper_implementation_eval_dataset.holdout_40_review_high.jsonl
+
++----------------------+--------+
+| Item                 | Count  |
++----------------------+--------+
+| High-priority rows   | 20     |
++----------------------+--------+
+
+Rule of thumb:
+  - 如果只是 hard/noisy 样本但 candidate 和 model 一致，通常优先接受 candidate。
+  - 如果只在 snippet_presence 上分歧，重点判断“是否必须把片段当作 gold 要求”。
+  - 如果 status 分歧且目标缺失，通常优先人工确认 no_paper vs no_implementation 的口径。
+
+[01] paper_impl_holdout_021
++----------------------+--------------------------------------------------------------+
+| Query                | lora 那篇 code 在哪                                              |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/lora/index.html                                         |
+| Candidate Code       | labml_nn/lora/__init__.py                                    |
+| Candidate ZH Doc     | docs/zh/lora/index.html                                      |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | LoRA 噪声代码                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[02] paper_impl_holdout_022
++----------------------+--------------------------------------------------------------+
+| Query                | ddpm 那篇有木有中文讲解                                               |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/diffusion/ddpm/index.html                               |
+| Candidate Code       | labml_nn/diffusion/ddpm/__init__.py                          |
+| Candidate ZH Doc     | docs/zh/diffusion/ddpm/index.html                            |
+| Candidate PDF        | 2006.11239.pdf                                               |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | DDPM 噪声中文讲解                                                  |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[03] paper_impl_holdout_023
++----------------------+--------------------------------------------------------------+
+| Query                | gat 那篇 annotated doc 在哪                                      |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/graphs/gat/index.html                                   |
+| Candidate Code       | labml_nn/graphs/gat/__init__.py                              |
+| Candidate ZH Doc     | docs/zh/graphs/gat/index.html                                |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | GAT 英文文档                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[04] paper_impl_holdout_024
++----------------------+--------------------------------------------------------------+
+| Query                | vit 那篇源码路径发我                                                 |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/transformers/vit/index.html                             |
+| Candidate Code       | labml_nn/transformers/vit/__init__.py                        |
+| Candidate ZH Doc     | docs/zh/transformers/vit/index.html                          |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | ViT 缩写源码                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[05] paper_impl_holdout_025
++----------------------+--------------------------------------------------------------+
+| Query                | transformer 那篇 implementation 给我                             |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/transformers/mha.html                                   |
+| Candidate Code       | labml_nn/transformers/mha.py                                 |
+| Candidate ZH Doc     | docs/zh/transformers/mha.html                                |
+| Candidate PDF        | 1706.03762.pdf                                               |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | Transformer 英文实现                                             |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[06] paper_impl_holdout_026
++----------------------+--------------------------------------------------------------+
+| Query                | bert 那篇现成实现说明在哪                                              |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/transformers/mlm/index.html                             |
+| Candidate Code       | labml_nn/transformers/mlm/__init__.py                        |
+| Candidate ZH Doc     | docs/zh/transformers/mlm/index.html                          |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | BERT 缩写实现                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[07] paper_impl_holdout_027
++----------------------+--------------------------------------------------------------+
+| Query                | ppo 那篇 code + doc 给我                                         |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/rl/ppo/index.html                                       |
+| Candidate Code       | labml_nn/rl/ppo/__init__.py                                  |
+| Candidate ZH Doc     | docs/zh/rl/ppo/index.html                                    |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | PPO 混合请求                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[08] paper_impl_holdout_028
++----------------------+--------------------------------------------------------------+
+| Query                | LoRA 的 zh 讲解和入口代码                                            |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/lora/index.html                                         |
+| Candidate Code       | labml_nn/lora/__init__.py                                    |
+| Candidate ZH Doc     | docs/zh/lora/index.html                                      |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | LoRA 英文缩写中文讲解                                                |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[09] paper_impl_holdout_029
++----------------------+--------------------------------------------------------------+
+| Query                | 这篇论文有没有实现？                                                   |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Doc        | -                                                            |
+| Candidate Code       | -                                                            |
+| Candidate ZH Doc     | -                                                            |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | False                                                        |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标实现查询                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[10] paper_impl_holdout_030
++----------------------+--------------------------------------------------------------+
+| Query                | 源码在哪？                                                        |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Doc        | -                                                            |
+| Candidate Code       | -                                                            |
+| Candidate ZH Doc     | -                                                            |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | False                                                        |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标源码查询                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[11] paper_impl_holdout_031
++----------------------+--------------------------------------------------------------+
+| Query                | 中文讲解给我一下                                                     |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Doc        | -                                                            |
+| Candidate Code       | -                                                            |
+| Candidate ZH Doc     | -                                                            |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | False                                                        |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标中文讲解                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[12] paper_impl_holdout_032
++----------------------+--------------------------------------------------------------+
+| Query                | 给我本地实现说明                                                     |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Doc        | -                                                            |
+| Candidate Code       | -                                                            |
+| Candidate ZH Doc     | -                                                            |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | False                                                        |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标实现说明                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[13] paper_impl_holdout_033
++----------------------+--------------------------------------------------------------+
+| Query                | 实现入口发我                                                       |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Doc        | -                                                            |
+| Candidate Code       | -                                                            |
+| Candidate ZH Doc     | -                                                            |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | False                                                        |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标实现入口                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[14] paper_impl_holdout_034
++----------------------+--------------------------------------------------------------+
+| Query                | 有没有 annotated doc                                            |
+| Focus                | ['status']                                                   |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_implementation                                            |
+| Candidate Doc        | -                                                            |
+| Candidate Code       | -                                                            |
+| Candidate ZH Doc     | -                                                            |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | False                                                        |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标 annotated doc                                           |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点确认这类无目标请求应标 no_paper 还是 no_implementation。
+
+[15] paper_impl_holdout_035
++----------------------+--------------------------------------------------------------+
+| Query                | 不用讲怎么复现，我只想知道它的源码在哪                                          |
+| Focus                | ['snippet_presence']                                         |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/lora/index.html                                         |
+| Candidate Code       | labml_nn/lora/__init__.py                                    |
+| Candidate ZH Doc     | docs/zh/lora/index.html                                      |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | manual_judgment                                              |
+| Notes                | 复现词干扰实现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点判断实现导航是否必须强制给 snippet，还是只给路径也算通过。
+
+[16] paper_impl_holdout_036
++----------------------+--------------------------------------------------------------+
+| Query                | 不是要下载，我只是想看 DDPM 这篇的代码入口                                     |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/diffusion/ddpm/index.html                               |
+| Candidate Code       | labml_nn/diffusion/ddpm/__init__.py                          |
+| Candidate ZH Doc     | docs/zh/diffusion/ddpm/index.html                            |
+| Candidate PDF        | 2006.11239.pdf                                               |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 下载词干扰实现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[17] paper_impl_holdout_037
++----------------------+--------------------------------------------------------------+
+| Query                | 别给我摘要，直接说 GAT 的实现文档在哪                                        |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/graphs/gat/index.html                                   |
+| Candidate Code       | labml_nn/graphs/gat/__init__.py                              |
+| Candidate ZH Doc     | docs/zh/graphs/gat/index.html                                |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 摘要词干扰实现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[18] paper_impl_holdout_038
++----------------------+--------------------------------------------------------------+
+| Query                | 不是问它做什么，我就想看 ViT 有没有中文讲解                                     |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/transformers/vit/index.html                             |
+| Candidate Code       | labml_nn/transformers/vit/__init__.py                        |
+| Candidate ZH Doc     | docs/zh/transformers/vit/index.html                          |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 摘要词干扰中文讲解                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。
+
+[19] paper_impl_holdout_039
++----------------------+--------------------------------------------------------------+
+| Query                | 不用给我运行命令，我只看实现说明和源码                                          |
+| Focus                | ['snippet_presence']                                         |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/transformers/mha.html                                   |
+| Candidate Code       | labml_nn/transformers/mha.py                                 |
+| Candidate ZH Doc     | docs/zh/transformers/mha.html                                |
+| Candidate PDF        | 1706.03762.pdf                                               |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 0                                                            |
+| Suggested decision   | manual_judgment                                              |
+| Notes                | 复现词干扰源码                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点判断实现导航是否必须强制给 snippet，还是只给路径也算通过。
+
+[20] paper_impl_holdout_040
++----------------------+--------------------------------------------------------------+
+| Query                | 别导出引用，给我 BERT 的 annotated implementation                     |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Doc        | docs/transformers/mlm/index.html                             |
+| Candidate Code       | labml_nn/transformers/mlm/__init__.py                        |
+| Candidate ZH Doc     | docs/zh/transformers/mlm/index.html                          |
+| Candidate PDF        | -                                                            |
+| Candidate Snippets   | True                                                         |
+| Model Snippet Count  | 5                                                            |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 引用词干扰实现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点核对路径、中文讲解和 snippet 要求。

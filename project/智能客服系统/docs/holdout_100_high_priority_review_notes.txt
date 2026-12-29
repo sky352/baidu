@@ -1,0 +1,300 @@
+HOLDOUT_100 HIGH-PRIORITY REVIEW NOTES
+======================================
+
+Scope:
+  data/eval/paper_intent_eval_dataset.holdout_100_review_high.jsonl
+
+Purpose:
+  Help reviewers quickly decide whether to:
+  1. accept candidate labels
+  2. accept model prediction
+  3. manually revise gold labels
+
+
++----------------------+--------+
+| Item                 | Count  |
++----------------------+--------+
+| High-priority rows   | 23     |
+| Lean candidate       | 21     |
+| Lean model           | 1      |
+| Manual judgment      | 1      |
++----------------------+--------+
+
+Rule of thumb:
+  - Prefer candidate when the user goal is semantically clear and the model is
+    obviously distracted by overlap / noise / shorthand.
+  - Prefer model when the user's final action is more specific than the
+    candidate's route design.
+  - Use manual judgment when the disagreement is mainly about label policy
+    (for example, whether shorthand titles count as explicit targets).
+
+
+[01] paper_holdout_089
++----------------------+--------------------------------------------------------------+
+| Query                | 不用给我源码，先说说这篇方法在干什么                         |
+| Focus                | primary_intent                                               |
+| Candidate            | primary=paper_qa                                             |
+| Model                | primary=paper_implementation                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_qa                                             |
+| Notes                | 用户显式否定“源码”，主目标是解释方法，不是找实现。          |
++----------------------+--------------------------------------------------------------+
+
+[02] paper_holdout_090
++----------------------+--------------------------------------------------------------+
+| Query                | 不是要下载，我只是想看第一篇的引用格式                       |
+| Focus                | primary_intent, intent_set                                   |
+| Candidate            | primary=paper_search, intents=[paper_search,citation_export] |
+| Model                | primary=citation_export, intents=[citation_export]           |
+| Suggested decision   | lean_model                                                   |
+| Suggested gold       | primary=citation_export                                      |
+| Notes                | 用户最终动作是“看引用格式”；“第一篇”依赖历史结果，不代表新检索。|
++----------------------+--------------------------------------------------------------+
+
+[03] paper_holdout_091
++----------------------+--------------------------------------------------------------+
+| Query                | 别总结，我要的是它和以前工作差在哪                           |
+| Focus                | primary_intent, intent_set, agent_schedule                   |
+| Candidate            | paper_qa                                                     |
+| Model                | paper_search                                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_qa, intents=[paper_qa]                         |
+| Notes                | 用户明确否定摘要，问题是比较型问答。                         |
++----------------------+--------------------------------------------------------------+
+
+[04] paper_holdout_096
++----------------------+--------------------------------------------------------------+
+| Query                | 不是问这篇在讲啥，我只想确认有没有中文讲解                   |
+| Focus                | intent_set, agent_schedule                                   |
+| Candidate            | [paper_implementation]                                       |
+| Model                | [paper_implementation,paper_summary]                         |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | intents=[paper_implementation]                               |
+| Notes                | “不是问这篇在讲啥”已明确排除摘要意图。                       |
++----------------------+--------------------------------------------------------------+
+
+[05] paper_holdout_053
++----------------------+--------------------------------------------------------------+
+| Query                | 帮我讲一下                                                   |
+| Focus                | primary_intent, intent_set, agent_schedule                   |
+| Candidate            | paper_summary + clarify=true                                 |
+| Model                | paper_search + clarify=true                                  |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_summary, clarify=true                          |
+| Notes                | 动作语义更接近摘要/讲解，请求缺目标，应追问。                |
++----------------------+--------------------------------------------------------------+
+
+[06] paper_holdout_054
++----------------------+--------------------------------------------------------------+
+| Query                | 先概括一下吧                                                 |
+| Focus                | clarification                                                |
+| Candidate            | paper_summary + clarify=true                                 |
+| Model                | paper_summary + clarify=false                                |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | clarify=true                                                 |
+| Notes                | 意图明确为摘要，但缺目标论文。                               |
++----------------------+--------------------------------------------------------------+
+
+[07] paper_holdout_055
++----------------------+--------------------------------------------------------------+
+| Query                | 它为什么强                                                   |
+| Focus                | agent_schedule, clarification                                |
+| Candidate            | paper_qa + clarify=true                                      |
+| Model                | paper_qa + clarify=false                                     |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_qa, clarify=true                               |
+| Notes                | 问题类型明确，但没有上下文支撑“它”是谁。                    |
++----------------------+--------------------------------------------------------------+
+
+[08] paper_holdout_056
++----------------------+--------------------------------------------------------------+
+| Query                | 方法细节说一下                                               |
+| Focus                | agent_schedule, clarification                                |
+| Candidate            | paper_qa + clarify=true                                      |
+| Model                | paper_qa + clarify=false                                     |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_qa, clarify=true                               |
+| Notes                | 明显是问答，但目标论文缺失。                                 |
++----------------------+--------------------------------------------------------------+
+
+[09] paper_holdout_057
++----------------------+--------------------------------------------------------------+
+| Query                | 有没有复现                                                   |
+| Focus                | agent_schedule, clarification                                |
+| Candidate            | paper_implementation + clarify=true                          |
+| Model                | paper_implementation + clarify=false                         |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_implementation, clarify=true                   |
+| Notes                | 用户要找实现/复现，但没有目标论文。                          |
++----------------------+--------------------------------------------------------------+
+
+[10] paper_holdout_059
++----------------------+--------------------------------------------------------------+
+| Query                | 帮我把 PDF 下下来                                            |
+| Focus                | clarification                                                |
+| Candidate            | paper_download + clarify=true                                |
+| Model                | paper_download + clarify=false                               |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_download, clarify=true                         |
+| Notes                | 动作明确为下载，但缺目标论文。                               |
++----------------------+--------------------------------------------------------------+
+
+[11] paper_holdout_060
++----------------------+--------------------------------------------------------------+
+| Query                | 存个论文到本地                                               |
+| Focus                | primary_intent, intent_set, agent_schedule, clarification    |
+| Candidate            | paper_download + clarify=true                                |
+| Model                | paper_search + clarify=false                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_download, clarify=true                         |
+| Notes                | “存到本地”本质上是下载请求，不是泛检索。                     |
++----------------------+--------------------------------------------------------------+
+
+[12] paper_holdout_062
++----------------------+--------------------------------------------------------------+
+| Query                | 参考文献格式给下                                             |
+| Focus                | clarification                                                |
+| Candidate            | citation_export + clarify=true                               |
+| Model                | citation_export + clarify=false                              |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=citation_export, clarify=true                        |
+| Notes                | 意图明确为引用导出，但缺目标论文。                           |
++----------------------+--------------------------------------------------------------+
+
+[13] paper_holdout_063
++----------------------+--------------------------------------------------------------+
+| Query                | 帮我记个东西                                                 |
+| Focus                | primary_intent, intent_set, agent_schedule, clarification    |
+| Candidate            | library_manager + clarify=true                               |
+| Model                | paper_search + clarify=false                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=library_manager, clarify=true                        |
+| Notes                | “记个东西”偏向文库/笔记操作，但目标论文完全缺失。            |
++----------------------+--------------------------------------------------------------+
+
+[14] paper_holdout_064
++----------------------+--------------------------------------------------------------+
+| Query                | 先收一下                                                     |
+| Focus                | primary_intent, intent_set, agent_schedule                   |
+| Candidate            | library_manager + clarify=true                               |
+| Model                | paper_search + clarify=true                                  |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=library_manager, clarify=true                        |
+| Notes                | 这里的“收一下”更接近保存/收藏，不是检索。                    |
++----------------------+--------------------------------------------------------------+
+
+[15] paper_holdout_067
++----------------------+--------------------------------------------------------------+
+| Query                | 先搜一些 CLIP 相关论文，然后把第一篇下载下来                 |
+| Focus                | primary_intent, intent_set                                   |
+| Candidate            | primary=paper_search, intents=[paper_search,paper_download]  |
+| Model                | primary=paper_download, intents=[paper_download]             |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_search, intents=[paper_search,paper_download]  |
+| Notes                | 明确是“先搜再下载”，检索是前置主动作。                       |
++----------------------+--------------------------------------------------------------+
+
+[16] paper_holdout_071
++----------------------+--------------------------------------------------------------+
+| Query                | 《Chain-of-Thought...》有没有实现，顺便一句话讲讲它          |
+| Focus                | intent_set, agent_schedule                                   |
+| Candidate            | [paper_implementation,paper_summary]                         |
+| Model                | [paper_implementation]                                       |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | intents=[paper_implementation,paper_summary]                 |
+| Notes                | 用户明确提出两个动作：看实现 + 一句话解释。                  |
++----------------------+--------------------------------------------------------------+
+
+[17] paper_holdout_072
++----------------------+--------------------------------------------------------------+
+| Query                | 《Masked Autoencoders...》下载下来，再给我 APA 引用          |
+| Focus                | intent_set, agent_schedule                                   |
+| Candidate            | [paper_download,citation_export]                             |
+| Model                | [paper_download,citation_export,paper_implementation]        |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | intents=[paper_download,citation_export]                     |
+| Notes                | 模型多加了实现意图，用户并未提实现/源码。                    |
++----------------------+--------------------------------------------------------------+
+
+[18] paper_holdout_075
++----------------------+--------------------------------------------------------------+
+| Query                | 《PaLM...》先看有没有中文讲解，再说下它的优点               |
+| Focus                | intent_set, agent_schedule                                   |
+| Candidate            | [paper_implementation,paper_qa]                              |
+| Model                | [paper_implementation]                                       |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | intents=[paper_implementation,paper_qa]                      |
+| Notes                | “有没有中文讲解”是实现/资料，“优点”是问答。                 |
++----------------------+--------------------------------------------------------------+
+
+[19] paper_holdout_080
++----------------------+--------------------------------------------------------------+
+| Query                | segmnt anything 这篇给我讲一下                              |
+| Focus                | primary_intent, intent_set, agent_schedule                   |
+| Candidate            | paper_summary                                                |
+| Model                | paper_search                                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_summary                                        |
+| Notes                | 虽然标题有错拼，但语义仍是“讲一下这篇”，应视为摘要请求。    |
++----------------------+--------------------------------------------------------------+
+
+[20] paper_holdout_085
++----------------------+--------------------------------------------------------------+
+| Query                | 把 palm 那篇先收进文库                                       |
+| Focus                | primary_intent, intent_set, agent_schedule                   |
+| Candidate            | library_manager                                              |
+| Model                | paper_search                                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=library_manager                                      |
+| Notes                | 语义核心是保存到文库；“palm” 是缩写目标，不是重新检索。     |
++----------------------+--------------------------------------------------------------+
+
+[21] paper_holdout_086
++----------------------+--------------------------------------------------------------+
+| Query                | 这篇 work 的主要contrib 是啥                                 |
+| Focus                | primary_intent, intent_set, agent_schedule                   |
+| Candidate            | paper_qa                                                     |
+| Model                | paper_search                                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_qa                                             |
+| Notes                | 混中英但仍是典型问答请求。                                   |
++----------------------+--------------------------------------------------------------+
+
+[22] paper_holdout_087
++----------------------+--------------------------------------------------------------+
+| Query                | 给 self-consistency 那篇整个 summary                         |
+| Focus                | primary_intent, intent_set, agent_schedule                   |
+| Candidate            | paper_summary                                                |
+| Model                | paper_search                                                 |
+| Suggested decision   | lean_candidate                                               |
+| Suggested gold       | primary=paper_summary                                        |
+| Notes                | “整个 summary” 明确是摘要任务，标题虽然是英文别名。          |
++----------------------+--------------------------------------------------------------+
+
+[23] paper_holdout_088
++----------------------+--------------------------------------------------------------+
+| Query                | flash attn 那篇有没有现成实现                                |
+| Focus                | agent_schedule                                               |
+| Candidate            | paper_implementation (direct)                                |
+| Model                | paper_search -> paper_implementation                         |
+| Suggested decision   | manual_judgment                                              |
+| Suggested gold       | Prefer candidate if alias counts as explicit target;         |
+|                      | prefer model if your policy requires exact title resolution. |
+| Notes                | 这是口径问题，不是明显的语义错误。                           |
++----------------------+--------------------------------------------------------------+
+
+
+Suggested review order:
+
++------+--------------------------------------------------------------+
+| P1   | paper_holdout_090, 091, 053, 060, 063, 067, 080, 085, 086, 087 |
+| P2   | paper_holdout_054, 055, 056, 057, 059, 062, 064              |
+| P3   | paper_holdout_071, 072, 075, 089, 096                        |
+| P4   | paper_holdout_088                                            |
++------+--------------------------------------------------------------+
+
+Notes on P-levels:
+  - P1: model and candidate disagree on main user action
+  - P2:主要是 clarification / schedule 差异
+  - P3:大多是额外意图是否保留的问题
+  - P4:主要是显式目标定义口径问题

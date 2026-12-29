@@ -1,0 +1,44 @@
+{
+  "workload": "real local car queries; model-only; no HTTP/BOS/cache/parser",
+  "guided_decoding": {
+    "backend": "auto",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "购买意向": {
+          "type": "string",
+          "enum": [
+            "已购车",
+            "高购买意向",
+            "低购买意向"
+          ]
+        },
+        "判断理由": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "购买意向",
+        "判断理由"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "query_source": {
+    "source_file": "output_dingtang_0206.json",
+    "source_unique_queries": 91942,
+    "selected_unique_queries": 9000
+  },
+  "batch_size": 9000,
+  "completed": 9000,
+  "elapsed_sec": 101.404,
+  "qps": 88.75,
+  "output_check": {
+    "empty_outputs": 0,
+    "strict_json_invalid_outputs": 0,
+    "invalid_contract_outputs": 0,
+    "markdown_fence_outputs": 0,
+    "replacement_char_outputs": 0,
+    "invalid_samples": []
+  }
+}

@@ -1,0 +1,26 @@
+# 基础
+setuptools>=69.0.0,<82
+
+# 多智能体框架
+agentscope==1.0.16
+
+# LLM 调用
+requests==2.32.3
+
+# RAG 向量化
+sentence-transformers==5.2.3
+numpy>=1.24.0
+
+# CLI 界面
+rich==13.9.4
+
+# 网络搜索（DDGS）
+ddgs==9.10.0
+
+# Web API（FastAPI + SSE）
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+
+# 可视化界面
+gradio>=4.0.0

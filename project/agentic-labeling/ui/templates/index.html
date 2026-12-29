@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>⬢ Persona Studio · Live Cluster Discovery</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">⬢</div>
+    <div>
+      <div class="title">Cluster Persona Studio</div>
+      <div class="subtitle">Fine-tune named clusters · feed changes back to the agent system</div>
+    </div>
+  </div>
+  <div class="summary" id="summary"></div>
+  <div class="actions">
+    <button id="merge-btn" class="ghost" disabled>Merge selected (0)</button>
+    <button id="global-rule-btn" class="ghost">+ Global rule</button>
+    <button id="memory-btn" class="ghost">Memory</button>
+  </div>
+</header>
+
+<nav class="view-tabs" id="view-tabs">
+  <button class="view-tab on" data-view="live">Live pipeline</button>
+  <button class="view-tab" data-view="evidence">Data &amp; evidence</button>
+  <button class="view-tab" data-view="clusters">Named clusters <span id="tab-cluster-count" class="muted"></span></button>
+</nav>
+
+<main>
+  <section id="evidence-view" class="evidence-view hidden">
+    <div class="evidence-grid" id="evidence-grid"></div>
+  </section>
+  <section id="live-pipeline" class="live-panel hidden">
+    <header class="live-head">
+      <div>
+        <h2 id="live-title">Agentic Labelling Agents</h2>
+      </div>
+      <div class="live-status">
+        <div class="mode-toggle" id="mode-toggle" title="Bypass = agents auto-proceed past warnings · Interactive = pipeline pauses for your decision">
+          <button class="mode-btn" data-mode="bypass">Bypass</button>
+          <button class="mode-btn" data-mode="interactive">Interactive</button>
+        </div>
+        <span id="live-iteration" class="pill">iteration —</span>
+        <span id="live-dot" class="dot"></span>
+        <button id="abort-btn" class="abort-btn hidden"
+                title="Stop the current run at the next iteration boundary and re-open the intent form for a fresh run.">
+          Abort &amp; New Run
+        </button>
+      </div>
+    </header>
+
+    <!-- Two-column workspace: live view (M) + agent outputs (R) -->
+    <div class="three-col-wrap">
+
+    <div class="col-mid">
+    <!-- Architecture graph: orchestrator at center, agents around it -->
+    <div id="arch-graph-wrap" class="arch-wrap">
+      <svg id="arch-graph" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div class="arch-legend">
+        <span><span class="dot success"></span> done</span>
+        <span><span class="dot running"></span> active</span>
+        <span><span class="dot warning"></span> warning</span>
+        <span><span class="dot"></span> pending</span>
+      </div>
+    </div>
+
+    <!-- Tokens & cost — sits directly below the graph, updates live.
+         Two ledgers: PIPELINE drives the decisions; EVIDENCE is presentation-
+         only (explanations / visualization choices) and is billed separately. -->
+    <h3 class="section-h">Tokens &amp; cost <span class="muted">(updates on every LLM call · two ledgers)</span></h3>
+    <div id="cost-panel" class="cost-panel">
+      <div class="cost-totals-grid three">
+        <div class="cost-total">
+          <div class="cost-total-label"><span class="cat-dot pipeline"></span> Pipeline (drives decisions)</div>
+          <div class="cost-total-value"><span id="cost-total-tokens">0</span> tokens · <b id="cost-total-usd">$0.0000</b></div>
+        </div>
+        <div class="cost-total">
+          <div class="cost-total-label"><span class="cat-dot evidence"></span> Evidence (explanations only)</div>
+          <div class="cost-total-value"><span id="cost-evidence-tokens">0</span> tokens · <b id="cost-evidence-usd">$0.0000</b></div>
+        </div>
+        <div class="cost-total">
+          <div class="cost-total-label"><span class="cat-dot naming"></span> Naming discussions (per cluster chat)</div>
+          <div class="cost-total-value"><span id="cost-naming-tokens">0</span> tokens · <b id="cost-naming-usd">$0.0000</b></div>
+        </div>
+      </div>
+      <details class="cost-section" open>
+        <summary>Pipeline calls — per agent</summary>
+        <table class="cost-table">
+          <thead><tr><th>Requested by</th><th>Calls</th><th>In</th><th>Out</th><th>Time</th><th>Cost</th></tr></thead>
+          <tbody id="cost-tbody">
+            <tr class="empty"><td colspan="6" class="muted">No pipeline LLM calls yet.</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details class="cost-section">
+        <summary>Evidence calls — per source</summary>
+        <table class="cost-table">
+          <thead><tr><th>Requested by</th><th>Calls</th><th>In</th><th>Out</th><th>Time</th><th>Cost</th></tr></thead>
+          <tbody id="cost-evidence-tbody">
+            <tr class="empty"><td colspan="6" class="muted">No evidence LLM calls yet. Click "Explain this warning" on any warning in the Evidence tab.</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details class="cost-section">
+        <summary>Naming discussions — per cluster chat</summary>
+        <table class="cost-table">
+          <thead><tr><th>Cluster chat</th><th>Calls</th><th>In</th><th>Out</th><th>Time</th><th>Cost</th></tr></thead>
+          <tbody id="cost-naming-tbody">
+            <tr class="empty"><td colspan="6" class="muted">No naming chats yet. Open any cluster card and click "Discuss with agent".</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <div class="cost-foot muted">
+        All calls go through the <b>Decision Maker</b>. Rows attribute spend to the asker. Sonnet-tier pricing (~$3/M in · ~$15/M out).
+      </div>
+    </div>
+
+    <!-- Intent capture form: visible when awaiting_intent + no UserInput report -->
+    <div id="intent-form-wrap" class="intent-card hidden">
+      <h3>Tell the pipeline what to cluster</h3>
+      <p class="muted">
+        Fill this in and the pipeline will start. Required fields are marked *.
+      </p>
+      <div class="intent-grid">
+        <div class="span2">
+          <div class="field-head">
+            Dataset *<span class="muted"> — start here; drop a file or paste a server path</span>
+          </div>
+          <div id="drop-zone" class="drop-zone">
+            <input id="intent-file" type="file" accept=".csv,.tsv,.parquet" hidden/>
+            <div class="dz-empty" id="dz-empty">
+              <div class="dz-icon">⬆</div>
+              <div class="dz-title">Drop a CSV or parquet file here</div>
+              <div class="dz-sub">or <button type="button" class="link" id="dz-browse">browse from your computer</button></div>
+              <div class="dz-or">or paste a server path</div>
+              <input id="intent-dataset" type="text" class="dz-path" placeholder="data/processed/engineered_features.parquet"/>
+            </div>
+            <div class="dz-filled hidden" id="dz-filled">
+              <div class="dz-file-name" id="dz-file-name">—</div>
+              <div class="dz-file-meta" id="dz-file-meta">—</div>
+              <button type="button" class="link danger" id="dz-clear">remove</button>
+            </div>
+            <div class="dz-progress hidden" id="dz-progress">
+              <div class="dz-progress-bar"><span id="dz-progress-fill"></span></div>
+              <div class="dz-progress-label" id="dz-progress-label">Uploading…</div>
+            </div>
+          </div>
+          <div id="dz-preview" class="dz-preview hidden">
+            <div class="dz-preview-head">
+              <span class="muted">Preview:</span>
+              <span id="dz-preview-shape"></span>
+            </div>
+            <div class="dz-preview-table-wrap">
+              <table class="dz-preview-table" id="dz-preview-table"></table>
+            </div>
+          </div>
+        </div>
+        <label>
+          <span class="lbl-head">Target entity *</span>
+          <input id="intent-target" type="text" placeholder="what are you clustering?"/>
+        </label>
+        <label>
+          <span class="lbl-head">How many clusters? <span class="muted">(blank = auto)</span></span>
+          <input id="intent-k" type="number" min="2" max="30" placeholder=""/>
+        </label>
+        <label>
+          <span class="lbl-head">Max iterations <span class="muted">(default 10)</span></span>
+          <input id="intent-max-iters" type="number" min="1" max="50" placeholder="10"/>
+        </label>
+        <label class="span2">
+          <span class="lbl-head">Business purpose *</span>
+          <textarea id="intent-purpose" rows="2" placeholder=""></textarea>
+        </label>
+        <label class="span2">
+          <span class="lbl-head">Constraints <span class="muted">(optional — free text to the agents, with a few parsed directives)</span></span>
+          <input id="intent-constraints" type="text"
+                 placeholder="e.g. text_columns=title,body  |  max cluster size 30%  |  ignore fraud txns"/>
+          <details class="muted" style="font-size:12px;margin-top:4px">
+            <summary style="cursor:pointer">How to use this field</summary>
+            <div style="margin-top:6px;line-height:1.55">
+              The agents read constraints as plain-English context for their LLM calls.
+              Two patterns are also <b>structurally parsed</b> and become hard overrides:
+              <ul style="margin:6px 0 4px 18px;padding:0">
+                <li><code>max cluster size 30%</code> (or <i>"no cluster above 30%"</i>) — caps any
+                    single cluster's share; Clusterer will sub-cluster anything bigger.</li>
+                <li><code>text_columns=title,body</code> (or <i>"embed title + body"</i>) — for
+                    text data, concatenates the listed columns into the embedding. The first column
+                    is weighted 2× so <code>text_columns=title,body</code> gives title-driven clusters
+                    with body as semantic context. Single-column form <code>text_column=title</code> also works.</li>
+              </ul>
+              Anything else (e.g. <i>"ignore weekend transactions"</i>, <i>"prefer simple personas"</i>)
+              is passed verbatim to the Decision Maker and the agents — they'll honour it if it's clear,
+              but it won't override numeric thresholds.
+            </div>
+          </details>
+        </label>
+        <label class="span2">
+          <span class="lbl-head">Must-have cluster types <span class="muted">(comma-separated, optional)</span></span>
+          <input id="intent-musthave" type="text" placeholder=""/>
+        </label>
+
+      </div>
+      <div class="intent-actions">
+        <button class="primary" id="intent-submit">Start pipeline</button>
+      </div>
+    </div>
+
+    <div id="active-spotlight" class="spotlight hidden">
+      <div class="spot-left">
+        <div class="spot-pulse"></div>
+        <div class="spot-num" id="spot-num">—</div>
+      </div>
+      <div class="spot-body">
+        <div class="spot-tag">NOW ACTIVE</div>
+        <div class="spot-name" id="spot-name">—</div>
+        <div class="spot-detail" id="spot-detail">starting…</div>
+        <div class="spot-gates" id="spot-gates"></div>
+      </div>
+    </div>
+
+    <h3 class="section-h">Agent log <span class="muted">(streaming events)</span></h3>
+    <div id="live-log">
+      <pre id="live-log-pre"></pre>
+    </div>
+
+    <h3 class="section-h">Agent ↔ Decision Maker conversations <span class="muted">(typed live as the LLM answers)</span></h3>
+    <div id="convos"></div>
+
+    <h3 class="section-h">Pipeline timeline</h3>
+    <ol id="agent-timeline"></ol>
+    </div><!-- /col-mid -->
+
+    <aside class="col-right">
+      <h3 class="section-h">Agent outputs <span class="muted">(what each phase produced)</span></h3>
+      <div id="outputs-panel">
+        <div class="outputs-empty muted">As each agent finishes, its computed result appears here.</div>
+      </div>
+    </aside>
+
+    </div><!-- /three-col-wrap -->
+  </section>
+
+  <section id="cluster-grid" class="grid"></section>
+
+  <aside id="detail-panel" class="panel hidden">
+    <button class="close" id="close-detail">×</button>
+    <div id="detail-content"></div>
+  </aside>
+</main>
+
+<div id="toast" class="toast hidden"></div>
+
+<!-- Memory drawer (feedback log + preview) -->
+<div id="memory-drawer" class="drawer hidden">
+  <div class="drawer-inner">
+  <div class="drawer-head">
+    <h2>Adaptive memory</h2>
+    <button class="close" id="close-memory">×</button>
+  </div>
+
+  <p class="muted drawer-intro">
+    Every change you make in the UI is stored here as a labeled rule
+    (<code>user_change : priority : date</code>) and replayed to the
+    Decision Maker on every future pipeline run. Set the priority to control
+    how strongly the agents weight each rule.
+  </p>
+
+  <!-- Always-available action: add a new global rule directly from the drawer -->
+  <section class="mem-section">
+    <h3>+ Add a new memory rule</h3>
+    <div class="add-rule-card">
+      <textarea id="mem-add-text" rows="3"
+        placeholder="e.g. 'Never use the word shopper' · 'Personas should be 2-3 words max' · 'Always reference dollar amounts'"></textarea>
+      <div class="add-rule-row">
+        <select id="mem-add-priority">
+          <option value="high" selected>High priority</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+        </select>
+        <button class="primary" id="mem-add-btn">Save rule</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter chips -->
+  <section class="mem-section">
+    <h3>Stored memory <span id="mem-count" class="muted">(0)</span></h3>
+    <div class="mem-filters" id="mem-filters">
+      <button class="chip on" data-filter="all">All</button>
+      <button class="chip" data-filter="global_rule">Global rules</button>
+      <button class="chip" data-filter="naming_hint">Naming hints</button>
+      <button class="chip" data-filter="manual_override">Manual edits</button>
+      <button class="chip" data-filter="merge">Merges</button>
+      <button class="chip" data-filter="inactive">Inactive</button>
+    </div>
+    <div id="feedback-list"></div>
+  </section>
+
+  <section class="mem-section">
+    <h3>Preview — what the Decision Maker will see next run</h3>
+    <p class="muted">
+      This block is prepended to the agents' LLM prompts. If it's empty,
+      no rules are active.
+    </p>
+    <pre id="prefs-preview" class="preview"></pre>
+  </section>
+  </div>
+</div>
+
+<!-- Silhouette-target relax modal: 5 consecutive misses, ask the user -->
+<div id="relax-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2>⏸ 5 failures in a row — lower the silhouette target?</h2>
+    <p class="muted">
+      The pipeline has tried 5 iterations and none reached the current
+      silhouette target. Lower the bar to keep going, or hit "Auto-lower"
+      to drop it by 0.1.
+    </p>
+    <div class="warn-context" id="relax-context"></div>
+    <label class="relax-label">
+      New silhouette target
+      <input id="relax-target" type="number" step="0.05" min="0.05" max="1.0" />
+    </label>
+    <div class="modal-actions">
+      <button id="relax-auto" class="ghost">Auto-lower (−0.1)</button>
+      <button id="relax-apply" class="primary">Apply &amp; continue</button>
+    </div>
+  </div>
+</div>
+
+<!-- Case-memory recall modal: pipeline matched a prior successful run -->
+<div id="recall-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2 id="recall-title">🧠 Memory match — reuse the prior winning recipe?</h2>
+    <p class="muted">
+      The Decision Maker found a prior successful run whose dataset + goal
+      look like this one. You can <b>Reuse</b> the prior recipe verbatim
+      (seeds iteration 1 with the winning params), <b>Modify</b> (keep the
+      defaults but let the LLM see the prior recipe as a hint if iterations
+      fail), or <b>Ignore</b> (start fresh with no memory).
+    </p>
+    <div class="warn-context" id="recall-context"></div>
+    <div class="modal-actions">
+      <button id="recall-ignore" class="ghost">Ignore</button>
+      <button id="recall-modify" class="ghost">Modify (hint only)</button>
+      <button id="recall-reuse" class="primary">Reuse prior recipe</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mid-pipeline decision modal (interactive mode): pipeline is paused -->
+<div id="decision-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2>⏸ Pipeline paused — your decision needed</h2>
+    <p class="muted">
+      Interactive mode is on. <b id="decision-agent">An agent</b> reported a warning. Tell the
+      pipeline how to handle it; the agents will pick up your response immediately.
+    </p>
+    <div class="warn-context" id="decision-context"></div>
+    <textarea id="decision-response" rows="4"
+      placeholder="e.g. 'Yes, apply log-transform to skewed numeric features before clustering.'"></textarea>
+    <div class="modal-actions">
+      <select id="decision-priority">
+        <option value="high" selected>High priority</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+      </select>
+      <button id="decision-bypass" class="ghost">Bypass (auto-proceed)</button>
+      <button id="decision-apply" class="primary">Apply &amp; continue</button>
+    </div>
+  </div>
+</div>
+
+<!-- Warning-respond modal: user converts a warning into a high-priority rule -->
+<div id="warn-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2>Tell the agents how to handle this</h2>
+    <p class="muted">
+      Your response is stored as a high-priority <em>global rule</em> and replayed to the
+      Decision Maker on the next iteration / run. Example:
+      <em>"Yes, apply log-transform to skewed numeric features before clustering."</em>
+    </p>
+    <div class="warn-context" id="warn-context"></div>
+    <textarea id="warn-response" rows="4" placeholder="Tell the agents what to do…"></textarea>
+    <div class="modal-actions">
+      <select id="warn-priority">
+        <option value="high" selected>High priority</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+      </select>
+      <button id="warn-cancel" class="ghost">Cancel</button>
+      <button id="warn-save" class="primary">Save &amp; apply</button>
+    </div>
+  </div>
+</div>
+
+<!-- Human checkpoint modal: shown at the end of every passing iteration so
+     the user can Approve / Re-cluster / Re-select features / Quit. The
+     orchestrator (agents/orchestrator.py::_collect_human_decision) emits an
+     `awaiting_human_checkpoint` SSE event with persona + classifier stats; the
+     UI fills this modal and waits for the user's click. Falls back to the
+     terminal if no click within 10 min. -->
+<div id="checkpoint-modal" class="modal hidden">
+  <div class="modal-card" style="max-width:780px">
+    <h2 id="checkpoint-title">⏸ Human checkpoint — review and decide</h2>
+    <p class="muted">The pipeline finished an iteration. Pick how to proceed —
+       or just close this modal and the terminal still works as a fallback.</p>
+    <div id="checkpoint-stats" class="warn-context"></div>
+    <div id="checkpoint-personas" style="margin-top:10px;max-height:200px;overflow-y:auto"></div>
+    <details style="margin-top:8px">
+      <summary class="muted" style="cursor:pointer;font-size:12px">Optional reason / feedback (sent only for Re-cluster / Re-select)</summary>
+      <textarea id="checkpoint-feedback" rows="2"
+        style="width:100%;margin-top:4px"
+        placeholder="e.g. 'k=4 looked cleaner — narrow k_range to [3,4,5]'"></textarea>
+    </details>
+    <div class="modal-actions" style="margin-top:10px;flex-wrap:wrap;gap:8px">
+      <span class="muted" id="checkpoint-timeout-label" style="font-size:12px;flex:1"></span>
+      <button id="chk-quit" class="ghost">Quit without saving</button>
+      <button id="chk-reselect" class="ghost">Re-select features</button>
+      <button id="chk-recluster" class="ghost">Re-cluster</button>
+      <button id="chk-approve" class="primary">Approve & save</button>
+    </div>
+  </div>
+</div>
+
+<!-- Threshold decision modal: a pipeline threshold was hit and the user
+     gets to pick how to handle it (relax / reselect / abort / ...). Built
+     dynamically per decision_id; options come from the SSE event payload. -->
+<div id="threshold-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2 id="threshold-title">⏸ Threshold reached — your call</h2>
+    <p class="muted" id="threshold-summary">Pipeline paused. Pick an option below.</p>
+    <div class="warn-context" id="threshold-context"></div>
+    <div id="threshold-options" class="row" style="flex-direction:column;gap:8px;margin-top:8px"></div>
+    <div class="modal-actions" style="justify-content:space-between;margin-top:10px">
+      <span class="muted" id="threshold-timeout-label" style="font-size:12px"></span>
+      <button id="threshold-use-recommended" class="primary">Use recommended</button>
+    </div>
+  </div>
+</div>
+
+<!-- Control-gates tuning modal: asked once after dataset examination -->
+<div id="control-gates-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2>⏸ Tune control gates</h2>
+    <p class="muted">
+      The pipeline has profiled your dataset. Adjust these three parameters
+      before clustering starts, or accept the defaults.
+    </p>
+    <div class="warn-context" id="control-gates-context"></div>
+    <div style="margin-top:10px;display:flex;flex-direction:column;gap:10px">
+      <label>
+        <span class="lbl-head">Max cluster size % <span class="muted">(0.15 – 0.80)</span></span>
+        <input id="cg-max-pct" type="number" step="0.05" min="0.15" max="0.80" value="0.40"/>
+      </label>
+      <label>
+        <span class="lbl-head">Sub-clusters when splitting <span class="muted">(2 – 6)</span></span>
+        <input id="cg-sub-k" type="number" step="1" min="2" max="6" value="3"/>
+      </label>
+      <label>
+        <span class="lbl-head">Max deepening depth <span class="muted">(1 – 4)</span></span>
+        <input id="cg-max-depth" type="number" step="1" min="1" max="4" value="2"/>
+      </label>
+    </div>
+    <div class="modal-actions" style="margin-top:10px">
+      <span class="muted" id="control-gates-timeout-label" style="font-size:12px;flex:1"></span>
+      <button id="cg-use-defaults" class="ghost">Use defaults</button>
+      <button id="cg-apply" class="primary">Apply & continue</button>
+    </div>
+  </div>
+</div>
+
+<!-- Column-resolution modal: asked when auto-detection is ambiguous -->
+<div id="column-resolution-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2>⏸ Confirm column roles</h2>
+    <p class="muted">
+      The pipeline detected possible column roles but needs your confirmation.
+      Pick the best column for each role, or leave blank if none applies.
+    </p>
+    <div class="warn-context" id="column-resolution-context"></div>
+    <div style="margin-top:10px;display:flex;flex-direction:column;gap:10px">
+      <label>
+        <span class="lbl-head">Entity ID column <span class="muted">(required)</span></span>
+        <select id="cr-entity-id"></select>
+      </label>
+      <label>
+        <span class="lbl-head">Timestamp column <span class="muted">(optional)</span></span>
+        <select id="cr-timestamp"></select>
+      </label>
+      <label>
+        <span class="lbl-head">Value / amount column <span class="muted">(optional)</span></span>
+        <select id="cr-amount"></select>
+      </label>
+      <label>
+        <span class="lbl-head">Category column <span class="muted">(optional)</span></span>
+        <select id="cr-category"></select>
+      </label>
+    </div>
+    <div class="modal-actions" style="margin-top:10px">
+      <span class="muted" id="column-resolution-timeout-label" style="font-size:12px;flex:1"></span>
+      <button id="cr-use-heuristics" class="ghost">Use detected</button>
+      <button id="cr-apply" class="primary">Apply & continue</button>
+    </div>
+  </div>
+</div>
+
+<!-- Global rule modal -->
+<div id="global-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2>Add a global rule</h2>
+    <p class="muted">
+      Applies to every cluster on every future pipeline run. Examples:
+      "Never use the word 'shopper'", "Always reference dollar amounts",
+      "Personas should be 2-3 words max".
+    </p>
+    <textarea id="global-rule-text" rows="4" placeholder="Write the rule…"></textarea>
+    <div class="modal-actions">
+      <select id="global-rule-priority">
+        <option value="high" selected>High priority</option>
+        <option value="medium">Medium priority</option>
+        <option value="low">Low priority</option>
+      </select>
+      <button id="global-rule-cancel" class="ghost">Cancel</button>
+      <button id="global-rule-save" class="primary">Save rule</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

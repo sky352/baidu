@@ -1,0 +1,30 @@
+Global:
+  version: "2.0"
+
+Default:
+  profile: [dev]
+
+Profiles:
+  - profile:
+    name: dev
+    mode: AGENT
+    environment:
+      image: DECK_STD_CENTOS7
+      tools:
+        - python: 3.9.16
+    build:
+      command: sh build.sh
+    artifacts:
+      release: true
+
+  - profile:
+    name: publish
+    mode: AGENT
+    environment:
+      image: DECK_STD_CENTOS7
+      tools:
+        - python: 3.9.16
+    build:
+      command: sh build.sh publish
+    artifacts:
+      release: true

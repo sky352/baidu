@@ -1,0 +1,53 @@
+{
+  "workload": "production car-intent prompt; model-only, no HTTP/BOS/cache/parser",
+  "model": "/ssd3/qianxiyu/Qwen3-30B-A3B-Instruct-2507",
+  "gpu": "6",
+  "max_tokens": 128,
+  "results": [
+    {
+      "concurrency": 16,
+      "requests": 1024,
+      "elapsed_sec": 106.06,
+      "qps": 9.65,
+      "latency_avg_sec": 1.635,
+      "latency_p50_sec": 1.453,
+      "latency_p95_sec": 2.639
+    },
+    {
+      "concurrency": 64,
+      "requests": 1024,
+      "elapsed_sec": 33.169,
+      "qps": 30.87,
+      "latency_avg_sec": 1.759,
+      "latency_p50_sec": 1.531,
+      "latency_p95_sec": 2.81
+    },
+    {
+      "concurrency": 128,
+      "requests": 1024,
+      "elapsed_sec": 18.809,
+      "qps": 54.44,
+      "latency_avg_sec": 1.658,
+      "latency_p50_sec": 1.561,
+      "latency_p95_sec": 1.669
+    },
+    {
+      "concurrency": 256,
+      "requests": 1024,
+      "elapsed_sec": 12.892,
+      "qps": 79.43,
+      "latency_avg_sec": 1.793,
+      "latency_p50_sec": 1.649,
+      "latency_p95_sec": 2.983
+    },
+    {
+      "concurrency": 512,
+      "requests": 1024,
+      "elapsed_sec": 10.486,
+      "qps": 97.65,
+      "latency_avg_sec": 2.226,
+      "latency_p50_sec": 1.971,
+      "latency_p95_sec": 3.624
+    }
+  ]
+}

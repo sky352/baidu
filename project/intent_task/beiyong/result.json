@@ -1,0 +1,1 @@
+{"ok": true, "input_path": "/ssd3/tangxin02/dataset/intent_dataset/510aaa35f4ae4505b26b6ec702629f5e.json", "input_paths": null, "total_files": 1, "files_done": 1, "total_results": 188623, "total_effective": 188623, "total_infer_time_sec": 51.04353857040405, "avg_qps": 3695.3354975543753}

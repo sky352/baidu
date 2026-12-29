@@ -1,0 +1,35 @@
+{
+  "workload": "production car-intent prompt; model-only, no HTTP/BOS/cache/parser",
+  "model": "/ssd3/qianxiyu/Qwen3-30B-A3B-Instruct-2507",
+  "gpu": "6",
+  "max_tokens": 128,
+  "results": [
+    {
+      "concurrency": 128,
+      "requests": 1024,
+      "elapsed_sec": 16.473,
+      "qps": 62.16,
+      "latency_avg_sec": 1.918,
+      "latency_p50_sec": 1.831,
+      "latency_p95_sec": 2.484
+    },
+    {
+      "concurrency": 256,
+      "requests": 1024,
+      "elapsed_sec": 11.77,
+      "qps": 87.0,
+      "latency_avg_sec": 2.65,
+      "latency_p50_sec": 2.516,
+      "latency_p95_sec": 3.84
+    },
+    {
+      "concurrency": 512,
+      "requests": 1024,
+      "elapsed_sec": 13.831,
+      "qps": 74.04,
+      "latency_avg_sec": 4.759,
+      "latency_p50_sec": 4.408,
+      "latency_p95_sec": 7.479
+    }
+  ]
+}

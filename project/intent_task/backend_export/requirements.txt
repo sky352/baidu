@@ -1,0 +1,12 @@
+# 当前 vllm 环境的直接依赖版本快照；CUDA/驱动和传递依赖需另行验证
+fastapi==0.123.5
+httpx==0.28.1
+pydantic==2.12.5
+uvicorn==0.38.0
+vllm==0.8.5.post1
+torch==2.6.0
+bce-python-sdk==0.9.59
+pandas==2.3.3
+pyarrow==23.0.1
+transformers==4.56.2
+numpy==2.2.0

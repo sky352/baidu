@@ -1,0 +1,375 @@
+REPRODUCTION HOLDOUT HIGH-PRIORITY REVIEW NOTES
+===============================================
+
+Scope: data/eval/paper_reproduction_eval_dataset.holdout_40_review_high.jsonl
+
++----------------------+--------+
+| Item                 | Count  |
++----------------------+--------+
+| High-priority rows   | 20     |
++----------------------+--------+
+
+Rule of thumb:
+  - 如果 review_focus 为空，这些 high 样本主要是 hard/noisy/overlap 场景，优先做抽查。
+  - 抽查时优先确认 run command、entry module、config class、dataset 和 notebook。
+  - 如果 review_focus 非空，再重点比较 candidate 和 model 的差异。
+
+[01] paper_repro_holdout_021
++----------------------+--------------------------------------------------------------+
+| Query                | lora 那篇咋复现，给我 run cmd                                        |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.lora.experiment                           |
+| Model Command        | python -m labml_nn.lora.experiment                           |
+| Candidate Module     | labml_nn.lora.experiment                                     |
+| Candidate Config     | Trainer                                                      |
+| Candidate Dataset    | tiny_shakespeare | shakespeare                               |
+| Candidate Deps       | torch | transformers                                         |
+| Notebook Required    | True                                                         |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | LoRA 噪声复现                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[02] paper_repro_holdout_022
++----------------------+--------------------------------------------------------------+
+| Query                | vit 那篇咋跑，需要啥dataset                                          |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.transformers.vit.experiment               |
+| Model Command        | python -m labml_nn.transformers.vit.experiment               |
+| Candidate Module     | labml_nn.transformers.vit.experiment                         |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | cifar10                                                      |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | ViT 噪声数据集                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[03] paper_repro_holdout_023
++----------------------+--------------------------------------------------------------+
+| Query                | ddpm 那篇 experiment 在哪                                        |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.diffusion.ddpm.experiment                 |
+| Model Command        | python -m labml_nn.diffusion.ddpm.experiment                 |
+| Candidate Module     | labml_nn.diffusion.ddpm.experiment                           |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | mnist                                                        |
+| Candidate Deps       | PIL | torch                                                  |
+| Notebook Required    | True                                                         |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | DDPM 英文入口                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[04] paper_repro_holdout_024
++----------------------+--------------------------------------------------------------+
+| Query                | gat 那篇有木有 notebook                                           |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.graphs.gat.experiment                     |
+| Model Command        | python -m labml_nn.graphs.gat.experiment                     |
+| Candidate Module     | labml_nn.graphs.gat.experiment                               |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | numpy | torch                                                |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | GAT 噪声 notebook                                              |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[05] paper_repro_holdout_025
++----------------------+--------------------------------------------------------------+
+| Query                | ppo 那篇 run command 给我                                        |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.rl.ppo.experiment                         |
+| Model Command        | python -m labml_nn.rl.ppo.experiment                         |
+| Candidate Module     | labml_nn.rl.ppo.experiment                                   |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | numpy | torch                                                |
+| Notebook Required    | True                                                         |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | PPO 噪声命令                                                     |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[06] paper_repro_holdout_026
++----------------------+--------------------------------------------------------------+
+| Query                | transformer 那篇 config class 是啥                               |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | Transformer 配置类                                              |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[07] paper_repro_holdout_027
++----------------------+--------------------------------------------------------------+
+| Query                | bert 那篇 train script 在哪                                      |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.transformers.mlm.experiment               |
+| Model Command        | python -m labml_nn.transformers.mlm.experiment               |
+| Candidate Module     | labml_nn.transformers.mlm.experiment                         |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | shakespeare                                                  |
+| Candidate Deps       | torch                                                        |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | BERT 训练脚本                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[08] paper_repro_holdout_028
++----------------------+--------------------------------------------------------------+
+| Query                | LoRA 的 exp.py / notebook / deps 给我                           |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.lora.experiment                           |
+| Model Command        | python -m labml_nn.lora.experiment                           |
+| Candidate Module     | labml_nn.lora.experiment                                     |
+| Candidate Config     | Trainer                                                      |
+| Candidate Dataset    | tiny_shakespeare | shakespeare                               |
+| Candidate Deps       | torch | transformers                                         |
+| Notebook Required    | True                                                         |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | LoRA 英文缩写                                                    |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[09] paper_repro_holdout_029
++----------------------+--------------------------------------------------------------+
+| Query                | 这篇论文怎么复现？                                                    |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标论文                                                       |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[10] paper_repro_holdout_030
++----------------------+--------------------------------------------------------------+
+| Query                | 给我运行命令和 notebook                                             |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标论文                                                       |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[11] paper_repro_holdout_031
++----------------------+--------------------------------------------------------------+
+| Query                | 这个工作的配置类和数据集是什么                                              |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标论文                                                       |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[12] paper_repro_holdout_032
++----------------------+--------------------------------------------------------------+
+| Query                | 帮我看看怎么跑起来                                                    |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标论文                                                       |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[13] paper_repro_holdout_033
++----------------------+--------------------------------------------------------------+
+| Query                | 训练入口给我                                                       |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标论文                                                       |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[14] paper_repro_holdout_034
++----------------------+--------------------------------------------------------------+
+| Query                | 这篇的复现指南发我                                                    |
+| Focus                | []                                                           |
+| Candidate Status     | no_paper                                                     |
+| Model Status         | no_paper                                                     |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 缺失目标论文                                                       |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[15] paper_repro_holdout_035
++----------------------+--------------------------------------------------------------+
+| Query                | 不是要看源码，我只想知道 LoRA 这篇怎么跑起来                                    |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.lora.experiment                           |
+| Model Command        | python -m labml_nn.lora.experiment                           |
+| Candidate Module     | labml_nn.lora.experiment                                     |
+| Candidate Config     | Trainer                                                      |
+| Candidate Dataset    | tiny_shakespeare | shakespeare                               |
+| Candidate Deps       | torch | transformers                                         |
+| Notebook Required    | True                                                         |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 实现词干扰复现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[16] paper_repro_holdout_036
++----------------------+--------------------------------------------------------------+
+| Query                | 别总结这篇，直接给我实验入口和运行命令                                          |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.diffusion.ddpm.experiment                 |
+| Model Command        | python -m labml_nn.diffusion.ddpm.experiment                 |
+| Candidate Module     | labml_nn.diffusion.ddpm.experiment                           |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | mnist                                                        |
+| Candidate Deps       | PIL | torch                                                  |
+| Notebook Required    | True                                                         |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 摘要词干扰复现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[17] paper_repro_holdout_037
++----------------------+--------------------------------------------------------------+
+| Query                | 不是让我下载，我是想拿到这篇的训练脚本                                          |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.graphs.gat.experiment                     |
+| Model Command        | python -m labml_nn.graphs.gat.experiment                     |
+| Candidate Module     | labml_nn.graphs.gat.experiment                               |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | numpy | torch                                                |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 下载词干扰复现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[18] paper_repro_holdout_038
++----------------------+--------------------------------------------------------------+
+| Query                | 我不是要实现细节，我是想复现整个训练流程                                         |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.transformers.vit.experiment               |
+| Model Command        | python -m labml_nn.transformers.vit.experiment               |
+| Candidate Module     | labml_nn.transformers.vit.experiment                         |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | cifar10                                                      |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 实现细节 vs 复现流程                                                 |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[19] paper_repro_holdout_039
++----------------------+--------------------------------------------------------------+
+| Query                | 别给我引用格式，给我这篇的 notebook 和 config                              |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | -                                                            |
+| Model Command        | -                                                            |
+| Candidate Module     | -                                                            |
+| Candidate Config     | -                                                            |
+| Candidate Dataset    | -                                                            |
+| Candidate Deps       | -                                                            |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 引用词干扰复现                                                      |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。
+
+[20] paper_repro_holdout_040
++----------------------+--------------------------------------------------------------+
+| Query                | 不用讲它做什么，告诉我怎么把它跑起来                                           |
+| Focus                | []                                                           |
+| Candidate Status     | success                                                      |
+| Model Status         | success                                                      |
+| Candidate Command    | python -m labml_nn.transformers.mlm.experiment               |
+| Model Command        | python -m labml_nn.transformers.mlm.experiment               |
+| Candidate Module     | labml_nn.transformers.mlm.experiment                         |
+| Candidate Config     | Configs                                                      |
+| Candidate Dataset    | shakespeare                                                  |
+| Candidate Deps       | torch                                                        |
+| Notebook Required    | False                                                        |
+| Suggested decision   | lean_candidate                                               |
+| Notes                | 摘要干扰复现                                                       |
++----------------------+--------------------------------------------------------------+
+Review hint: 重点抽查命令、notebook、配置类、依赖和数据集线索是否都合理。

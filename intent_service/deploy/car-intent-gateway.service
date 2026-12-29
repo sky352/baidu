@@ -1,0 +1,22 @@
+[Unit]
+Description=Car intent gateway
+After=network-online.target car-intent-backend.service
+Requires=car-intent-backend.service
+
+[Service]
+Type=simple
+User=car-intent
+Group=car-intent
+WorkingDirectory=/opt/intent-service
+EnvironmentFile=/etc/intent-service/deploy.env
+Environment=DEPLOY_ENV_FILE=/etc/intent-service/deploy.env
+ExecStart=/bin/bash -lc 'export CAR_BACKENDS="http://127.0.0.1:${CAR_SERVICE_PORT:-8090}"; exec "${PYTHON_BIN:-/opt/intent-service/python_env/bin/python}" -m uvicorn app.gateway.single_gpu:app --host "${SERVICE_HOST:-127.0.0.1}" --port "${GATEWAY_PORT:-8091}"'
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=2min
+TimeoutStopSec=1min
+LimitNOFILE=65536
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

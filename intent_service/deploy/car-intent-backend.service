@@ -1,0 +1,23 @@
+[Unit]
+Description=Car intent resident GPU backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=car-intent
+Group=car-intent
+WorkingDirectory=/opt/intent-service
+EnvironmentFile=/etc/intent-service/deploy.env
+Environment=DEPLOY_ENV_FILE=/etc/intent-service/deploy.env
+ExecStartPre=/opt/intent-service/scripts/preflight.sh
+ExecStart=/bin/bash -lc 'exec "${PYTHON_BIN:-/opt/intent-service/python_env/bin/python}" -m uvicorn app.services.car.resident_gpu:app --host "${SERVICE_HOST:-127.0.0.1}" --port "${CAR_SERVICE_PORT:-8090}"'
+Restart=on-failure
+RestartSec=10
+TimeoutStartSec=20min
+TimeoutStopSec=2min
+LimitNOFILE=65536
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,21 @@
+# Runtime dependencies for the car intent service.
+#
+# Install this file only on Linux with an NVIDIA GPU.  vLLM and PyTorch choose
+# platform/CUDA-specific wheels, so their exact versions must be locked from a
+# verified GPU environment before a production release. The build and install
+# scripts generate requirements.lock.txt from the environment actually used.
+
+vllm
+torch
+transformers
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+requests
+numpy
+bce-python-sdk
+json-repair
+loguru
+pandas
+pyarrow

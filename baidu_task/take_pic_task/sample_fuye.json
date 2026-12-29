@@ -1,0 +1,372 @@
+[
+  {
+    "user_info": {
+      "mobile_md5": "d13f4a9c2e7f9b8c6a1e5d8b3c7a9f21",
+      "id": 672319845,
+      "user_id": "3984729102",
+      "baidu_id": "AA91F2D3C84E5B1A99234BCF10DE7789",
+      "cuid": "A91BC2D3EF4477AA9988FFEE11223344ABCDE12345",
+      "date": "2025-11-08 08:56:21"
+    },
+    "query_info": [
+      {
+        "date": "20251108 09:01:12",
+        "location": "杭州|浙江",
+        "query": "适合上班族的副业",
+        "query_type": "副业|探索|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-001.data",
+        "num": 1,
+        "merge_querys": ["适合上班族的副业x1"],
+        "merge_times": ["20251108 09:01:12"]
+      },
+      {
+        "date": "20251108 09:04:33",
+        "location": "杭州|浙江",
+        "query": "副业一个月能赚多少钱",
+        "query_type": "副业|收益评估|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-001.data",
+        "num": 2,
+        "merge_querys": ["副业一个月能赚多少钱x2"],
+        "merge_times": ["20251108 09:04:33", "20251108 09:04:49"]
+      },
+      {
+        "date": "20251108 09:07:10",
+        "location": "杭州|浙江",
+        "query": "ai副业平台可靠吗",
+        "query_type": "副业|风险评估|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-001.data",
+        "num": 1,
+        "merge_querys": ["ai副业平台可靠吗x1"],
+        "merge_times": ["20251108 09:07:10"]
+      },
+      {
+        "date": "20251108 09:10:58",
+        "location": "杭州|浙江",
+        "query": "学剪辑能不能接私单",
+        "query_type": "副业|技能变现|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-002.data",
+        "num": 1,
+        "merge_querys": ["学剪辑能不能接私单x1"],
+        "merge_times": ["20251108 09:10:58"]
+      },
+      {
+        "date": "20251108 09:14:41",
+        "location": "杭州|浙江",
+        "query": "小红书副业怎么起步",
+        "query_type": "副业|平台|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-002.data",
+        "num": 2,
+        "merge_querys": ["小红书副业怎么起步x2"],
+        "merge_times": ["20251108 09:14:41", "20251108 09:14:55"]
+      },
+      {
+        "date": "20251108 09:18:22",
+        "location": "杭州|浙江",
+        "query": "接设计私单一般怎么报价",
+        "query_type": "副业|接单|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-002.data",
+        "num": 1,
+        "merge_querys": ["接设计私单一般怎么报价x1"],
+        "merge_times": ["20251108 09:18:22"]
+      },
+      {
+        "date": "20251108 09:22:03",
+        "location": "杭州|浙江",
+        "query": "写公众号能赚钱吗",
+        "query_type": "副业|内容变现|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-003.data",
+        "num": 1,
+        "merge_querys": ["写公众号能赚钱吗x1"],
+        "merge_times": ["20251108 09:22:03"]
+      },
+      {
+        "date": "20251108 09:26:19",
+        "location": "杭州|浙江",
+        "query": "副业平台可靠吗有哪些",
+        "query_type": "副业|平台查询|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-003.data",
+        "num": 1,
+        "merge_querys": ["副业平台可靠吗有哪些x1"],
+        "merge_times": ["20251108 09:26:19"]
+      },
+      {
+        "date": "20251108 09:30:47",
+        "location": "杭州|浙江",
+        "query": "一个人能长期做的副业",
+        "query_type": "副业|规划|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-003.data",
+        "num": 1,
+        "merge_querys": ["一个人能长期做的副业x1"],
+        "merge_times": ["20251108 09:30:47"]
+      },
+      {
+        "date": "20251108 09:34:55",
+        "location": "杭州|浙江",
+        "query": "副业骗局揭秘",
+        "query_type": "副业|风险|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-004.data",
+        "num": 1,
+        "merge_querys": ["副业骗局揭秘x1"],
+        "merge_times": ["20251108 09:34:55"]
+      },
+
+
+      {
+        "date": "20251108 09:38:41",
+        "location": "杭州|浙江",
+        "query": "现在年轻人都在做什么副业",
+        "query_type": "资讯|讨论|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251108-004.data",
+        "num": 1,
+        "merge_querys": ["现在年轻人都在做什么副业x1"],
+        "merge_times": ["20251108 09:38:41"]
+      },
+      {
+        "date": "20251108 09:42:19",
+        "location": "杭州|浙江",
+        "query": "副业是什么意思",
+        "query_type": "概念|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-004.data",
+        "num": 1,
+        "merge_querys": ["副业是什么意思x1"],
+        "merge_times": ["20251108 09:42:19"]
+      },
+      {
+        "date": "20251108 09:46:30",
+        "location": "杭州|浙江",
+        "query": "月入十万副业真实案例",
+        "query_type": "案例|围观|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251108-005.data",
+        "num": 1,
+        "merge_querys": ["月入十万副业真实案例x1"],
+        "merge_times": ["20251108 09:46:30"]
+      },
+      {
+        "date": "20251108 09:50:12",
+        "location": "杭州|浙江",
+        "query": "为什么现在副业这么火",
+        "query_type": "观点|讨论|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251108-005.data",
+        "num": 1,
+        "merge_querys": ["为什么现在副业这么火x1"],
+        "merge_times": ["20251108 09:50:12"]
+      },
+      {
+        "date": "20251108 09:54:09",
+        "location": "杭州|浙江",
+        "query": "副业成功的人都很厉害",
+        "query_type": "情绪表达|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251108-005.data",
+        "num": 1,
+        "merge_querys": ["副业成功的人都很厉害x1"],
+        "merge_times": ["20251108 09:54:09"]
+      },
+      {
+        "date": "20251108 09:58:36",
+        "location": "杭州|浙江",
+        "query": "朋友做副业被坑了",
+        "query_type": "经历|他人|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251108-006.data",
+        "num": 1,
+        "merge_querys": ["朋友做副业被坑了x1"],
+        "merge_times": ["20251108 09:58:36"]
+      },
+      {
+        "date": "20251108 10:02:44",
+        "location": "杭州|浙江",
+        "query": "副业骗局揭秘视频",
+        "query_type": "内容消费|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251108-006.data",
+        "num": 1,
+        "merge_querys": ["副业骗局揭秘视频x1"],
+        "merge_times": ["20251108 10:02:44"]
+      },
+      {
+        "date": "20251108 10:06:18",
+        "location": "杭州|浙江",
+        "query": "看别人做副业好焦虑",
+        "query_type": "情绪|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251108-006.data",
+        "num": 1,
+        "merge_querys": ["看别人做副业好焦虑x1"],
+        "merge_times": ["20251108 10:06:18"]
+      },
+    {
+    "date": "20251108 10:10:52",
+    "location": "杭州|浙江",
+    "query": "下班后可以做什么副业",
+    "query_type": "副业|探索|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-007.data",
+    "num": 1,
+    "merge_querys": ["下班后可以做什么副业x1"],
+    "merge_times": ["20251108 10:10:52"]
+  },
+  {
+    "date": "20251108 10:14:36",
+    "location": "杭州|浙江",
+    "query": "有没有靠谱的线上副业",
+    "query_type": "副业|筛选|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-007.data",
+    "num": 1,
+    "merge_querys": ["有没有靠谱的线上副业x1"],
+    "merge_times": ["20251108 10:14:36"]
+  },
+  {
+    "date": "20251108 10:18:41",
+    "location": "杭州|浙江",
+    "query": "ai写作接单平台可靠吗",
+    "query_type": "副业|AI变现|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-007.data",
+    "num": 1,
+    "merge_querys": ["ai写作接单平台可靠吗x1"],
+    "merge_times": ["20251108 10:18:41"]
+  },
+  {
+    "date": "20251108 10:22:09",
+    "location": "杭州|浙江",
+    "query": "新手适合做副业吗",
+    "query_type": "副业|决策|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-008.data",
+    "num": 1,
+    "merge_querys": ["新手适合做副业吗x1"],
+    "merge_times": ["20251108 10:22:09"]
+  },
+  {
+    "date": "20251108 10:26:55",
+    "location": "杭州|浙江",
+    "query": "宝妈能做的副业有哪些",
+    "query_type": "副业|人群|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-008.data",
+    "num": 1,
+    "merge_querys": ["宝妈能做的副业有哪些x1"],
+    "merge_times": ["20251108 10:26:55"]
+  },
+  {
+    "date": "20251108 10:30:47",
+    "location": "杭州|浙江",
+    "query": "副业要不要注册个体户",
+    "query_type": "副业|合规|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-008.data",
+    "num": 1,
+    "merge_querys": ["副业要不要注册个体户x1"],
+    "merge_times": ["20251108 10:30:47"]
+  },
+  {
+    "date": "20251108 10:34:58",
+    "location": "杭州|浙江",
+    "query": "接单副业一般在哪些平台",
+    "query_type": "副业|平台|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-009.data",
+    "num": 1,
+    "merge_querys": ["接单副业一般在哪些平台x1"],
+    "merge_times": ["20251108 10:34:58"]
+  },
+  {
+    "date": "20251108 10:39:21",
+    "location": "杭州|浙江",
+    "query": "副业失败的人多吗",
+    "query_type": "副业|风险讨论|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-009.data",
+    "num": 1,
+    "merge_querys": ["副业失败的人多吗x1"],
+    "merge_times": ["20251108 10:39:21"]
+  },
+  {
+    "date": "20251108 10:43:18",
+    "location": "杭州|浙江",
+    "query": "普通人真的能靠副业赚钱吗",
+    "query_type": "副业|可行性|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-009.data",
+    "num": 1,
+    "merge_querys": ["普通人真的能靠副业赚钱吗x1"],
+    "merge_times": ["20251108 10:43:18"]
+  },
+
+
+
+  {
+    "date": "20251108 10:47:36",
+    "location": "杭州|浙江",
+    "query": "身边好多人都在做副业",
+    "query_type": "观察|讨论|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251108-010.data",
+    "num": 1,
+    "merge_querys": ["身边好多人都在做副业x1"],
+    "merge_times": ["20251108 10:47:36"]
+  },
+  {
+    "date": "20251108 10:51:12",
+    "location": "杭州|浙江",
+    "query": "副业真的有那么容易吗",
+    "query_type": "情绪|疑问|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251108-010.data",
+    "num": 1,
+    "merge_querys": ["副业真的有那么容易吗x1"],
+    "merge_times": ["20251108 10:51:12"]
+  },
+  {
+    "date": "20251108 10:55:44",
+    "location": "杭州|浙江",
+    "query": "网上到处都是副业广告",
+    "query_type": "吐槽|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251108-010.data",
+    "num": 1,
+    "merge_querys": ["网上到处都是副业广告x1"],
+    "merge_times": ["20251108 10:55:44"]
+  },
+  {
+    "date": "20251108 10:59:31",
+    "location": "杭州|浙江",
+    "query": "副业是不是智商税",
+    "query_type": "观点|讨论|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251108-011.data",
+    "num": 1,
+    "merge_querys": ["副业是不是智商税x1"],
+    "merge_times": ["20251108 10:59:31"]
+  },
+  {
+    "date": "20251108 11:03:06",
+    "location": "杭州|浙江",
+    "query": "看到别人副业成功有点焦虑",
+    "query_type": "情绪|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251108-011.data",
+    "num": 1,
+    "merge_querys": ["看到别人副业成功有点焦虑x1"],
+    "merge_times": ["20251108 11:03:06"]
+  }
+
+    ]
+  }
+]

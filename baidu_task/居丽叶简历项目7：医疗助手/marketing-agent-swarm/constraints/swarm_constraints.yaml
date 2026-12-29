@@ -1,0 +1,31 @@
+# Swarm 协作约束
+swarm:
+  task_decomposition_rules:
+    - name: 简单查询类
+      pattern: "查|什么是|怎么算|口径|定义"
+      max_subtasks: 1
+    - name: 单维度分析类
+      pattern: "分析|趋势|对比|分布"
+      max_subtasks: 2
+    - name: 复杂综合类
+      pattern: "建模|预测|归因|方案"
+      min_subtasks: 2
+      max_subtasks: 3
+
+  agent_selection_rules:
+    - if_keywords: ["SQL", "查数据", "拉数", "表结构", "字段"]
+      must_include: ["data_query_agent"]
+      reason: "涉及数据查询，需要 DataQueryAgent"
+
+    - if_keywords: ["漏斗", "留存", "转化", "分群", "归因", "ROI", "LTV"]
+      must_include: ["analysis_agent"]
+      reason: "涉及数据分析，需要 AnalysisAgent"
+
+    - if_keywords: ["模型", "预测", "特征", "训练", "AUC", "评分"]
+      must_include: ["modeling_agent"]
+      reason: "涉及建模，需要 ModelingAgent"
+
+  collaboration_rules:
+    - rule: "DataQueryAgent 先行：AnalysisAgent 和 ModelingAgent 需要数据时，由 DataQueryAgent 提供数据"
+    - rule: "结果可复用：一个 Agent 的输出应写入 SharedContext，供其他 Agent 使用"
+    - rule: "并行优先：无依赖的子任务应并行执行"

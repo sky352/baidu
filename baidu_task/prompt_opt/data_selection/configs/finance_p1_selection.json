@@ -1,0 +1,23 @@
+{
+  "master_input": "/ssd3/qianxiyu/task/prompt_opt/data_selection_out/finance_p1_v2_temporal_bge/p1_master.jsonl",
+  "output_dir": "/ssd3/qianxiyu/task/prompt_opt/data_selection_out/finance_p1_v2_temporal_bge",
+  "embedding_model": "/ssd3/qianxiyu/.cache/huggingface/hub/models--BAAI--bge-large-zh-v1.5/snapshots/79e7739b6ab944e86d6171e44d24c997fc1e0116",
+  "device": "cuda",
+  "embedding_batch_size": 64,
+  "embedding_max_length": 512,
+  "embedding_dtype": "float16",
+  "seed": 42,
+  "dev_ratio": 0.2,
+  "dev_positive_rate": 0.107,
+  "proxy_folds": 5,
+  "proxy_max_features": 120000,
+  "proxy_suspect_fraction": 0.05,
+  "negative_ratio": 5.0,
+  "negative_clusters": 80,
+  "selection_fractions": {
+    "cluster_representative": 0.4,
+    "cross_label_boundary": 0.3,
+    "strong_signal_negative": 0.2,
+    "long_tail_coverage": 0.1
+  }
+}

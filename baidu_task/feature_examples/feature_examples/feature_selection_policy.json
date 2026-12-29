@@ -1,0 +1,29 @@
+{
+  "selector_version": "v1",
+  "general_coverage_threshold": 0.01,
+  "search_coverage_threshold": 0.005,
+  "minimum_support_count": 100,
+  "minimum_support_ratio": 0.002,
+  "near_constant_ratio": 0.999,
+  "non_finite_ratio_threshold": 0.5,
+  "drop_duplicates": true,
+  "drop_id_like": true,
+  "exception_families": {
+    "search_presence": {
+      "exempt_low_coverage": true,
+      "exempt_near_constant": false
+    },
+    "search_missingness": {
+      "exempt_low_coverage": true,
+      "exempt_near_constant": false
+    },
+    "search_temporal": {
+      "exempt_low_coverage": true,
+      "exempt_near_constant": false
+    },
+    "search_session": {
+      "exempt_low_coverage": true,
+      "exempt_near_constant": false
+    }
+  }
+}

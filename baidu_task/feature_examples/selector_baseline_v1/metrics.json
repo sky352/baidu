@@ -1,0 +1,54 @@
+{
+  "model": "LightGBM GBDT, 100 rounds, seed=42",
+  "feature_source": "prepared MEG + Search scalar features",
+  "selector_source_hash": "sha256:5dc88c3367a7fe6a3f0dcbc31ab06e6659dfac7986f3d941b76963ec7216a321",
+  "selector_policy_hash": "sha256:dbb2d39da32d7e93c9b40e92713722be7e78562aacdb88dcff7e2d819836fdee",
+  "train_rows": 50288,
+  "independent_rows": 202483,
+  "independent_labeled_rows": 202457,
+  "input_feature_count": 45,
+  "full_fit_selected_feature_count": 41,
+  "full_fit_removed_feature_count": 4,
+  "full_fit_removed_by_reason": {
+    "duplicate": 3,
+    "constant": 1,
+    "near_constant": 1
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "selected_feature_count": 41,
+      "removed_feature_count": 4,
+      "removed_by_reason": {
+        "duplicate": 3,
+        "constant": 1,
+        "near_constant": 1
+      }
+    },
+    {
+      "fold": 1,
+      "selected_feature_count": 41,
+      "removed_feature_count": 4,
+      "removed_by_reason": {
+        "duplicate": 3,
+        "constant": 1,
+        "near_constant": 1
+      }
+    },
+    {
+      "fold": 2,
+      "selected_feature_count": 41,
+      "removed_feature_count": 4,
+      "removed_by_reason": {
+        "duplicate": 3,
+        "constant": 1,
+        "near_constant": 1
+      }
+    }
+  ],
+  "oof_auc": 0.8733256511112996,
+  "independent_roc_auc": 0.45911343164114904,
+  "independent_prediction_std": 0.1183392640772967,
+  "prediction_path": "/ssd3/qianxiyu/task/feature_examples/selector_baseline_v1/independent_test_predictions.csv",
+  "oof_path": "/ssd3/qianxiyu/task/feature_examples/selector_baseline_v1/oof_predictions.csv"
+}

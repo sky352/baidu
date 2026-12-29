@@ -1,0 +1,89 @@
+# config.yaml
+# LoongFlow-ML configuration for the LightGBM Feature Engineering Iteration task.
+
+workspace_path: "/home/qianxiyu/task/LoongFlow/output/feature_examples_selector_smoke_20260901_retry5"
+
+# Global LLM configuration.
+llm_config:
+  url: "https://oneapi-comate.baidu-int.com/v1"
+  api_key: "REDACTED"
+  model: "gpt-5.6-terra"
+  context_length: 128000
+  max_tokens: 32768
+  prompt_token_price: 0.002
+  completion_token_price: 0.012
+
+# ------------------------------------------------------------------------------
+# Component definitions
+# ------------------------------------------------------------------------------
+
+planners:
+  ml_planner:
+    react_max_steps: 10
+    evo_coder_timeout: 1800
+
+executors:
+  ml_executor:
+    react_max_steps: 10
+    evo_coder_timeout: 7200
+
+summarizers:
+  ml_summary:
+    react_max_steps: 10
+
+# ------------------------------------------------------------------------------
+# Evolution process configuration
+# ------------------------------------------------------------------------------
+evolve:
+  planner_name: "ml_planner"
+  executor_name: "ml_executor"
+  summary_name: "ml_summary"
+
+  # --- Core Evolution Parameters ---
+  max_iterations: 1
+  target_score: 0.999
+  concurrency: 4
+
+  # --- Metadata (available in context.metadata) ---
+  metadata:
+    # Do not inherit seed_stages or a previous solution.  This run generates
+    # all six stages from the task contract while retaining fixed selector and
+    # baseline-helper contracts for comparability.
+    cold_start: true
+    # The runner owns task_data_path (<task>/public); generated stages receive
+    # stage_task_data_path so they can read raw data at the task root.
+    stage_task_data_path: /home/qianxiyu/task/feature_examples/feature_examples
+    feature_cache_dir: /home/qianxiyu/task/LoongFlow/output/feature_examples_process_feature_evolution_20260828_retry2/feature_cache
+    baseline_feature_count: 2346
+    baseline_feature_schema_hash: sha256:d1f5be00f67c39f6d538e1f2ed119e344c90107a875fee29b817a6a69d6f944a
+    feature_selector_source_path: /home/qianxiyu/task/LoongFlow/agents/ml_agent/feature_selection/selector.py
+    feature_selector_policy_path: /home/qianxiyu/task/feature_examples/feature_examples/feature_selection_policy.json
+    eda_cache_info_path: /home/qianxiyu/task/LoongFlow/output/feature_examples_selector_smoke_20260901_retry3/ae6f562b-5cc0-4c6e-980f-f2c5dc1546e4/eda/eda_info.txt
+    eda_cache_code_path: /home/qianxiyu/task/LoongFlow/output/feature_examples_selector_smoke_20260901_retry3/ae6f562b-5cc0-4c6e-980f-f2c5dc1546e4/eda/eda.py
+    reuse_eda_cache: true
+    optimization_constraints: |
+      Keep the data sources exactly MEG + Search; do not add BJH or any other
+      data source. Keep CPU LightGBM. Follow the task description and the
+      schema-aware feature contract. Train only from tougu_raw_data. Every
+      workflow must also emit independent_test_submission_file_path for
+      tougu_raw_data_test features without reading its label_map.json. The
+      The evolution score is training-only OOF ROC-AUC computed from
+      oof_submission.csv and oof_answer.csv. Independent-test predictions must
+      still be emitted label-blind, but independent-test labels and
+      independent ROC-AUC are reserved for a separate final-champion
+      acceptance step and must not be shown to the planner or summary. The
+      feature selector source and policy are immutable for this experiment:
+      every fold fits the same selector implementation on fold-training rows
+      only, then transforms validation and inference rows. Do not change its
+      thresholds, source, hash, or policy during evolution. Keep CPU LightGBM.
+      The planner and LLM may choose compatible feature transformations and
+      model settings using training-only OOF validation.
+
+  # --- Database Configuration ---
+  database:
+    storage_type: "in_memory"
+    num_islands: 4
+    population_size: 60
+    elite_archive_size: 25
+    checkpoint_interval: 5
+    sampling_weight_power: 1.0

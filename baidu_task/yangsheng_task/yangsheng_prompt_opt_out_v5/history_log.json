@@ -1,0 +1,1397 @@
+[
+  {
+    "round": 0,
+    "train_metrics": {
+      "total": 739,
+      "binary_accuracy": 0.9878,
+      "binary_accuracy_direct": 0.9878,
+      "binary_precision": 0.9963,
+      "binary_recall": 0.9873,
+      "binary_f1": 0.9918,
+      "tp": 543,
+      "fp": 2,
+      "fn": 7,
+      "tn": 187,
+      "三分类精确匹配准确率": 0.9608,
+      "exact_match": 710,
+      "macro_f1_3cls": 0.9547,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9547,
+          "recall": 0.987,
+          "f1": 0.9706
+        },
+        "泛健康": {
+          "precision": 0.973,
+          "recall": 0.8675,
+          "f1": 0.9172
+        },
+        "非养生": {
+          "precision": 0.9639,
+          "recall": 0.9894,
+          "f1": 0.9765
+        }
+      },
+      "gt_distribution": {
+        "养生": 384,
+        "泛健康": 166,
+        "非养生": 189,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 397,
+        "泛健康": 148,
+        "非养生": 194,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 16,
+        "泛健康 -> 非养生": 6,
+        "养生 -> 泛健康": 4,
+        "非养生 -> 养生": 2,
+        "养生 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "正类 -> 负类": 7,
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0018,
+      "l2_exact_match": 1,
+      "l2_total": 550,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "四季时令养生": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "valid_metrics": {
+      "total": 315,
+      "binary_accuracy": 0.9937,
+      "binary_accuracy_direct": 0.9937,
+      "binary_precision": 0.9915,
+      "binary_recall": 1.0,
+      "binary_f1": 0.9957,
+      "tp": 234,
+      "fp": 2,
+      "fn": 0,
+      "tn": 79,
+      "三分类精确匹配准确率": 0.9683,
+      "exact_match": 305,
+      "macro_f1_3cls": 0.9639,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9699,
+          "recall": 0.9817,
+          "f1": 0.9758
+        },
+        "泛健康": {
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "非养生": {
+          "precision": 1.0,
+          "recall": 0.9753,
+          "f1": 0.9875
+        }
+      },
+      "gt_distribution": {
+        "养生": 164,
+        "泛健康": 70,
+        "非养生": 81,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 166,
+        "泛健康": 70,
+        "非养生": 79,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 5,
+        "养生 -> 泛健康": 3,
+        "非养生 -> 泛健康": 2
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0043,
+      "l2_exact_match": 1,
+      "l2_total": 234,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "品牌评价": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "anchor_metrics": {
+      "total": 72,
+      "binary_accuracy": 0.9722,
+      "binary_accuracy_direct": 0.9722,
+      "binary_precision": 0.9792,
+      "binary_recall": 0.9792,
+      "binary_f1": 0.9792,
+      "tp": 47,
+      "fp": 1,
+      "fn": 1,
+      "tn": 23,
+      "三分类精确匹配准确率": 0.9306,
+      "exact_match": 67,
+      "macro_f1_3cls": 0.9302,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231
+        },
+        "泛健康": {
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091
+        },
+        "非养生": {
+          "precision": 0.9583,
+          "recall": 0.9583,
+          "f1": 0.9583
+        }
+      },
+      "gt_distribution": {
+        "养生": 24,
+        "泛健康": 24,
+        "非养生": 24,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 28,
+        "泛健康": 20,
+        "非养生": 24,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 3,
+        "非养生 -> 养生": 1,
+        "泛健康 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 1,
+        "正类 -> 负类": 1
+      },
+      "l2_accuracy": 0.0,
+      "l2_exact_match": 0,
+      "l2_total": 0,
+      "per_l2_class_metrics": {}
+    },
+    "train_bad_count": 607,
+    "valid_bad_count": 253
+  },
+  {
+    "round": 1,
+    "train_metrics": {
+      "total": 739,
+      "binary_accuracy": 0.9878,
+      "binary_accuracy_direct": 0.9878,
+      "binary_precision": 0.9963,
+      "binary_recall": 0.9873,
+      "binary_f1": 0.9918,
+      "tp": 543,
+      "fp": 2,
+      "fn": 7,
+      "tn": 187,
+      "三分类精确匹配准确率": 0.9608,
+      "exact_match": 710,
+      "macro_f1_3cls": 0.9547,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9547,
+          "recall": 0.987,
+          "f1": 0.9706
+        },
+        "泛健康": {
+          "precision": 0.973,
+          "recall": 0.8675,
+          "f1": 0.9172
+        },
+        "非养生": {
+          "precision": 0.9639,
+          "recall": 0.9894,
+          "f1": 0.9765
+        }
+      },
+      "gt_distribution": {
+        "养生": 384,
+        "泛健康": 166,
+        "非养生": 189,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 397,
+        "泛健康": 148,
+        "非养生": 194,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 16,
+        "泛健康 -> 非养生": 6,
+        "养生 -> 泛健康": 4,
+        "非养生 -> 养生": 2,
+        "养生 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "正类 -> 负类": 7,
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0018,
+      "l2_exact_match": 1,
+      "l2_total": 550,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "四季时令养生": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "valid_metrics": {
+      "total": 315,
+      "binary_accuracy": 0.9937,
+      "binary_accuracy_direct": 0.9937,
+      "binary_precision": 0.9915,
+      "binary_recall": 1.0,
+      "binary_f1": 0.9957,
+      "tp": 234,
+      "fp": 2,
+      "fn": 0,
+      "tn": 79,
+      "三分类精确匹配准确率": 0.9683,
+      "exact_match": 305,
+      "macro_f1_3cls": 0.9639,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9699,
+          "recall": 0.9817,
+          "f1": 0.9758
+        },
+        "泛健康": {
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "非养生": {
+          "precision": 1.0,
+          "recall": 0.9753,
+          "f1": 0.9875
+        }
+      },
+      "gt_distribution": {
+        "养生": 164,
+        "泛健康": 70,
+        "非养生": 81,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 166,
+        "泛健康": 70,
+        "非养生": 79,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 5,
+        "养生 -> 泛健康": 3,
+        "非养生 -> 泛健康": 2
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0043,
+      "l2_exact_match": 1,
+      "l2_total": 234,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "品牌评价": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "anchor_metrics": {
+      "total": 72,
+      "binary_accuracy": 0.9722,
+      "binary_accuracy_direct": 0.9722,
+      "binary_precision": 0.9792,
+      "binary_recall": 0.9792,
+      "binary_f1": 0.9792,
+      "tp": 47,
+      "fp": 1,
+      "fn": 1,
+      "tn": 23,
+      "三分类精确匹配准确率": 0.9306,
+      "exact_match": 67,
+      "macro_f1_3cls": 0.9302,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231
+        },
+        "泛健康": {
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091
+        },
+        "非养生": {
+          "precision": 0.9583,
+          "recall": 0.9583,
+          "f1": 0.9583
+        }
+      },
+      "gt_distribution": {
+        "养生": 24,
+        "泛健康": 24,
+        "非养生": 24,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 28,
+        "泛健康": 20,
+        "非养生": 24,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 3,
+        "非养生 -> 养生": 1,
+        "泛健康 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 1,
+        "正类 -> 负类": 1
+      },
+      "l2_accuracy": 0.0,
+      "l2_exact_match": 0,
+      "l2_total": 0,
+      "per_l2_class_metrics": {}
+    },
+    "train_bad_count": 607,
+    "valid_bad_count": 253,
+    "persistent_bad_count": 300,
+    "regression_bad_count": 0,
+    "accepted": false,
+    "candidate_valid_metrics": {
+      "total": 315,
+      "binary_accuracy": 0.9937,
+      "binary_accuracy_direct": 0.9937,
+      "binary_precision": 0.9915,
+      "binary_recall": 1.0,
+      "binary_f1": 0.9957,
+      "tp": 234,
+      "fp": 2,
+      "fn": 0,
+      "tn": 79,
+      "三分类精确匹配准确率": 0.9683,
+      "exact_match": 305,
+      "macro_f1_3cls": 0.9639,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9699,
+          "recall": 0.9817,
+          "f1": 0.9758
+        },
+        "泛健康": {
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "非养生": {
+          "precision": 1.0,
+          "recall": 0.9753,
+          "f1": 0.9875
+        }
+      },
+      "gt_distribution": {
+        "养生": 164,
+        "泛健康": 70,
+        "非养生": 81,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 166,
+        "泛健康": 70,
+        "非养生": 79,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 5,
+        "养生 -> 泛健康": 3,
+        "非养生 -> 泛健康": 2
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0043,
+      "l2_exact_match": 1,
+      "l2_total": 234,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "品牌评价": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "candidate_train_metrics": {
+      "total": 739,
+      "binary_accuracy": 0.9878,
+      "binary_accuracy_direct": 0.9878,
+      "binary_precision": 0.9963,
+      "binary_recall": 0.9873,
+      "binary_f1": 0.9918,
+      "tp": 543,
+      "fp": 2,
+      "fn": 7,
+      "tn": 187,
+      "三分类精确匹配准确率": 0.9608,
+      "exact_match": 710,
+      "macro_f1_3cls": 0.9547,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9547,
+          "recall": 0.987,
+          "f1": 0.9706
+        },
+        "泛健康": {
+          "precision": 0.973,
+          "recall": 0.8675,
+          "f1": 0.9172
+        },
+        "非养生": {
+          "precision": 0.9639,
+          "recall": 0.9894,
+          "f1": 0.9765
+        }
+      },
+      "gt_distribution": {
+        "养生": 384,
+        "泛健康": 166,
+        "非养生": 189,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 397,
+        "泛健康": 148,
+        "非养生": 194,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 16,
+        "泛健康 -> 非养生": 6,
+        "养生 -> 泛健康": 4,
+        "非养生 -> 养生": 2,
+        "养生 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "正类 -> 负类": 7,
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0018,
+      "l2_exact_match": 1,
+      "l2_total": 550,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "四季时令养生": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "accept_info": {
+      "cluster_goals": [
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=中医信号。代表 query：精血亏虚和肾阳虚区别；舌中凹陷跟肝脾不和脾胃气虚脾胃阳虚有关舌质红体内津液不足。目标：修复二级分类错误，正确的二级标签应为【中医体质调理】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：泛健康 -> 泛健康 / L2错分 / 触发标签=中医信号。代表 query：中医内科朱欣佚医生；张仲景国医馆心怡路门诊部一店中药收费处电话是多少。目标：修复二级分类错误，正确的二级标签应为【医疗机构/商业信息】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=其他。代表 query：女人肝胆湿热的症状；脾胃虚寒的根源在哪里。目标：修复二级分类错误，正确的二级标签应为【中医体质调理】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=其他。代表 query：五宝粉三七西洋参石斛丹参；生姜治胃寒绝密方子。目标：修复二级分类错误，正确的二级标签应为【药食同源/食疗】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=其他。代表 query：柴胡舒肝丸和龙胆泻肝丸的区别；香砂六君子能减肥吗。目标：修复二级分类错误，正确的二级标签应为【中成药/方剂咨询】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。"
+      ]
+    }
+  },
+  {
+    "round": 2,
+    "train_metrics": {
+      "total": 739,
+      "binary_accuracy": 0.9878,
+      "binary_accuracy_direct": 0.9878,
+      "binary_precision": 0.9963,
+      "binary_recall": 0.9873,
+      "binary_f1": 0.9918,
+      "tp": 543,
+      "fp": 2,
+      "fn": 7,
+      "tn": 187,
+      "三分类精确匹配准确率": 0.9608,
+      "exact_match": 710,
+      "macro_f1_3cls": 0.9547,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9547,
+          "recall": 0.987,
+          "f1": 0.9706
+        },
+        "泛健康": {
+          "precision": 0.973,
+          "recall": 0.8675,
+          "f1": 0.9172
+        },
+        "非养生": {
+          "precision": 0.9639,
+          "recall": 0.9894,
+          "f1": 0.9765
+        }
+      },
+      "gt_distribution": {
+        "养生": 384,
+        "泛健康": 166,
+        "非养生": 189,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 397,
+        "泛健康": 148,
+        "非养生": 194,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 16,
+        "泛健康 -> 非养生": 6,
+        "养生 -> 泛健康": 4,
+        "非养生 -> 养生": 2,
+        "养生 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "正类 -> 负类": 7,
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0018,
+      "l2_exact_match": 1,
+      "l2_total": 550,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "四季时令养生": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "valid_metrics": {
+      "total": 315,
+      "binary_accuracy": 0.9937,
+      "binary_accuracy_direct": 0.9937,
+      "binary_precision": 0.9915,
+      "binary_recall": 1.0,
+      "binary_f1": 0.9957,
+      "tp": 234,
+      "fp": 2,
+      "fn": 0,
+      "tn": 79,
+      "三分类精确匹配准确率": 0.9683,
+      "exact_match": 305,
+      "macro_f1_3cls": 0.9639,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9699,
+          "recall": 0.9817,
+          "f1": 0.9758
+        },
+        "泛健康": {
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "非养生": {
+          "precision": 1.0,
+          "recall": 0.9753,
+          "f1": 0.9875
+        }
+      },
+      "gt_distribution": {
+        "养生": 164,
+        "泛健康": 70,
+        "非养生": 81,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 166,
+        "泛健康": 70,
+        "非养生": 79,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 5,
+        "养生 -> 泛健康": 3,
+        "非养生 -> 泛健康": 2
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0043,
+      "l2_exact_match": 1,
+      "l2_total": 234,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "品牌评价": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "anchor_metrics": {
+      "total": 72,
+      "binary_accuracy": 0.9722,
+      "binary_accuracy_direct": 0.9722,
+      "binary_precision": 0.9792,
+      "binary_recall": 0.9792,
+      "binary_f1": 0.9792,
+      "tp": 47,
+      "fp": 1,
+      "fn": 1,
+      "tn": 23,
+      "三分类精确匹配准确率": 0.9306,
+      "exact_match": 67,
+      "macro_f1_3cls": 0.9302,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231
+        },
+        "泛健康": {
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091
+        },
+        "非养生": {
+          "precision": 0.9583,
+          "recall": 0.9583,
+          "f1": 0.9583
+        }
+      },
+      "gt_distribution": {
+        "养生": 24,
+        "泛健康": 24,
+        "非养生": 24,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 28,
+        "泛健康": 20,
+        "非养生": 24,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 3,
+        "非养生 -> 养生": 1,
+        "泛健康 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 1,
+        "正类 -> 负类": 1
+      },
+      "l2_accuracy": 0.0,
+      "l2_exact_match": 0,
+      "l2_total": 0,
+      "per_l2_class_metrics": {}
+    },
+    "train_bad_count": 607,
+    "valid_bad_count": 253,
+    "persistent_bad_count": 300,
+    "regression_bad_count": 0,
+    "accepted": false,
+    "candidate_valid_metrics": {
+      "total": 315,
+      "binary_accuracy": 0.9937,
+      "binary_accuracy_direct": 0.9937,
+      "binary_precision": 0.9915,
+      "binary_recall": 1.0,
+      "binary_f1": 0.9957,
+      "tp": 234,
+      "fp": 2,
+      "fn": 0,
+      "tn": 79,
+      "三分类精确匹配准确率": 0.9683,
+      "exact_match": 305,
+      "macro_f1_3cls": 0.9639,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9699,
+          "recall": 0.9817,
+          "f1": 0.9758
+        },
+        "泛健康": {
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "非养生": {
+          "precision": 1.0,
+          "recall": 0.9753,
+          "f1": 0.9875
+        }
+      },
+      "gt_distribution": {
+        "养生": 164,
+        "泛健康": 70,
+        "非养生": 81,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 166,
+        "泛健康": 70,
+        "非养生": 79,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 5,
+        "养生 -> 泛健康": 3,
+        "非养生 -> 泛健康": 2
+      },
+      "binary_confusion_top": {
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0043,
+      "l2_exact_match": 1,
+      "l2_total": 234,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "品牌评价": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "candidate_train_metrics": {
+      "total": 739,
+      "binary_accuracy": 0.9878,
+      "binary_accuracy_direct": 0.9878,
+      "binary_precision": 0.9963,
+      "binary_recall": 0.9873,
+      "binary_f1": 0.9918,
+      "tp": 543,
+      "fp": 2,
+      "fn": 7,
+      "tn": 187,
+      "三分类精确匹配准确率": 0.9608,
+      "exact_match": 710,
+      "macro_f1_3cls": 0.9547,
+      "per_class_metrics": {
+        "养生": {
+          "precision": 0.9547,
+          "recall": 0.987,
+          "f1": 0.9706
+        },
+        "泛健康": {
+          "precision": 0.973,
+          "recall": 0.8675,
+          "f1": 0.9172
+        },
+        "非养生": {
+          "precision": 0.9639,
+          "recall": 0.9894,
+          "f1": 0.9765
+        }
+      },
+      "gt_distribution": {
+        "养生": 384,
+        "泛健康": 166,
+        "非养生": 189,
+        "其他": 0
+      },
+      "pred_distribution": {
+        "养生": 397,
+        "泛健康": 148,
+        "非养生": 194,
+        "其他": 0
+      },
+      "confusion_top": {
+        "泛健康 -> 养生": 16,
+        "泛健康 -> 非养生": 6,
+        "养生 -> 泛健康": 4,
+        "非养生 -> 养生": 2,
+        "养生 -> 非养生": 1
+      },
+      "binary_confusion_top": {
+        "正类 -> 负类": 7,
+        "负类 -> 正类": 2
+      },
+      "l2_accuracy": 0.0018,
+      "l2_exact_match": 1,
+      "l2_total": 550,
+      "per_l2_class_metrics": {
+        "中医体质调理": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "中成药/方剂咨询": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "养生动作/方法": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗机构/商业信息": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医疗检查/手术相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "医美/注射类": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "四季时令养生": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "抗衰保健品(非传统)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "疾病管理/治疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "经络穴位/典籍": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药品相关": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "药食同源/食疗": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "accept_info": {
+      "cluster_goals": [
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=中医信号。代表 query：精血亏虚和肾阳虚区别；舌中凹陷跟肝脾不和脾胃气虚脾胃阳虚有关舌质红体内津液不足。目标：修复二级分类错误，正确的二级标签应为【中医体质调理】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：泛健康 -> 泛健康 / L2错分 / 触发标签=中医信号。代表 query：中医内科朱欣佚医生；张仲景国医馆心怡路门诊部一店中药收费处电话是多少。目标：修复二级分类错误，正确的二级标签应为【医疗机构/商业信息】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=其他。代表 query：女人肝胆湿热的症状；脾胃虚寒的根源在哪里。目标：修复二级分类错误，正确的二级标签应为【中医体质调理】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=其他。代表 query：五宝粉三七西洋参石斛丹参；生姜治胃寒绝密方子。目标：修复二级分类错误，正确的二级标签应为【药食同源/食疗】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。",
+        "【错误簇定向修复】重点修复错误簇：养生 -> 养生 / L2错分 / 触发标签=其他。代表 query：柴胡舒肝丸和龙胆泻肝丸的区别；香砂六君子能减肥吗。目标：修复二级分类错误，正确的二级标签应为【中成药/方剂咨询】。检查二级标签定义边界，补充区分规则，不要影响一级分类准确率。"
+      ]
+    }
+  }
+]

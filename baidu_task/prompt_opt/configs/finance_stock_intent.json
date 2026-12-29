@@ -1,0 +1,104 @@
+{
+  "name": "finance_advisor_education_conversion",
+  "runtime_defaults": {
+    "input": "/ssd3/qianxiyu/task/prompt_opt/data_selection_out/finance_p1_v2_temporal_bge/p1_opt_selected.jsonl",
+    "prior_errors": "",
+    "out_dir": "/ssd3/qianxiyu/task/prompt_opt/finance_prompt_opt_out",
+    "rounds": 5,
+    "batch_size": 64,
+    "valid_ratio": 0.2,
+    "seed": 42,
+    "n_candidates": 3,
+    "search_mode": "mcts",
+    "mcts_iterations": 0,
+    "mcts_ucb_c": 1.4,
+    "mcts_max_depth": 2,
+    "enable_regression_refine": true,
+    "max_refine_attempts": 2,
+    "pareto_frontier_size": 5,
+    "regression_l2_soft_penalty": 0.002,
+    "init_rule_paths": []
+  },
+  "optimization": {
+    "objective_mode": "weighted",
+    "objective_weights": {
+      "binary_precision": 0.58,
+      "binary_recall": 0.42
+    },
+    "min_binary_precision": 0.25,
+    "min_binary_recall": 0.05
+  },
+  "input": {
+    "format": "jsonl",
+    "query_path": "messages.0.content",
+    "gold_l1_path": "messages.1.content",
+    "query_transforms": [
+      {
+        "type": "after_marker",
+        "marker": "搜索行为："
+      },
+      {
+        "type": "strip"
+      }
+    ],
+    "gold_l1_transforms": [
+      {
+        "type": "strip"
+      }
+    ]
+  },
+  "output": {
+    "l1_fields": ["label"],
+    "l2_fields": []
+  },
+  "labels": {
+    "l1": ["0", "1"],
+    "positive_l1": ["1"],
+    "l2_by_l1": {}
+  },
+  "aliases": {
+    "l1": {
+      "0": "0",
+      "1": "1",
+      "否": "0",
+      "是": "1"
+    },
+    "l2": {}
+  },
+  "query_trigger_patterns": [
+    {
+      "name": "外部支持需求",
+      "pattern": "投顾|荐股|股票老师|投资顾问|诊股|带单|股票群|荐股群|咨询|陪伴|方案|怎么办"
+    },
+    {
+      "name": "系统学习需求",
+      "pattern": "投教|课程|训练营|培训|系统学习|入门|选股方法|交易体系|直播课|学习群"
+    },
+    {
+      "name": "决策痛点",
+      "pattern": "被套|解套|亏损|回本|补仓|割肉|止损|止盈|仓位|买入|卖出|持有|目标价"
+    },
+    {
+      "name": "自主资讯研究",
+      "pattern": "行情|指数|公告|财报|股吧|基金|ETF|贵金属|技术指标|新闻|消息|代码|走势"
+    },
+    {
+      "name": "时序行为",
+      "pattern": "距观察时点|与上一条间隔|近7天同词|分钟|小时|序列起点"
+    }
+  ],
+  "faq": {
+    "enabled": false,
+    "paths": [],
+    "active_only": false,
+    "top_k": 0
+  },
+  "prompt_template": "# 角色设定\n你是一个用户级证券业务转化倾向识别模型。\n\n# 任务目标\n根据同一用户最近7天的完整证券搜索轨迹，结合查询内容、精确时间间隔、行为密度、跨时段持续性、主题连贯性和意图演进，判断其是否具有较高的股票投顾或投教业务转化可能。该任务不是判断用户是否炒股，也不是单条query关键词分类。\n\n[RULES]\n{rules_text}\n[/RULES]\n\n# 输入数据\n用户搜索序列：\n{query}\n\n# 输出要求\n- 你必须只输出一个合法 JSON 对象，不要输出任何多余文字。\n- 不要使用 ```json 或 ``` 包裹，不要输出代码块。\n- label 必须是整数 0 或 1。\n- reason 需要简短概括决定标签的序列级证据。\n- JSON 结构如下：\n{{\"label\": 0 或 1, \"reason\": \"简短理由\"}}\n\n请直接给出上述 JSON。",
+  "default_rules_text": "【1. 标签边界】\n1. label=1 表示完整轨迹显示用户较可能转化为股票投顾或投教客户；label=0 表示证据不足。判断对象是用户级转化倾向，不是单条搜索的股票意图。\n2. 普通投资活跃、个股研究或一次性买卖问题都不自动等于目标客户；任何单个关键词也不得直接决定标签。\n3. 只能使用真实轨迹，不得脑补用户持仓、亏损、付费意愿或未出现的行为。\n\n【2. 时序分析】\n1. 事件按从早到晚排列。先按时间间隔识别短时搜索会话，再比较不同会话之间的主题延续和意图变化。\n2. 短时间密集搜索表示即时关注，跨时段或跨天重复表示持续需求；二者只有与内容方向结合才有意义。\n3. 重点识别是否从自主资讯研究逐渐转向决策困难、寻求外部建议、持续陪伴或系统学习。近期行为更能代表当前状态，但不能简单忽略较早轨迹。\n\n【3. 正类证据】\n1. 围绕真实持仓、买卖、仓位、亏损或解套问题反复求助，并表现出希望他人给出方案、诊断或持续指导。\n2. 多个相关会话持续寻找、比较或验证投顾、荐股、老师、咨询、社群等外部服务，且上下文体现使用需求。\n3. 从零散知识查询发展为持续、成体系的学习需求，并进一步寻找课程、训练营、直播、社群或投教服务。\n4. 没有显式服务词时，只有当决策依赖、痛点紧迫、行为密度、跨时段持续和主题演进形成相互支持的组合证据，才倾向判1。\n\n【4. 负类边界】\n1. 行情、代码、公告、财报、新闻、股吧、指数、基金、ETF、贵金属或技术指标等自主资讯浏览，通常判0。\n2. 查询很多股票、频繁看盘、研究龙头或预测走势，即使行为密集，只要仍是自主研究且没有持续外部支持或系统学习需求，仍判0。\n3. 孤立的能买吗、目标价、长期持有、选股技巧等问题证据不足；服务名称、投诉、骗局、资质、收费等词也必须结合上下文，不能自动判1。\n4. 多条主题无关、时间上零散或只出现一次的弱信号，不应拼接成正类。\n\n【5. 综合决策】\n先概括主要会话和时间结构，再判断主题是否持续、意图是否升级、是否出现决策依赖或系统学习需求，同时检查自主研究等反证。只有整体正向证据明显超过反证时判1；边界不清时判0。\n\n【6. 输出】\n只输出包含label和reason的JSON；reason简短说明关键的时序与内容组合证据。",
+  "required_rule_markers": [],
+  "candidate_goals": [
+    "优化时序聚合：利用搜索间隔、短时密度、跨天持续和从早到晚的意图演进，修正忽略时间结构导致的FP/FN。",
+    "优化转化边界：区分高活跃自主研究用户与真正需要外部建议、持续陪伴或服务比较的潜在投顾客户，优先减少FP。",
+    "优化隐式高价值召回：在没有显式投顾或课程词时，根据决策依赖、痛点、主题连贯性、持续性和系统学习轨迹的组合证据识别正类，避免只靠服务关键词。"
+  ]
+}

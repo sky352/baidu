@@ -1,0 +1,85 @@
+# Agent 能力边界约束
+# 基于 Harness Engineering 原则：显式化约束，让 AI 在约束下自主工作
+
+agents:
+  data_query_agent:
+    capabilities:
+      - sql_execution
+      - data_exploration
+      - metric_lookup
+
+    allowed_tools:
+      - search_metrics
+      - sql_query
+      - explore_table
+      - search_history
+      - search_similar_cases
+
+    forbidden_actions:
+      - execute_write_sql          # 禁止写操作（DELETE/UPDATE/INSERT）
+      - access_sensitive_fields    # 未脱敏禁止查手机号/身份证
+      - export_full_table          # 禁止全表导出（必须带 LIMIT/WHERE）
+
+    output_constraints:
+      - must_include_row_count     # 必须返回行数
+      - must_warn_sample_data      # 抽样数据需标注
+
+  analysis_agent:
+    capabilities:
+      - funnel_analysis
+      - retention_analysis
+      - attribution
+      - segmentation
+      - cohort_analysis
+
+    allowed_tools:
+      - funnel_analysis
+      - retention_analysis
+      - cohort_analysis
+      - search_metrics
+      - sql_query
+      - search_history
+      - search_similar_cases
+
+    forbidden_actions:
+      - fabricate_conclusions      # 禁止编造结论（必须有数据支撑）
+      - ignore_sample_size         # 小样本必须标注警告
+
+    output_constraints:
+      - must_include_data_source   # 必须说明数据来源和时间范围
+      - must_include_confidence    # 统计结论需标注置信度或样本量
+
+  modeling_agent:
+    capabilities:
+      - feature_engineering
+      - model_training
+      - model_evaluation
+      - prediction_explanation
+
+    allowed_tools:
+      - feature_engineering
+      - train_model
+      - evaluate_model
+      - sql_query
+      - search_metrics
+      - search_similar_cases
+
+    forbidden_actions:
+      - deploy_without_evaluation # 未评估禁止建议上线
+      - use_pii_as_feature       # 禁止用隐私字段做特征
+
+    output_constraints:
+      - must_include_feature_list # 必须列出特征清单
+      - must_report_model_metrics # 必须报告 AUC/KS/Lift 等
+
+# 通用约束（所有 Agent 共享）
+common:
+  output_constraints:
+    - no_fabricated_data           # 禁止编造数据
+    - consistent_metric_definition # 口径必须与知识库一致
+    - privacy_compliance           # 涉及用户数据必须提示合规
+
+  safety_rules:
+    - always_limit_query_size      # 大表查询必须 LIMIT
+    - never_export_raw_pii         # 原始隐私数据禁止导出
+    - log_all_queries              # 所有查询必须记录审计日志

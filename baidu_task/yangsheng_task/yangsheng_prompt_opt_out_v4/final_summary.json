@@ -1,0 +1,135 @@
+{
+  "best_train_metrics": {
+    "total": 747,
+    "binary_accuracy": 0.9612,
+    "binary_accuracy_direct": 0.9612,
+    "binary_precision": 0.9511,
+    "binary_recall": 0.9962,
+    "binary_f1": 0.9731,
+    "tp": 525,
+    "fp": 27,
+    "fn": 2,
+    "tn": 193,
+    "三分类精确匹配准确率": 0.8929,
+    "exact_match": 667,
+    "macro_f1_3cls": 0.8762,
+    "per_class_metrics": {
+      "养生": {
+        "precision": 0.8972,
+        "recall": 0.9484,
+        "f1": 0.9221
+      },
+      "泛健康非养生": {
+        "precision": 0.7669,
+        "recall": 0.7862,
+        "f1": 0.7764
+      },
+      "非养生": {
+        "precision": 0.9897,
+        "recall": 0.8773,
+        "f1": 0.9301
+      }
+    },
+    "gt_distribution": {
+      "养生": 368,
+      "泛健康非养生": 159,
+      "非养生": 220,
+      "其他": 0
+    },
+    "pred_distribution": {
+      "养生": 389,
+      "泛健康非养生": 163,
+      "非养生": 195,
+      "其他": 0
+    },
+    "confusion_top": {
+      "泛健康非养生 -> 养生": 33,
+      "非养生 -> 泛健康非养生": 20,
+      "养生 -> 泛健康非养生": 18,
+      "非养生 -> 养生": 7,
+      "养生 -> 非养生": 1,
+      "泛健康非养生 -> 非养生": 1
+    },
+    "binary_confusion_top": {
+      "负类 -> 正类": 27,
+      "正类 -> 负类": 2
+    }
+  },
+  "best_valid_metrics": {
+    "total": 319,
+    "binary_accuracy": 0.9749,
+    "binary_accuracy_direct": 0.9749,
+    "binary_precision": 0.9657,
+    "binary_recall": 1.0,
+    "binary_f1": 0.9825,
+    "tp": 225,
+    "fp": 8,
+    "fn": 0,
+    "tn": 86,
+    "三分类精确匹配准确率": 0.8997,
+    "exact_match": 287,
+    "macro_f1_3cls": 0.8866,
+    "per_class_metrics": {
+      "养生": {
+        "precision": 0.8963,
+        "recall": 0.9363,
+        "f1": 0.9159
+      },
+      "泛健康非养生": {
+        "precision": 0.7826,
+        "recall": 0.7941,
+        "f1": 0.7883
+      },
+      "非养生": {
+        "precision": 1.0,
+        "recall": 0.9149,
+        "f1": 0.9556
+      }
+    },
+    "gt_distribution": {
+      "养生": 157,
+      "泛健康非养生": 68,
+      "非养生": 94,
+      "其他": 0
+    },
+    "pred_distribution": {
+      "养生": 164,
+      "泛健康非养生": 69,
+      "非养生": 86,
+      "其他": 0
+    },
+    "confusion_top": {
+      "泛健康非养生 -> 养生": 14,
+      "养生 -> 泛健康非养生": 10,
+      "非养生 -> 泛健康非养生": 5,
+      "非养生 -> 养生": 3
+    },
+    "binary_confusion_top": {
+      "负类 -> 正类": 8
+    }
+  },
+  "best_rules_path": "./yangsheng_prompt_opt_out_v4/best_rules.txt",
+  "elapsed_sec": 887.68,
+  "train_size": 747,
+  "valid_size": 319,
+  "best_valid_exact_3cls": 0.8997,
+  "best_valid_binary_acc": 0.9749,
+  "best_valid_combined_score": 0.9335,
+  "max_rule_expand_ratio": 2.1,
+  "best_rules_complexity": {
+    "n_chars": 889,
+    "n_lines": 30,
+    "repeated_terms_overuse": 31,
+    "keyword_counts": {
+      "判养生": 1,
+      "判泛健康": 4,
+      "判非养生": 6,
+      "默认": 1,
+      "优先": 1,
+      "只有": 1,
+      "不确定": 1,
+      "通常": 1
+    },
+    "complexity_score": 3.289
+  }
+}

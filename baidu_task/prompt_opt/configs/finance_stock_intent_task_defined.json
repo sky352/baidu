@@ -1,0 +1,41 @@
+{
+  "name": "finance_stock_advisor_task_defined",
+  "input": {
+    "format": "jsonl",
+    "query_path": "messages.0.content",
+    "gold_l1_path": "messages.1.content",
+    "query_transforms": [
+      {
+        "type": "after_marker",
+        "marker": "搜索行为："
+      },
+      {
+        "type": "strip"
+      }
+    ],
+    "gold_l1_transforms": [
+      {
+        "type": "strip"
+      }
+    ]
+  },
+  "output": {
+    "l1_fields": ["label"],
+    "l2_fields": []
+  },
+  "labels": {
+    "l1": ["0", "1"],
+    "positive_l1": ["1"],
+    "l2_by_l1": {}
+  },
+  "aliases": {
+    "l1": {
+      "0": "0",
+      "1": "1"
+    },
+    "l2": {}
+  },
+  "prompt_template": "[TASK_DEFINITION]\n输入是同一用户最近7天按时间排列的完整搜索行为，包含查询内容及行为间隔。\nlabel=1 表示从完整行为序列看，用户存在股票投资建议、股票推荐或持续外部决策支持需求，因而可能转化为股票投顾客户。\nlabel=0 表示完整行为序列不足以支持上述判断。仅有证券相关兴趣、行情浏览、个股研究或交易活跃，不等同于股票投顾需求。\n判断对象是用户级完整序列，不是单条查询或关键词。应综合利用内容、时间间隔、跨时段持续性和意图变化。\n[/TASK_DEFINITION]\n\n[RULES]\n{rules_text}\n[/RULES]\n\n输入：\n{query}\n\n按照任务定义和规则预测标签。只输出合法 JSON：{{\"label\": 0 或 1, \"reason\": \"简短理由\"}}",
+  "default_rules_text": "根据任务定义和带标签样本归纳判定规则，并将规则应用于新输入。",
+  "required_rule_markers": []
+}

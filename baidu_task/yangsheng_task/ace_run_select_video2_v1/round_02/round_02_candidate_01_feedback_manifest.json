@@ -1,0 +1,110 @@
+{
+  "batch_count": 1,
+  "selected_count": 14,
+  "unique_count": 14,
+  "bucket_counts": {
+    "dev/P1-validation\t误判(负->正)": 1,
+    "source/P1-opt\t漏判(正->负)": 2,
+    "source/P1-opt\t误判(负->正)": 11
+  },
+  "samples": [
+    {
+      "sample_id": "fbdf872328b6",
+      "feedback_split": "dev/P1-validation",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "2f26afd2c8ae"
+    },
+    {
+      "sample_id": "b983add74154",
+      "feedback_split": "source/P1-opt",
+      "error_type": "漏判(正->负)",
+      "batch_index": 0,
+      "query_hash": "9baf4664d3a3"
+    },
+    {
+      "sample_id": "bb27819254d4",
+      "feedback_split": "source/P1-opt",
+      "error_type": "漏判(正->负)",
+      "batch_index": 0,
+      "query_hash": "3ab425568683"
+    },
+    {
+      "sample_id": "ef31c1cb3c7b",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "28d6cd069587"
+    },
+    {
+      "sample_id": "11c5b4692257",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "d53ca75692e4"
+    },
+    {
+      "sample_id": "2cc8ec47c79d",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "da3a780492a2"
+    },
+    {
+      "sample_id": "475808a5eb7e",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "e36b96e32bcb"
+    },
+    {
+      "sample_id": "22cb74c1cbac",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "9957d2ba84a4"
+    },
+    {
+      "sample_id": "b5471d583657",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "fc4537bcbe99"
+    },
+    {
+      "sample_id": "87fc1e543f84",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "fbea06bded6a"
+    },
+    {
+      "sample_id": "dea90d950698",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "e9bc9f646ff2"
+    },
+    {
+      "sample_id": "c45c5e42a1e0",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "e28959845770"
+    },
+    {
+      "sample_id": "6dd09bf0e7c5",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "550042d1ac99"
+    },
+    {
+      "sample_id": "6b6a353632a7",
+      "feedback_split": "source/P1-opt",
+      "error_type": "误判(负->正)",
+      "batch_index": 0,
+      "query_hash": "486ff28ae32b"
+    }
+  ]
+}

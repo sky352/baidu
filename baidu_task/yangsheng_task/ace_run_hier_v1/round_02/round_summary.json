@@ -1,0 +1,29 @@
+{
+  "round": 2,
+  "parent_id": "baseline",
+  "candidate_ids": [
+    "round_02_candidate_01",
+    "round_02_candidate_02"
+  ],
+  "evaluated_candidate_ids": [
+    "round_02_candidate_01",
+    "round_02_candidate_02"
+  ],
+  "pareto_frontier": [
+    "baseline"
+  ],
+  "winner_id": "baseline",
+  "accepted": false,
+  "selection_objective": {
+    "mode": "hierarchical",
+    "formula": "hierarchical_f1; tie_break=joint_accuracy,l2_accuracy,macro_f1_l2",
+    "guards": {
+      "l1_accuracy_drop": 0.002,
+      "macro_f1_l1_drop": 0.002,
+      "binary_f1_drop": 0.001
+    }
+  },
+  "parent_selection_score": 0.9128,
+  "winner_selection_score": 0.9128,
+  "score_gain": 0.0
+}

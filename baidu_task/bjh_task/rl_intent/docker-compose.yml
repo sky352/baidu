@@ -1,0 +1,35 @@
+services:
+  rl-intent:
+    image: modelscope-registry.cn-hangzhou.cr.aliyuncs.com/modelscope-repo/modelscope:ubuntu22.04-cuda12.9.1-py311-torch2.8.0-vllm0.11.0-modelscope1.32.0-swift3.11.3
+    ipc: host
+    shm_size: "32gb"
+    stdin_open: true
+    tty: true
+    working_dir: /workspace/rl_intent
+    environment:
+      PROJECT_DIR: /workspace/rl_intent
+      MODEL_DIR: /models/Qwen3-30B-A3B-Instruct-2507
+      RAW_DATA_PATH: /workspace/task_root/ys_dialog_filter_assist_0227_pos.json
+      OUTPUT_DIR: /workspace/rl_intent/checkpoints
+      TRAINER_GPUS: "0"
+      ROLLOUT_GPUS: "1,2,3,4"
+      EVAL_GPUS: "2,3"
+      VLLM_HOST: "127.0.0.1"
+      VLLM_PORT: "8000"
+      VLLM_TP_SIZE: "4"
+      VLLM_GPU_MEMORY_UTILIZATION: "0.8"
+      VLLM_MAX_MODEL_LEN: "1024"
+      VLLM_ENFORCE_EAGER: "True"
+      PYTHONPATH: /workspace/rl_intent
+    volumes:
+      - /home/qianxiyu/task/call_analyse_task/rl_intent:/workspace/rl_intent
+      - /home/qianxiyu/task/call_analyse_task:/workspace/task_root
+      - /home/qianxiyu/Qwen3-30B-A3B-Instruct-2507:/models/Qwen3-30B-A3B-Instruct-2507
+      - /home/qianxiyu/.cache/huggingface:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

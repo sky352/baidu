@@ -1,0 +1,27 @@
+{
+  "task_name": "finance_advisor_conversion_temporal_p2_dev",
+  "task_config": "/ssd3/qianxiyu/task/prompt_opt/configs/finance_stock_intent.json",
+  "model_path": "/ssd3/qianxiyu/Qwen3-30B-A3B-Instruct-2507",
+  "init_rules": "/ssd3/qianxiyu/task/prompt_opt/rules/finance_advisor_conversion_baseline.txt",
+  "source_input": "/ssd3/qianxiyu/task/prompt_opt/data_selection_out/finance_p1_v2_temporal_bge/p1_opt_selected.jsonl",
+  "dev_input": "/ssd3/qianxiyu/task/prompt_opt/data_selection_out/finance_p2_v3_temporal_validation/p2_dev_seed42.jsonl",
+  "holdout_input": "/ssd3/qianxiyu/task/prompt_opt/data_selection_out/finance_p2_v3_temporal_validation/p2_holdout_seed42.jsonl",
+  "out_dir": "/ssd3/qianxiyu/task/prompt_opt/finance_ace_temporal_p2dev_out",
+  "seed": 42,
+  "num_rounds": 3,
+  "num_candidates": 3,
+  "max_candidate_attempts": 2,
+  "rewrite": {
+    "mode": "free_text_length_only",
+    "min_length_ratio": 0.55,
+    "max_length_ratio": 1.35
+  },
+  "runtime": {
+    "batch_size": 512,
+    "tp_size": 2,
+    "gpu_memory_utilization": 0.9,
+    "max_model_len": 32768,
+    "enforce_eager": true
+  },
+  "strict_same_parent_holdout_ab": true
+}

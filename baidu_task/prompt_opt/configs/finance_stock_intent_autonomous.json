@@ -1,0 +1,41 @@
+{
+  "name": "finance_binary_label_induction_autonomous",
+  "input": {
+    "format": "jsonl",
+    "query_path": "messages.0.content",
+    "gold_l1_path": "messages.1.content",
+    "query_transforms": [
+      {
+        "type": "after_marker",
+        "marker": "搜索行为："
+      },
+      {
+        "type": "strip"
+      }
+    ],
+    "gold_l1_transforms": [
+      {
+        "type": "strip"
+      }
+    ]
+  },
+  "output": {
+    "l1_fields": ["label"],
+    "l2_fields": []
+  },
+  "labels": {
+    "l1": ["0", "1"],
+    "positive_l1": ["1"],
+    "l2_by_l1": {}
+  },
+  "aliases": {
+    "l1": {
+      "0": "0",
+      "1": "1"
+    },
+    "l2": {}
+  },
+  "prompt_template": "[RULES]\n{rules_text}\n[/RULES]\n\n输入：\n{query}\n\n按照规则预测标签。只输出合法 JSON：{{\"label\": 0 或 1, \"reason\": \"简短理由\"}}",
+  "default_rules_text": "根据带标签样本归纳判定规则，并将规则应用于新输入。",
+  "required_rule_markers": []
+}

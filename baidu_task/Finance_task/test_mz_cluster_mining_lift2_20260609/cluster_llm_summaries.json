@@ -1,0 +1,4976 @@
+{
+  "source": "/ssd3/qianxiyu/task/Finance_task/test_mz_cluster_mining_lift2_20260609/query_cluster_summary.json",
+  "model": "/ssd3/qianxiyu/Qwen3-30B-A3B-Instruct-2507",
+  "summaries": [
+    {
+      "cluster_id": 27,
+      "cluster_metrics": {
+        "cluster_id": 27,
+        "is_positive_cluster": true,
+        "confidence_lift": 30.6749,
+        "pos_neg_ratio": 0.066667,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.0625,
+        "pos_query_count": 1,
+        "neg_query_count": 15,
+        "total_query_count": 16,
+        "unique_query_count": 16,
+        "pos_user_count": 1,
+        "neg_user_count": 14,
+        "top_terms": [
+          "一次",
+          "限制",
+          "量有",
+          "卖出",
+          "有限制吗",
+          "有限制",
+          "限制吗",
+          "制吗",
+          "量",
+          "股票一",
+          "有限",
+          "票一"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            13
+          ],
+          [
+            "金融|平台中介|",
+            1
+          ],
+          [
+            "金融|银行业|",
+            1
+          ],
+          [
+            "金融|外汇类|",
+            1
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "转款有限制吗",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "个人购买股票数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "高测股份购买有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "你信收入有限制吗转账有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "期货涨幅有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股票一次卖出量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "龙虎榜上榜数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股票gdr买卖有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "科创涨跌幅有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "t1对卖出有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "申购新股数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股票卖出数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股票卖出有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "基金持有数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "港股一次买多少有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "购买美元有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "转款有限制吗",
+            "pos_query_count": 1,
+            "neg_query_count": 0
+          },
+          {
+            "query": "个人购买股票数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "高测股份购买有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "你信收入有限制吗转账有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "期货涨幅有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股票一次卖出量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "龙虎榜上榜数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股票gdr买卖有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "科创涨跌幅有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "t1对卖出有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "申购新股数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股票卖出数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股票卖出有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "基金持有数量有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "港股一次买多少有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "购买美元有限制吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 27,\n  \"theme\": \"关注交易规则与额度限制的用户\",\n  \"crowd_profile\": \"用户主要关注股票、基金、期货等金融产品在买卖、申购、转款等环节的额度、数量、频率等交易限制规则，表现出对操作边界和合规性的高度关注，属于交易行为前置的规则确认型用户，而非主动选股或投资决策需求。\",\n  \"positive_signals\": [\n    \"query中包含‘转款有限制吗’且为正样本，表明用户在确认资金划转的合规边界，可能涉及大额操作或跨市场交易\",\n    \"query中明确提及‘一次’‘数量’‘卖出量’等量化词，反映用户在评估单次交易的上限，具有实际操作前的规则确认意图\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"‘个人购买股票数量有限制吗’属于典型规则咨询，不涉及选股或推荐需求\",\n    \"‘科创涨跌幅有限制吗’‘t1对卖出有限制吗’等为市场机制类问题，属于基础规则查询，非投顾或选股意图\"\n  ],\n  \"rules\": [\n    \"若 query 中包含‘限制’‘数量’‘一次’‘卖出’‘转款’等关键词，且未出现‘推荐’‘选股’‘买入’‘上涨’‘涨’‘收益’等决策类词汇，则判定为规则咨询类，不触发推荐意图\",\n    \"若 query 中出现‘购买’‘卖出’‘申购’‘转款’等动词，且搭配‘有限制吗’‘多少’‘有无’等疑问结构，且无明确投资目标或标的名称（如公司名、代码），则归为规则类查询，排除推荐意图\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值高达 30.67，但正样本仅 1 条，且为极简查询‘转款有限制吗’，其余均为规则类负样本，说明该簇虽在统计上显著，但正向信号极弱且高度依赖单一 query，可信度受限，需谨慎使用\"\n}"
+    },
+    {
+      "cluster_id": 21,
+      "cluster_metrics": {
+        "cluster_id": 21,
+        "is_positive_cluster": true,
+        "confidence_lift": 10.9553,
+        "pos_neg_ratio": 0.02381,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.023256,
+        "pos_query_count": 1,
+        "neg_query_count": 42,
+        "total_query_count": 43,
+        "unique_query_count": 30,
+        "pos_user_count": 1,
+        "neg_user_count": 38,
+        "top_terms": [
+          "会大涨",
+          "可转债",
+          "票会大涨",
+          "股票会大",
+          "票会大",
+          "可转债的",
+          "转债的",
+          "的股票会",
+          "会大涨吗",
+          "债的",
+          "大涨吗",
+          "会大"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            43
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "战争的话石油股票会大涨吗",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "明天哪个股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "有可转债的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "年前什么股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "债务重组的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "借壳上市股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "减持期间股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "平潭封关股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "夸年有哪些股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "格林美香港上市股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "上海电气股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "上海电力股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "特一药业股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "冬季煤炭股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "哪些股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "怎样查有可转债的股票",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "哪个股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "信托重仓的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中信持股的股票会大涨吗知乎",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股东减持股票股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股票发可转债后股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "江南高纤股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "未来什么股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "近期哪些股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "豪威集团股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "百利电气股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "神州数码股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "贝莱德持有的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "定增的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "拟回购的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "明天哪个股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "有可转债的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "年前什么股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "债务重组的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "借壳上市股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "减持期间股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "战争的话石油股票会大涨吗",
+            "pos_query_count": 1,
+            "neg_query_count": 0
+          },
+          {
+            "query": "平潭封关股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "夸年有哪些股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "格林美香港上市股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "上海电气股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "上海电力股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "特一药业股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "冬季煤炭股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "哪些股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "怎样查有可转债的股票",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "哪个股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "信托重仓的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中信持股的股票会大涨吗知乎",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股东减持股票股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股票发可转债后股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "江南高纤股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "未来什么股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "近期哪些股票会大涨",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "豪威集团股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "百利电气股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "神州数码股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "贝莱德持有的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "定增的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "拟回购的股票会大涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 21,\n  \"theme\": \"对特定事件或概念驱动的股票大涨预测需求\",\n  \"crowd_profile\": \"用户聚焦于特定事件（如战争、封关、债务重组、借壳上市等）或资产特征（如可转债、信托重仓、股东减持）是否会导致股票大涨，表现出强烈的短期趋势预测欲望，但多数查询仅为信息验证或条件筛选，缺乏实际选股或投顾决策意图。\",\n  \"positive_signals\": [\n    \"明确询问特定事件下股票是否会大涨（如战争对石油股）\",\n    \"使用‘会大涨吗’‘会大’等直接表达对上涨结果的期待\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"询问‘怎样查有可转债的股票’——属于信息查询，非推荐诉求\",\n    \"‘减持期间股票会大涨吗’——属于对市场行为的推测，非主动选股\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘会大涨吗’且关联具体事件/概念（如战争、封关、重组、借壳、减持、可转债），则标记为潜在高关注度但需进一步判断\",\n    \"若 query 仅包含‘哪些股票会大涨’‘哪个股票会大涨’等泛化表达，且无具体事件或特征支撑，则视为低意图强度，排除为正向\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值高达 10.96，但正样本仅 1 条，且为极端案例（战争与石油股），其余均为负样本，说明该簇存在显著噪声，正向信号稀疏，可信度中等偏低，需谨慎使用\"\n}"
+    },
+    {
+      "cluster_id": 71,
+      "cluster_metrics": {
+        "cluster_id": 71,
+        "is_positive_cluster": true,
+        "confidence_lift": 7.3036,
+        "pos_neg_ratio": 0.015873,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.015625,
+        "pos_query_count": 2,
+        "neg_query_count": 126,
+        "total_query_count": 128,
+        "unique_query_count": 59,
+        "pos_user_count": 1,
+        "neg_user_count": 125,
+        "top_terms": [
+          "东西",
+          "量化",
+          "三个",
+          "交易最",
+          "易最",
+          "最怕三个",
+          "最怕三",
+          "怕",
+          "三个东西",
+          "三个东",
+          "个东西",
+          "个东"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            109
+          ],
+          [
+            "金融|融资贷款|",
+            7
+          ],
+          [
+            "金融|金融其它|",
+            4
+          ],
+          [
+            "金融|银行业|",
+            4
+          ],
+          [
+            "金融|平台中介|",
+            2
+          ],
+          [
+            "金融|外汇类|",
+            1
+          ],
+          [
+            "金融|保险业|",
+            1
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "卖盘被压了最怕三个东西",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "跌停封死最怕三个东西",
+            "pos_query_count": 1,
+            "neg_query_count": 13,
+            "pos_user_count": 1,
+            "neg_user_count": 13
+          },
+          {
+            "query": "量化交易",
+            "pos_query_count": 0,
+            "neg_query_count": 20,
+            "pos_user_count": 0,
+            "neg_user_count": 20
+          },
+          {
+            "query": "大宗交易最怕三个特征",
+            "pos_query_count": 0,
+            "neg_query_count": 16,
+            "pos_user_count": 0,
+            "neg_user_count": 16
+          },
+          {
+            "query": "量化交易最怕什么",
+            "pos_query_count": 0,
+            "neg_query_count": 12,
+            "pos_user_count": 0,
+            "neg_user_count": 12
+          },
+          {
+            "query": "lof基金最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "盘后交易最怕三个行为",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "原始股最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "etf停牌最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "黑卡理财师最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "量化交易最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "基金被限购了最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "私人银行最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "量化交易自学",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股权融资最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "莫应球保护投资者最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "红利再投最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "滴水贷最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "量化交易返佣",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "融资最怕三个证据",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "高位实体阳线最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "炒股收徒弟最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "铜业压单最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "员工持股平台最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "高位筹码集中最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "外汇交易最害怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "支付宝帮你投最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国诚投顾最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "网贷被转让了最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "小阴小阳横盘最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "量化交易",
+            "pos_query_count": 0,
+            "neg_query_count": 20
+          },
+          {
+            "query": "大宗交易最怕三个特征",
+            "pos_query_count": 0,
+            "neg_query_count": 16
+          },
+          {
+            "query": "跌停封死最怕三个东西",
+            "pos_query_count": 1,
+            "neg_query_count": 13
+          },
+          {
+            "query": "量化交易最怕什么",
+            "pos_query_count": 0,
+            "neg_query_count": 12
+          },
+          {
+            "query": "lof基金最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "盘后交易最怕三个行为",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "原始股最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "etf停牌最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "黑卡理财师最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "量化交易最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "基金被限购了最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "私人银行最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "卖盘被压了最怕三个东西",
+            "pos_query_count": 1,
+            "neg_query_count": 0
+          },
+          {
+            "query": "量化交易自学",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股权融资最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "莫应球保护投资者最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "红利再投最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "滴水贷最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "量化交易返佣",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "融资最怕三个证据",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "高位实体阳线最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "炒股收徒弟最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "铜业压单最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "员工持股平台最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "高位筹码集中最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "外汇交易最害怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "支付宝帮你投最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国诚投顾最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "网贷被转让了最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "小阴小阳横盘最怕三个东西",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 71,\n  \"theme\": \"用户对交易风险场景的担忧表达，聚焦于特定交易情境下的风险规避诉求\",\n  \"crowd_profile\": \"用户处于对特定交易场景（如跌停、卖盘压制、量化交易、基金限购等）的焦虑状态，倾向于通过搜索‘最怕三个东西’来规避潜在风险，表现出对操作风险的高度敏感，但未明确表达选股或投资建议需求，更多是风险认知与自我保护行为\",\n  \"positive_signals\": [\n    \"query中出现‘最怕三个东西’并关联具体交易场景（如跌停封死、卖盘被压）\",\n    \"query中包含‘最怕三个东西’且与个股或交易行为强相关（如量化交易、基金限购）\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"query中出现‘最怕三个东西’但主题为非投资类金融产品（如滴水贷、黑卡理财师）\",\n    \"query中出现‘最怕三个东西’但主题为非交易行为（如红利再投、股权融资）或纯资讯类（如莫应球保护投资者）\"\n  ],\n  \"rules\": [\n    \"若query包含‘最怕三个东西’且与具体交易行为（如跌停、卖盘压制、量化交易、基金限购）强关联，判定为潜在风险规避意图，可触发风险提示或投教内容推荐\",\n    \"若query中‘最怕三个东西’与非交易类金融产品（如贷款、理财师、基金分红）相关，视为误伤，应排除在推荐/投顾意图之外\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管正样本数量极少（仅2条），但其置信度提升高达7.3，且正样本均与高风险交易场景强关联，表明该簇虽小但高度聚焦于特定风险表达行为，可信度高，但需警惕因‘最怕三个东西’泛化导致的误伤\"\n}"
+    },
+    {
+      "cluster_id": 99,
+      "cluster_metrics": {
+        "cluster_id": 99,
+        "is_positive_cluster": true,
+        "confidence_lift": 7.1734,
+        "pos_neg_ratio": 0.01559,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.015351,
+        "pos_query_count": 7,
+        "neg_query_count": 449,
+        "total_query_count": 456,
+        "unique_query_count": 68,
+        "pos_user_count": 1,
+        "neg_user_count": 320,
+        "top_terms": [
+          "陕西",
+          "开盘价",
+          "旅游",
+          "预测",
+          "上市开盘",
+          "上市开",
+          "陕西旅游",
+          "陕西旅",
+          "西旅游",
+          "西旅",
+          "市开盘",
+          "市开"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            451
+          ],
+          [
+            "金融|金融其它|",
+            5
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "陕西旅游上市时间大概",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "陕西旅游上市首日股价预测",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "陕西旅游开盘时间",
+            "pos_query_count": 1,
+            "neg_query_count": 5,
+            "pos_user_count": 1,
+            "neg_user_count": 5
+          },
+          {
+            "query": "陕西旅游上市时间",
+            "pos_query_count": 1,
+            "neg_query_count": 11,
+            "pos_user_count": 1,
+            "neg_user_count": 11
+          },
+          {
+            "query": "陕西旅游什么时候上市",
+            "pos_query_count": 1,
+            "neg_query_count": 12,
+            "pos_user_count": 1,
+            "neg_user_count": 12
+          },
+          {
+            "query": "陕西旅游开盘价预测",
+            "pos_query_count": 1,
+            "neg_query_count": 12,
+            "pos_user_count": 1,
+            "neg_user_count": 11
+          },
+          {
+            "query": "陕西旅游股价预测",
+            "pos_query_count": 1,
+            "neg_query_count": 54,
+            "pos_user_count": 1,
+            "neg_user_count": 54
+          },
+          {
+            "query": "陕西旅游股票",
+            "pos_query_count": 0,
+            "neg_query_count": 159,
+            "pos_user_count": 0,
+            "neg_user_count": 157
+          },
+          {
+            "query": "恒运昌上市开盘价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 35,
+            "pos_user_count": 0,
+            "neg_user_count": 35
+          },
+          {
+            "query": "陕西旅游股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 30,
+            "pos_user_count": 0,
+            "neg_user_count": 30
+          },
+          {
+            "query": "陕西旅游概念股",
+            "pos_query_count": 0,
+            "neg_query_count": 11,
+            "pos_user_count": 0,
+            "neg_user_count": 11
+          },
+          {
+            "query": "陕西旅游申购风险",
+            "pos_query_count": 0,
+            "neg_query_count": 11,
+            "pos_user_count": 0,
+            "neg_user_count": 11
+          },
+          {
+            "query": "陕西旅游预测开盘价",
+            "pos_query_count": 0,
+            "neg_query_count": 9,
+            "pos_user_count": 0,
+            "neg_user_count": 9
+          },
+          {
+            "query": "陕西旅游估值多少",
+            "pos_query_count": 0,
+            "neg_query_count": 8,
+            "pos_user_count": 0,
+            "neg_user_count": 8
+          },
+          {
+            "query": "陕西旅游中签号",
+            "pos_query_count": 0,
+            "neg_query_count": 8,
+            "pos_user_count": 0,
+            "neg_user_count": 8
+          },
+          {
+            "query": "陕西旅游开盘时间表",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "陕西旅游会破发吗",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "陕西旅游申购前景揭秘",
+            "pos_query_count": 0,
+            "neg_query_count": 5,
+            "pos_user_count": 0,
+            "neg_user_count": 5
+          },
+          {
+            "query": "陕西旅游a股上市",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "陕西旅游首日开盘目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "陕西旅游上市日期",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中弘重组上市开盘价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "陕西旅游中签率多少",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "陕西旅游开盘价288元可能吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "陕西旅游何时上市",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "至信上市开盘价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "陕西旅游估值无风雪球",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "陕西旅游申购",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "陕西旅游新股股价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "陕西旅游新股",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "陕西旅游股票",
+            "pos_query_count": 0,
+            "neg_query_count": 159
+          },
+          {
+            "query": "陕西旅游股价预测",
+            "pos_query_count": 1,
+            "neg_query_count": 54
+          },
+          {
+            "query": "恒运昌上市开盘价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 35
+          },
+          {
+            "query": "陕西旅游股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 30
+          },
+          {
+            "query": "陕西旅游什么时候上市",
+            "pos_query_count": 1,
+            "neg_query_count": 12
+          },
+          {
+            "query": "陕西旅游开盘价预测",
+            "pos_query_count": 1,
+            "neg_query_count": 12
+          },
+          {
+            "query": "陕西旅游上市时间",
+            "pos_query_count": 1,
+            "neg_query_count": 11
+          },
+          {
+            "query": "陕西旅游概念股",
+            "pos_query_count": 0,
+            "neg_query_count": 11
+          },
+          {
+            "query": "陕西旅游申购风险",
+            "pos_query_count": 0,
+            "neg_query_count": 11
+          },
+          {
+            "query": "陕西旅游预测开盘价",
+            "pos_query_count": 0,
+            "neg_query_count": 9
+          },
+          {
+            "query": "陕西旅游估值多少",
+            "pos_query_count": 0,
+            "neg_query_count": 8
+          },
+          {
+            "query": "陕西旅游中签号",
+            "pos_query_count": 0,
+            "neg_query_count": 8
+          },
+          {
+            "query": "陕西旅游开盘时间表",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "陕西旅游开盘时间",
+            "pos_query_count": 1,
+            "neg_query_count": 5
+          },
+          {
+            "query": "陕西旅游会破发吗",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "陕西旅游申购前景揭秘",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          },
+          {
+            "query": "陕西旅游a股上市",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "陕西旅游首日开盘目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "陕西旅游上市日期",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中弘重组上市开盘价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "陕西旅游中签率多少",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "陕西旅游开盘价288元可能吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "陕西旅游何时上市",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "至信上市开盘价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "陕西旅游估值无风雪球",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "陕西旅游申购",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "陕西旅游上市时间大概",
+            "pos_query_count": 1,
+            "neg_query_count": 0
+          },
+          {
+            "query": "陕西旅游上市首日股价预测",
+            "pos_query_count": 1,
+            "neg_query_count": 0
+          },
+          {
+            "query": "陕西旅游新股股价预测",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "陕西旅游新股",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 99,\n  \"theme\": \"关注新股上市前的开盘价与上市时间预测，具有强烈择时与选股决策意图\",\n  \"crowd_profile\": \"用户聚焦于特定新股（如陕西旅游）的上市时间、开盘价预测及首日表现，表现出对新股发行节奏和短期价格走势的强烈关注，意图通过预测信息辅助投资决策，属于潜在的选股与择时行为者\",\n  \"positive_signals\": [\n    \"查询包含‘上市时间’‘开盘价预测’‘股价预测’等关键词\",\n    \"明确表达对新股首日表现的预测需求，如‘会破发吗’‘目标价’\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅查询‘股票’‘股吧’‘概念股’等泛化信息，无具体预测意图\",\n    \"关注‘申购风险’‘中签号’‘估值’等非推荐相关行为，属于打新流程信息查询\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘上市时间’‘开盘价预测’‘股价预测’且提及具体公司（如陕西旅游），则判定为正向信号\",\n    \"若 query 仅涉及‘股吧’‘中签号’‘申购风险’‘估值’等打新流程或非预测性信息，即使含‘预测’也视为负向或噪声\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管正样本数量少（7个），但置信度提升高达7.17，且正样本全部来自同一用户，表明该簇在特定用户行为上具有高度一致性，可信度高\"\n}"
+    },
+    {
+      "cluster_id": 10,
+      "cluster_metrics": {
+        "cluster_id": 10,
+        "is_positive_cluster": true,
+        "confidence_lift": 4.0719,
+        "pos_neg_ratio": 0.00885,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.008772,
+        "pos_query_count": 1,
+        "neg_query_count": 113,
+        "total_query_count": 114,
+        "unique_query_count": 47,
+        "pos_user_count": 1,
+        "neg_user_count": 94,
+        "top_terms": [
+          "康方",
+          "发行价",
+          "生物",
+          "行价",
+          "发行",
+          "股市行情",
+          "股市行",
+          "市行情",
+          "市行",
+          "只有",
+          "目标价",
+          "股市"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            113
+          ],
+          [
+            "金融|金融其它|",
+            1
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "发行价",
+            "pos_query_count": 1,
+            "neg_query_count": 5,
+            "pos_user_count": 1,
+            "neg_user_count": 5
+          },
+          {
+            "query": "康方生物股票",
+            "pos_query_count": 0,
+            "neg_query_count": 58,
+            "pos_user_count": 0,
+            "neg_user_count": 58
+          },
+          {
+            "query": "康方生物股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "600926康方生物",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "凯赛生物发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "药捷发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "布鲁可发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "精锋发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "精智达发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "威迈斯发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物股价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "高科桥发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "瑞浦兰钧发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "荣昌生物与康方生物比较",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "达梦发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "09926康方生物股票",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "战马五虎龙骧钞币康银阂发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "丹娜生物发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "大参林发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物k112",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物ak117突破",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "英集芯发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "唯诺赞发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "诺唯赞发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "荣昌生物发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物a股",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物a股发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物股价趋势预测",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "康方生物股票发行价是多少",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "康方生物股票",
+            "pos_query_count": 0,
+            "neg_query_count": 58
+          },
+          {
+            "query": "发行价",
+            "pos_query_count": 1,
+            "neg_query_count": 5
+          },
+          {
+            "query": "康方生物股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "600926康方生物",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "凯赛生物发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "药捷发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "布鲁可发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "精锋发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "精智达发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "威迈斯发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物股价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "高科桥发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "瑞浦兰钧发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "荣昌生物与康方生物比较",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "达梦发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "09926康方生物股票",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "战马五虎龙骧钞币康银阂发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "丹娜生物发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "大参林发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物k112",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物ak117突破",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "英集芯发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "唯诺赞发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "诺唯赞发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "荣昌生物发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物a股",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物a股发行价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物股价趋势预测",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "康方生物股票发行价是多少",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 10,\n  \"theme\": \"关注新股发行价及生物科技类股票基本信息的用户\",\n  \"crowd_profile\": \"该人群主要关注即将或刚上市的生物科技类公司发行价、股票代码及基础行情信息，行为集中于获取新股发行数据和公司基本信息，属于新股信息搜集阶段的用户，尚未表现出明确的选股或投资决策诉求。\",\n  \"positive_signals\": [\n    \"查询特定公司发行价且该查询为正样本\",\n    \"查询康方生物股票并关联发行价信息\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅查询康方生物股吧、股票代码或股价等非决策性信息\",\n    \"查询多个非关联公司发行价，如凯赛生物、药捷生物等，无明确投资意图\"\n  ],\n  \"rules\": [\n    \"若用户查询‘发行价’且包含‘康方’或‘生物’等关键词，且未出现‘推荐’‘买入’‘选股’等决策类词，则判定为信息搜集行为，非正向推荐需求\",\n    \"若用户查询多个不同公司发行价，且无持续追踪或比较行为，视为泛化信息浏览，不触发推荐意图\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值较高（4.07），但正样本仅1条，且为单一 query，样本稀疏，可信度中等偏低，需结合其他信号验证\"\n}"
+    },
+    {
+      "cluster_id": 104,
+      "cluster_metrics": {
+        "cluster_id": 104,
+        "is_positive_cluster": true,
+        "confidence_lift": 3.9838,
+        "pos_neg_ratio": 0.008658,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.008584,
+        "pos_query_count": 2,
+        "neg_query_count": 231,
+        "total_query_count": 233,
+        "unique_query_count": 98,
+        "pos_user_count": 1,
+        "neg_user_count": 166,
+        "top_terms": [
+          "人保",
+          "股票中国",
+          "票中国",
+          "中国人保",
+          "国人保",
+          "中国",
+          "股票中",
+          "票中",
+          "中国人",
+          "国人",
+          "股票",
+          "保股"
+        ],
+        "top_query_types": [
+          [
+            "金融|保险业|",
+            125
+          ],
+          [
+            "金融|证券业|",
+            108
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "中国人保股票业务板块",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "中国人保",
+            "pos_query_count": 1,
+            "neg_query_count": 33,
+            "pos_user_count": 1,
+            "neg_user_count": 33
+          },
+          {
+            "query": "中国人保股票",
+            "pos_query_count": 0,
+            "neg_query_count": 48,
+            "pos_user_count": 0,
+            "neg_user_count": 47
+          },
+          {
+            "query": "中国人保股份股票",
+            "pos_query_count": 0,
+            "neg_query_count": 12,
+            "pos_user_count": 0,
+            "neg_user_count": 12
+          },
+          {
+            "query": "中国人保电话",
+            "pos_query_count": 0,
+            "neg_query_count": 10,
+            "pos_user_count": 0,
+            "neg_user_count": 10
+          },
+          {
+            "query": "中国人保股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "中国人保算不算好单位",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "中国人保车险",
+            "pos_query_count": 0,
+            "neg_query_count": 5,
+            "pos_user_count": 0,
+            "neg_user_count": 5
+          },
+          {
+            "query": "中国人保股票最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "高盛给中国人保估值",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "中国人保股票a股",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中国人保十年后的估值",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中国人保港股",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中国人保与中国人寿的区别",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中国人保未来估值",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中国人保官网",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中国人保是央企吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "港股中国人保股票",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中国人保app下载",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "股票中国人保",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中国人保出险电话",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保财险",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保货物运输保险",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保蔡甸分公司",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保股票股东",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保工号查询网",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保工号几位数",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国家重仓中国人保",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保股票购买",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国人保最新利好",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "中国人保股票",
+            "pos_query_count": 0,
+            "neg_query_count": 48
+          },
+          {
+            "query": "中国人保",
+            "pos_query_count": 1,
+            "neg_query_count": 33
+          },
+          {
+            "query": "中国人保股份股票",
+            "pos_query_count": 0,
+            "neg_query_count": 12
+          },
+          {
+            "query": "中国人保电话",
+            "pos_query_count": 0,
+            "neg_query_count": 10
+          },
+          {
+            "query": "中国人保股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "中国人保算不算好单位",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "中国人保车险",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          },
+          {
+            "query": "中国人保股票最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "高盛给中国人保估值",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "中国人保股票a股",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中国人保十年后的估值",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中国人保港股",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中国人保与中国人寿的区别",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中国人保未来估值",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中国人保官网",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中国人保是央企吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "港股中国人保股票",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中国人保app下载",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "股票中国人保",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中国人保股票业务板块",
+            "pos_query_count": 1,
+            "neg_query_count": 0
+          },
+          {
+            "query": "中国人保出险电话",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保财险",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保货物运输保险",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保蔡甸分公司",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保股票股东",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保工号查询网",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保工号几位数",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国家重仓中国人保",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保股票购买",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国人保最新利好",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 104,\n  \"theme\": \"对中国人保公司基本面与投资价值的深度关注，带有潜在选股或投顾需求\",\n  \"crowd_profile\": \"用户聚焦于中国人保的股票属性、估值、业务板块及长期发展潜力，表现出对个股投资决策的初步思考，可能处于选股探索阶段，但尚未明确表达推荐需求，部分行为仍偏向信息获取与公司背景了解\",\n  \"positive_signals\": [\n    \"查询中国人保股票业务板块\",\n    \"查询中国人保股票最新消息\",\n    \"查询高盛给中国人保估值\",\n    \"查询中国人保十年后的估值\",\n    \"查询中国人保未来估值\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"中国人保电话\",\n    \"中国人保股吧\",\n    \"中国人保车险\",\n    \"中国人保官网\",\n    \"中国人保app下载\",\n    \"中国人保是央企吗\",\n    \"中国人保与中国人寿的区别\"\n  ],\n  \"rules\": [\n    \"当用户查询中国人保且包含‘估值’‘未来’‘最新消息’‘业务板块’等词时，判定为潜在正向意图\",\n    \"若查询中同时包含‘电话’‘官网’‘app下载’‘车险’‘股吧’等非投资类关键词，应排除或降权\",\n    \"若用户仅查询‘中国人保’或‘股票中国人保’但无时间、估值、业务等延伸信息，视为信息浏览，不触发推荐意图\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管正样本数量极少（仅2条），但其置信度提升高达3.98，且正向query均指向投资决策相关维度（如估值、业务板块），说明该簇虽小但高度聚焦，可信度高\"\n}"
+    },
+    {
+      "cluster_id": 40,
+      "cluster_metrics": {
+        "cluster_id": 40,
+        "is_positive_cluster": true,
+        "confidence_lift": 3.3102,
+        "pos_neg_ratio": 0.007194,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.007143,
+        "pos_query_count": 4,
+        "neg_query_count": 556,
+        "total_query_count": 560,
+        "unique_query_count": 165,
+        "pos_user_count": 2,
+        "neg_user_count": 414,
+        "top_terms": [
+          "大为",
+          "大为股份",
+          "大为股",
+          "为股份",
+          "为股",
+          "份股票股",
+          "股份",
+          "股票股吧",
+          "票股吧",
+          "股份股票",
+          "份股票",
+          "股票股"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            560
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "大为股份最新消息今天",
+            "pos_query_count": 1,
+            "neg_query_count": 5,
+            "pos_user_count": 1,
+            "neg_user_count": 5
+          },
+          {
+            "query": "立欧股份股票股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 5,
+            "pos_user_count": 1,
+            "neg_user_count": 5
+          },
+          {
+            "query": "大为股份重大利好",
+            "pos_query_count": 1,
+            "neg_query_count": 8,
+            "pos_user_count": 1,
+            "neg_user_count": 8
+          },
+          {
+            "query": "002213大为股份股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 10,
+            "pos_user_count": 1,
+            "neg_user_count": 10
+          },
+          {
+            "query": "大为股份股票",
+            "pos_query_count": 0,
+            "neg_query_count": 132,
+            "pos_user_count": 0,
+            "neg_user_count": 131
+          },
+          {
+            "query": "大为股份",
+            "pos_query_count": 0,
+            "neg_query_count": 81,
+            "pos_user_count": 0,
+            "neg_user_count": 81
+          },
+          {
+            "query": "大为股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 33,
+            "pos_user_count": 0,
+            "neg_user_count": 33
+          },
+          {
+            "query": "大为股份是什么龙头",
+            "pos_query_count": 0,
+            "neg_query_count": 15,
+            "pos_user_count": 0,
+            "neg_user_count": 15
+          },
+          {
+            "query": "标准股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 9,
+            "pos_user_count": 0,
+            "neg_user_count": 9
+          },
+          {
+            "query": "大为股份最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 8,
+            "pos_user_count": 0,
+            "neg_user_count": 8
+          },
+          {
+            "query": "大为股份在芯片界地位",
+            "pos_query_count": 0,
+            "neg_query_count": 8,
+            "pos_user_count": 0,
+            "neg_user_count": 8
+          },
+          {
+            "query": "大为股份获得大订单",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "恒帮股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "大叶股份股票股",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "浙矿股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "华为收购大为股份",
+            "pos_query_count": 0,
+            "neg_query_count": 5,
+            "pos_user_count": 0,
+            "neg_user_count": 5
+          },
+          {
+            "query": "大为股份有稀缺性概念",
+            "pos_query_count": 0,
+            "neg_query_count": 5,
+            "pos_user_count": 0,
+            "neg_user_count": 5
+          },
+          {
+            "query": "桐昆股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "大为股份存储芯片地位",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "大为股份芯片未来前景",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "芳源股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "迈赫股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "天键股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "凯淳股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "川恒股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "大为股份重组最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "天宇股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "来伊份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "恒光股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "迈为股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "大为股份股票",
+            "pos_query_count": 0,
+            "neg_query_count": 132
+          },
+          {
+            "query": "大为股份",
+            "pos_query_count": 0,
+            "neg_query_count": 81
+          },
+          {
+            "query": "大为股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 33
+          },
+          {
+            "query": "大为股份是什么龙头",
+            "pos_query_count": 0,
+            "neg_query_count": 15
+          },
+          {
+            "query": "002213大为股份股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 10
+          },
+          {
+            "query": "大为股份重大利好",
+            "pos_query_count": 1,
+            "neg_query_count": 8
+          },
+          {
+            "query": "标准股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 9
+          },
+          {
+            "query": "大为股份最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 8
+          },
+          {
+            "query": "大为股份在芯片界地位",
+            "pos_query_count": 0,
+            "neg_query_count": 8
+          },
+          {
+            "query": "大为股份获得大订单",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "恒帮股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "大为股份最新消息今天",
+            "pos_query_count": 1,
+            "neg_query_count": 5
+          },
+          {
+            "query": "立欧股份股票股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 5
+          },
+          {
+            "query": "大叶股份股票股",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "浙矿股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "华为收购大为股份",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          },
+          {
+            "query": "大为股份有稀缺性概念",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          },
+          {
+            "query": "桐昆股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "大为股份存储芯片地位",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "大为股份芯片未来前景",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "芳源股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "迈赫股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "天键股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "凯淳股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "川恒股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "大为股份重组最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "天宇股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "来伊份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "恒光股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "迈为股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 40,\n  \"theme\": \"对特定小市值个股的资讯追踪与情绪化关注，尤其聚焦于芯片概念相关标的\",\n  \"crowd_profile\": \"用户主要关注特定小盘股（如大为股份）的实时消息、股吧动态及概念炒作，行为表现为对个股的高频检索与概念关联推测，具有较强的情绪化和信息驱动特征，但缺乏明确的选股或投资决策意图，多为资讯获取或跟风行为\",\n  \"positive_signals\": [\n    \"包含‘重大利好’、‘最新消息今天’等时效性关键词\",\n    \"出现‘002213大为股份股吧’等精确代码+股吧组合，显示对特定个股的深度追踪\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅包含‘大为股份’‘大为股份股票’等基础名称检索，无明确意图\",\n    \"出现‘华为收购大为股份’‘大为股份在芯片界地位’等明显猜测性或虚构性表述\"\n  ],\n  \"rules\": [\n    \"若 query 包含个股代码+‘股吧’且含‘最新消息’‘重大利好’等关键词，可判定为潜在正向意图\",\n    \"若 query 仅含个股名称或‘是什么龙头’‘有稀缺性概念’等概念性提问，且无明确动作词，应视为噪音\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值较高（3.31），但正样本数量极少（仅4条），且正样本多为特定组合（如代码+股吧+利好），整体可信度受限，需结合上下文验证\"\n}"
+    },
+    {
+      "cluster_id": 39,
+      "cluster_metrics": {
+        "cluster_id": 39,
+        "is_positive_cluster": true,
+        "confidence_lift": 3.1089,
+        "pos_neg_ratio": 0.006757,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.006711,
+        "pos_query_count": 1,
+        "neg_query_count": 148,
+        "total_query_count": 149,
+        "unique_query_count": 47,
+        "pos_user_count": 1,
+        "neg_user_count": 131,
+        "top_terms": [
+          "0307",
+          "307",
+          "070",
+          "6030",
+          "030",
+          "70",
+          "603",
+          "07",
+          "03",
+          "30",
+          "60",
+          "078"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            149
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "603076股票",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "600307",
+            "pos_query_count": 0,
+            "neg_query_count": 25,
+            "pos_user_count": 0,
+            "neg_user_count": 25
+          },
+          {
+            "query": "603078",
+            "pos_query_count": 0,
+            "neg_query_count": 18,
+            "pos_user_count": 0,
+            "neg_user_count": 18
+          },
+          {
+            "query": "603077",
+            "pos_query_count": 0,
+            "neg_query_count": 17,
+            "pos_user_count": 0,
+            "neg_user_count": 17
+          },
+          {
+            "query": "603078江化微股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 15,
+            "pos_user_count": 0,
+            "neg_user_count": 15
+          },
+          {
+            "query": "603007",
+            "pos_query_count": 0,
+            "neg_query_count": 8,
+            "pos_user_count": 0,
+            "neg_user_count": 8
+          },
+          {
+            "query": "603077股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "603072",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "603077目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "603072天和磁材股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "300307",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "603078为什么停牌",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "江化微603078",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "603078股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "603078江化微最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "603078是科创板吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "603073",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "603070万控智造股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "603075热威股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股票603077行情",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "603071上市价格",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "603071物产环能股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "股票603078",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "3000307",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "603073股票",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "603078江化微目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "603077股票有铜矿吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "603077股票有黄金矿吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "870307",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "天和磁材603072股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "600307",
+            "pos_query_count": 0,
+            "neg_query_count": 25
+          },
+          {
+            "query": "603078",
+            "pos_query_count": 0,
+            "neg_query_count": 18
+          },
+          {
+            "query": "603077",
+            "pos_query_count": 0,
+            "neg_query_count": 17
+          },
+          {
+            "query": "603078江化微股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 15
+          },
+          {
+            "query": "603007",
+            "pos_query_count": 0,
+            "neg_query_count": 8
+          },
+          {
+            "query": "603077股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "603072",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "603077目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "603072天和磁材股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "300307",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "603078为什么停牌",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "江化微603078",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "603078股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "603078江化微最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "603078是科创板吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "603073",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "603070万控智造股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "603076股票",
+            "pos_query_count": 1,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603075热威股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股票603077行情",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "603071上市价格",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "603071物产环能股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "股票603078",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "3000307",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "603073股票",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "603078江化微目标价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "603077股票有铜矿吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "603077股票有黄金矿吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "870307",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "天和磁材603072股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 39,\n  \"theme\": \"关注特定股票代码的行情、股吧、停牌原因等基础信息查询\",\n  \"crowd_profile\": \"用户主要围绕特定股票代码（如603076、603078等）进行基础信息检索，行为集中在查看股价行情、股吧讨论、公司公告、停牌原因及上市板块等，属于对个股信息的被动获取，未表现出主动选股或投资建议需求。\",\n  \"positive_signals\": [\n    \"查询特定股票代码并明确标注为‘股票’或‘行情’，且该股票在正向样本中出现\",\n    \"查询目标价、股吧等行为，若与正向样本一致，可能隐含决策意图\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅查询股票代码+‘股吧’，如‘603078江化微股吧’，属于社区浏览行为\",\n    \"查询‘为什么停牌’‘是科创板吗’等纯信息确认类问题，无推荐或决策意图\"\n  ],\n  \"rules\": [\n    \"若用户查询包含‘股票’‘行情’‘目标价’等词，且股票代码为603076或603078，可标记为潜在正向意图\",\n    \"若查询仅包含‘股吧’‘停牌’‘最新消息’‘是科创板吗’等关键词，应排除为正向意图\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管lift值较高（3.1089），但正样本仅1条，且为单一股票（603076），负样本数量庞大（148），整体可信度受限，需结合更多上下文验证\"\n}"
+    },
+    {
+      "cluster_id": 17,
+      "cluster_metrics": {
+        "cluster_id": 17,
+        "is_positive_cluster": true,
+        "confidence_lift": 2.9495,
+        "pos_neg_ratio": 0.00641,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.006369,
+        "pos_query_count": 1,
+        "neg_query_count": 156,
+        "total_query_count": 157,
+        "unique_query_count": 18,
+        "pos_user_count": 1,
+        "neg_user_count": 146,
+        "top_terms": [
+          "l2",
+          "智慧",
+          "海通",
+          "怎么样",
+          "证券大",
+          "券大",
+          "大智慧",
+          "大智",
+          "海通证券",
+          "海通证",
+          "通证券",
+          "通证"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            157
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "海通证券",
+            "pos_query_count": 1,
+            "neg_query_count": 54,
+            "pos_user_count": 1,
+            "neg_user_count": 54
+          },
+          {
+            "query": "大智慧",
+            "pos_query_count": 0,
+            "neg_query_count": 85,
+            "pos_user_count": 0,
+            "neg_user_count": 85
+          },
+          {
+            "query": "海通证券退市",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "海通证券大智慧官网免费下载",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券大智慧",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券大智慧手机版官方下载",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "黄岛海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券大智慧598",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券大智慧l2怎么样",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券近况",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券啊",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国君海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券姜诚君",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "余文心海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "海通证券行情",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "大智慧财汇",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "大智慧财汇左泉",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "大智慧",
+            "pos_query_count": 0,
+            "neg_query_count": 85
+          },
+          {
+            "query": "海通证券",
+            "pos_query_count": 1,
+            "neg_query_count": 54
+          },
+          {
+            "query": "海通证券退市",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "海通证券大智慧官网免费下载",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券大智慧",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券大智慧手机版官方下载",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "黄岛海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券大智慧598",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券大智慧l2怎么样",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券近况",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券啊",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国君海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券姜诚君",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "余文心海通证券",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "海通证券行情",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "大智慧财汇",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "大智慧财汇左泉",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 17,\n  \"theme\": \"关注海通证券与大智慧相关产品及公司信息，主要涉及官网下载、行情查询与人员信息\",\n  \"crowd_profile\": \"用户主要在查询海通证券和大智慧公司的官网下载链接、产品功能（如L2行情）、公司近况及内部人员信息，行为集中在获取券商或金融数据服务的入口信息，而非主动寻求选股建议或投资决策支持\",\n  \"positive_signals\": [\n    \"查询海通证券L2行情功能的具体评价（如'海通证券大智慧l2怎么样'）\",\n    \"明确提及'海通证券'并伴随'官网免费下载'等动作\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅查询'大智慧'或'海通证券'等公司名称，无具体功能或推荐诉求\",\n    \"查询'海通证券退市'、'海通证券近况'等公司动态，属于资讯类行为\"\n  ],\n  \"rules\": [\n    \"若 query 包含'海通证券'且同时包含'官网'、'下载'、'L2'、'手机版'等关键词，可视为潜在正向信号\",\n    \"若 query 仅包含'大智慧'或'海通证券'等公司名，或涉及人员、退市、近况等，应排除为正向\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值较高（2.95），但正样本仅1条，且为单一 query（海通证券），其余均为负样本，正向信号极弱，可信度受限，需谨慎使用\"\n}"
+    },
+    {
+      "cluster_id": 113,
+      "cluster_metrics": {
+        "cluster_id": 113,
+        "is_positive_cluster": true,
+        "confidence_lift": 2.8491,
+        "pos_neg_ratio": 0.006192,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.006154,
+        "pos_query_count": 6,
+        "neg_query_count": 969,
+        "total_query_count": 975,
+        "unique_query_count": 460,
+        "pos_user_count": 5,
+        "neg_user_count": 754,
+        "top_terms": [
+          "st",
+          "股票",
+          "股吧",
+          "吧",
+          "st天",
+          "t天",
+          "股",
+          "st华",
+          "t华",
+          "智能",
+          "摘帽",
+          "诚股"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            975
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "st胡芦娃股票股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 1,
+            "pos_user_count": 1,
+            "neg_user_count": 1
+          },
+          {
+            "query": "未名医药st",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "st胡芦娃股股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "st合泰",
+            "pos_query_count": 1,
+            "neg_query_count": 2,
+            "pos_user_count": 1,
+            "neg_user_count": 2
+          },
+          {
+            "query": "st远智股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 14,
+            "pos_user_count": 1,
+            "neg_user_count": 14
+          },
+          {
+            "query": "st",
+            "pos_query_count": 1,
+            "neg_query_count": 54,
+            "pos_user_count": 1,
+            "neg_user_count": 54
+          },
+          {
+            "query": "st聆达股票",
+            "pos_query_count": 0,
+            "neg_query_count": 23,
+            "pos_user_count": 0,
+            "neg_user_count": 23
+          },
+          {
+            "query": "st人福",
+            "pos_query_count": 0,
+            "neg_query_count": 21,
+            "pos_user_count": 0,
+            "neg_user_count": 21
+          },
+          {
+            "query": "st百灵",
+            "pos_query_count": 0,
+            "neg_query_count": 19,
+            "pos_user_count": 0,
+            "neg_user_count": 19
+          },
+          {
+            "query": "st京机",
+            "pos_query_count": 0,
+            "neg_query_count": 18,
+            "pos_user_count": 0,
+            "neg_user_count": 18
+          },
+          {
+            "query": "st东方",
+            "pos_query_count": 0,
+            "neg_query_count": 15,
+            "pos_user_count": 0,
+            "neg_user_count": 15
+          },
+          {
+            "query": "st福能",
+            "pos_query_count": 0,
+            "neg_query_count": 15,
+            "pos_user_count": 0,
+            "neg_user_count": 15
+          },
+          {
+            "query": "st岭南",
+            "pos_query_count": 0,
+            "neg_query_count": 14,
+            "pos_user_count": 0,
+            "neg_user_count": 14
+          },
+          {
+            "query": "st股",
+            "pos_query_count": 0,
+            "neg_query_count": 12,
+            "pos_user_count": 0,
+            "neg_user_count": 12
+          },
+          {
+            "query": "st张股股票",
+            "pos_query_count": 0,
+            "neg_query_count": 12,
+            "pos_user_count": 0,
+            "neg_user_count": 12
+          },
+          {
+            "query": "st抚钢",
+            "pos_query_count": 0,
+            "neg_query_count": 11,
+            "pos_user_count": 0,
+            "neg_user_count": 11
+          },
+          {
+            "query": "st聆达",
+            "pos_query_count": 0,
+            "neg_query_count": 11,
+            "pos_user_count": 0,
+            "neg_user_count": 11
+          },
+          {
+            "query": "st围海股票",
+            "pos_query_count": 0,
+            "neg_query_count": 11,
+            "pos_user_count": 0,
+            "neg_user_count": 11
+          },
+          {
+            "query": "st智知",
+            "pos_query_count": 0,
+            "neg_query_count": 11,
+            "pos_user_count": 0,
+            "neg_user_count": 11
+          },
+          {
+            "query": "st天择",
+            "pos_query_count": 0,
+            "neg_query_count": 9,
+            "pos_user_count": 0,
+            "neg_user_count": 9
+          },
+          {
+            "query": "st沪科股票",
+            "pos_query_count": 0,
+            "neg_query_count": 8,
+            "pos_user_count": 0,
+            "neg_user_count": 8
+          },
+          {
+            "query": "st人福股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "st张股",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "st信通",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "st节能",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "st昌铖",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "st中青宝",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "st通葡股票",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "st德豪",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "st惠伦",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "st",
+            "pos_query_count": 1,
+            "neg_query_count": 54
+          },
+          {
+            "query": "st聆达股票",
+            "pos_query_count": 0,
+            "neg_query_count": 23
+          },
+          {
+            "query": "st人福",
+            "pos_query_count": 0,
+            "neg_query_count": 21
+          },
+          {
+            "query": "st百灵",
+            "pos_query_count": 0,
+            "neg_query_count": 19
+          },
+          {
+            "query": "st京机",
+            "pos_query_count": 0,
+            "neg_query_count": 18
+          },
+          {
+            "query": "st远智股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 14
+          },
+          {
+            "query": "st东方",
+            "pos_query_count": 0,
+            "neg_query_count": 15
+          },
+          {
+            "query": "st福能",
+            "pos_query_count": 0,
+            "neg_query_count": 15
+          },
+          {
+            "query": "st岭南",
+            "pos_query_count": 0,
+            "neg_query_count": 14
+          },
+          {
+            "query": "st股",
+            "pos_query_count": 0,
+            "neg_query_count": 12
+          },
+          {
+            "query": "st张股股票",
+            "pos_query_count": 0,
+            "neg_query_count": 12
+          },
+          {
+            "query": "st抚钢",
+            "pos_query_count": 0,
+            "neg_query_count": 11
+          },
+          {
+            "query": "st聆达",
+            "pos_query_count": 0,
+            "neg_query_count": 11
+          },
+          {
+            "query": "st围海股票",
+            "pos_query_count": 0,
+            "neg_query_count": 11
+          },
+          {
+            "query": "st智知",
+            "pos_query_count": 0,
+            "neg_query_count": 11
+          },
+          {
+            "query": "st天择",
+            "pos_query_count": 0,
+            "neg_query_count": 9
+          },
+          {
+            "query": "st沪科股票",
+            "pos_query_count": 0,
+            "neg_query_count": 8
+          },
+          {
+            "query": "st人福股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "st张股",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "st信通",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "st节能",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "st昌铖",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "st中青宝",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "st通葡股票",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "st德豪",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "st惠伦",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "st东晶股票",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "st联创",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          },
+          {
+            "query": "st锋龙",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          },
+          {
+            "query": "st明诚股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 113,\n  \"theme\": \"关注ST股票动态，尤其是摘帽预期与股吧讨论\",\n  \"crowd_profile\": \"用户高度聚焦于ST类股票，主要行为是追踪ST股的摘帽进展、公司基本面变化及股吧社区讨论，表现出对ST股潜在反转机会的强烈关注，部分用户有明确的选股或投资决策意图，但多数行为仍以信息搜集和情绪表达为主。\",\n  \"positive_signals\": [\n    \"查询包含‘st’+具体股票名称且带有‘股吧’或‘股票’关键词\",\n    \"查询中出现‘摘帽’‘智能’等与ST股反转相关的词汇\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅查询‘st’或‘st+公司名’但无明确投资意图（如仅查代码、行情）\",\n    \"查询‘st+公司名+股吧’但无正向行为标签，多为信息浏览或情绪发泄\"\n  ],\n  \"rules\": [\n    \"若query包含‘st’+股票名称+‘股吧’或‘股票’，且包含‘摘帽’‘智能’‘ST+公司名+股吧’等关键词，判定为正向信号\",\n    \"若query仅含‘st’或‘st+公司名’且无明确投资意图词，判定为噪声或负向\"\n  ],\n  \"stockholder_feature\": \"能概括出散户特征，尤其表现为对ST股的高关注度、对摘帽预期的追逐，以及在股吧等社区中频繁互动，反映出典型的散户行为模式，但无法明确判断其是否亏损或被套。\",\n  \"confidence_comment\": \"该簇lift高达2.8491，正向样本虽少（6个），但正向用户仅5人，且集中在少数高相关query，说明信号较为纯净，可信度高\"\n}"
+    },
+    {
+      "cluster_id": 83,
+      "cluster_metrics": {
+        "cluster_id": 83,
+        "is_positive_cluster": true,
+        "confidence_lift": 2.7886,
+        "pos_neg_ratio": 0.006061,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.006024,
+        "pos_query_count": 1,
+        "neg_query_count": 165,
+        "total_query_count": 166,
+        "unique_query_count": 145,
+        "pos_user_count": 1,
+        "neg_user_count": 97,
+        "top_terms": [
+          "北路",
+          "营业部",
+          "中信证券",
+          "有限公司",
+          "司上海",
+          "限公司上",
+          "上海",
+          "信证券股",
+          "证券",
+          "路证券营",
+          "路证券",
+          "路证"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            165
+          ],
+          [
+            "金融|银行业|",
+            1
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "国信证券股份有限公司",
+            "pos_query_count": 1,
+            "neg_query_count": 4,
+            "pos_user_count": 1,
+            "neg_user_count": 4
+          },
+          {
+            "query": "中信证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "财信证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "广发证券股份有限公司深圳后海证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司上海浦东新区海阳西路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中国银河证券股份有限公司绍兴证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "德邦证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "浙商证券股份有限公司杭州五星路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司宜昌沿江大道证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司成都北一环路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "华夏证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "开源证券股份有限公司西安西大街证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中信证券上海徐汇区漕溪北路证券营业部是谁的席位",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中信证券上海徐汇区漕溪北路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司北京知春路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中国银河证券股份有限公司厦门湖滨中路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "东吴证券股份有限公司苏州相城大道证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中国银河证券股份有限公司大连黄河路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国信证券股份有限公司配资",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国信证券股份有限公司p2p",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "上海仙霞路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国信证券股份有限公司天津友谊路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "杭州文三路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "华泰证券股份有限公司苏州吴中大道证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中信证券股份有限公司天津分公司",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国泰海通证券股份有限公司西安唐延路证券营业部席位是谁",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国元证券股份有限公司上海虹桥路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国元证券股份有限公司上海虹桥路证券营业部的游资是谁",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "国泰君安证券股份有限公司南京金融城证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "浙商证券股份有限公司桐乡振兴中路证券营业部上榜后股票会涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "国信证券股份有限公司",
+            "pos_query_count": 1,
+            "neg_query_count": 4
+          },
+          {
+            "query": "中信证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "财信证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "广发证券股份有限公司深圳后海证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司上海浦东新区海阳西路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中国银河证券股份有限公司绍兴证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "德邦证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "浙商证券股份有限公司杭州五星路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司宜昌沿江大道证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司成都北一环路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "华夏证券股份有限公司",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "开源证券股份有限公司西安西大街证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中信证券上海徐汇区漕溪北路证券营业部是谁的席位",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中信证券上海徐汇区漕溪北路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "国泰海通证券股份有限公司北京知春路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中国银河证券股份有限公司厦门湖滨中路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "东吴证券股份有限公司苏州相城大道证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中国银河证券股份有限公司大连黄河路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国信证券股份有限公司配资",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国信证券股份有限公司p2p",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "上海仙霞路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国信证券股份有限公司天津友谊路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "杭州文三路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "华泰证券股份有限公司苏州吴中大道证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中信证券股份有限公司天津分公司",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国泰海通证券股份有限公司西安唐延路证券营业部席位是谁",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国元证券股份有限公司上海虹桥路证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国元证券股份有限公司上海虹桥路证券营业部的游资是谁",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "国泰君安证券股份有限公司南京金融城证券营业部",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "浙商证券股份有限公司桐乡振兴中路证券营业部上榜后股票会涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 83,\n  \"theme\": \"用户在查询证券公司及其营业部信息，主要关注机构归属与席位身份\",\n  \"crowd_profile\": \"该人群主要在查询证券公司及旗下营业部的详细信息，包括公司全称、营业部地址、席位归属等，行为集中在机构信息核实与渠道定位，属于对券商实体结构有明确查询需求的用户，多为开户前调研、席位识别或合规性确认，无明显选股或投资建议需求\",\n  \"positive_signals\": [\n    \"查询特定证券公司及营业部全称并带有‘是谁的席位’等席位归属追问\",\n    \"查询‘配资’‘p2p’等与证券公司关联的金融业务，暗示对资金通道或杠杆工具的关注\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅查询证券公司名称或营业部地址，无任何投资意图表达\",\n    \"查询‘中信证券上海徐汇区漕溪北路证券营业部’等具体营业部信息，无后续投资行为\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘是谁的席位’‘席位归属’等关键词，且涉及具体营业部，判定为高置信度机构信息查询，非推荐意图\",\n    \"若 query 仅包含‘XX证券股份有限公司’或‘XX证券营业部’等公司/营业部名称，且无‘推荐’‘选股’‘买入’‘涨’‘跌’等投资关键词，判定为非正向意图\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 较高（2.7886），但正样本仅1条且为公司全称查询，其余均为负样本，且高频 query 均为机构信息检索，无投资决策相关语义，可信度受限，需结合上下文过滤\"\n}"
+    },
+    {
+      "cluster_id": 2,
+      "cluster_metrics": {
+        "cluster_id": 2,
+        "is_positive_cluster": true,
+        "confidence_lift": 2.1963,
+        "pos_neg_ratio": 0.004773,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.004751,
+        "pos_query_count": 2,
+        "neg_query_count": 419,
+        "total_query_count": 421,
+        "unique_query_count": 183,
+        "pos_user_count": 2,
+        "neg_user_count": 407,
+        "top_terms": [
+          "3的股",
+          "3的",
+          "带",
+          "意思",
+          "的股票是",
+          "股票是什",
+          "票是什么",
+          "票是什",
+          "股票是",
+          "票是",
+          "3",
+          "什么"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            418
+          ],
+          [
+            "金融|融资贷款|",
+            3
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "汪汪队股票是什么意思",
+            "pos_query_count": 1,
+            "neg_query_count": 1,
+            "pos_user_count": 1,
+            "neg_user_count": 1
+          },
+          {
+            "query": "主板股票是什么意思",
+            "pos_query_count": 1,
+            "neg_query_count": 5,
+            "pos_user_count": 1,
+            "neg_user_count": 5
+          },
+          {
+            "query": "停牌的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 79,
+            "pos_user_count": 0,
+            "neg_user_count": 79
+          },
+          {
+            "query": "sz股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 12,
+            "pos_user_count": 0,
+            "neg_user_count": 12
+          },
+          {
+            "query": "破净股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 12,
+            "pos_user_count": 0,
+            "neg_user_count": 12
+          },
+          {
+            "query": "两融股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 11,
+            "pos_user_count": 0,
+            "neg_user_count": 11
+          },
+          {
+            "query": "白马股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 10,
+            "pos_user_count": 0,
+            "neg_user_count": 10
+          },
+          {
+            "query": "xd股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 10,
+            "pos_user_count": 0,
+            "neg_user_count": 10
+          },
+          {
+            "query": "高股息股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 8,
+            "pos_user_count": 0,
+            "neg_user_count": 8
+          },
+          {
+            "query": "市盈亏损的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "转债股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "定增股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "股票是什么",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "90开头的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "反核股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "sz开头的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "黑天鹅股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "注册制的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "老登股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "大蓝筹股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "带融字的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "卖飞了股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "st股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "限售股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "融资股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "n股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "格局股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "cpo股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "高息股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "宗金叉股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "停牌的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 79
+          },
+          {
+            "query": "sz股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 12
+          },
+          {
+            "query": "破净股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 12
+          },
+          {
+            "query": "两融股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 11
+          },
+          {
+            "query": "白马股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 10
+          },
+          {
+            "query": "xd股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 10
+          },
+          {
+            "query": "高股息股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 8
+          },
+          {
+            "query": "市盈亏损的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "转债股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "主板股票是什么意思",
+            "pos_query_count": 1,
+            "neg_query_count": 5
+          },
+          {
+            "query": "定增股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "股票是什么",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "90开头的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "反核股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "sz开头的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "黑天鹅股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "注册制的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "老登股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "大蓝筹股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "带融字的股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "卖飞了股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "st股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "限售股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "融资股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "n股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "格局股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "cpo股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "高息股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "宗金叉股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "沽空股票是什么意思",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 2,\n  \"theme\": \"对股票术语的定义性查询，聚焦基础概念理解\",\n  \"crowd_profile\": \"用户主要处于投资学习初期，对股票市场中的专业术语缺乏基础认知，倾向于通过查询术语含义来建立知识体系，行为以信息获取为主，尚未表现出明确的选股或投资决策意图。\",\n  \"positive_signals\": [\n    \"query 中包含‘是什么意思’或‘是什么’等明确的定义性提问\",\n    \"query 聚焦于特定股票类型或市场机制的解释，如‘主板’‘破净’‘两融’等\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"查询‘股票是什么’等基础概念，属于普遍性知识搜索，非投资意图\",\n    \"查询‘sz股票’‘xd股票’等代码或缩写含义，属于技术性信息获取，非推荐诉求\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘是什么意思’‘是什么’且涉及股票术语（如主板、破净、两融、转债、高股息等），则判定为学习型用户，不触发推荐服务\",\n    \"若 query 仅包含股票代码前缀（如sz、90开头）或缩写（如xd、带融字），且无投资行为词（如推荐、选、买、涨、跌），则视为信息查询，不推荐\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 较高（2.1963），但正样本仅2条，且均为定义性提问，无实际选股或推荐诉求，整体可信度中等，需结合上下文过滤误伤\"\n}"
+    },
+    {
+      "cluster_id": 51,
+      "cluster_metrics": {
+        "cluster_id": 51,
+        "is_positive_cluster": true,
+        "confidence_lift": 2.1602,
+        "pos_neg_ratio": 0.004695,
+        "global_pos_neg_ratio": 0.002173,
+        "pos_rate": 0.004673,
+        "pos_query_count": 1,
+        "neg_query_count": 213,
+        "total_query_count": 214,
+        "unique_query_count": 88,
+        "pos_user_count": 1,
+        "neg_user_count": 139,
+        "top_terms": [
+          "中利",
+          "股票走势",
+          "中利集",
+          "中利集团",
+          "集团",
+          "利集",
+          "利集团",
+          "票走势",
+          "股票走",
+          "票走",
+          "集团股票",
+          "团股票"
+        ],
+        "top_query_types": [
+          [
+            "金融|证券业|",
+            214
+          ]
+        ],
+        "top_positive_queries": [
+          {
+            "query": "中利集团股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 26,
+            "pos_user_count": 1,
+            "neg_user_count": 26
+          },
+          {
+            "query": "中利集团股票",
+            "pos_query_count": 0,
+            "neg_query_count": 39,
+            "pos_user_count": 0,
+            "neg_user_count": 38
+          },
+          {
+            "query": "002309中利集团股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 10,
+            "pos_user_count": 0,
+            "neg_user_count": 10
+          },
+          {
+            "query": "中利集团利好最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 9,
+            "pos_user_count": 0,
+            "neg_user_count": 9
+          },
+          {
+            "query": "中利集团股票还能涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 7,
+            "pos_user_count": 0,
+            "neg_user_count": 7
+          },
+          {
+            "query": "股票走势",
+            "pos_query_count": 0,
+            "neg_query_count": 6,
+            "pos_user_count": 0,
+            "neg_user_count": 6
+          },
+          {
+            "query": "中利集团今天行情",
+            "pos_query_count": 0,
+            "neg_query_count": 5,
+            "pos_user_count": 0,
+            "neg_user_count": 5
+          },
+          {
+            "query": "中利集团三季报",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "中利集团会st吗",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "中利集团最新公告",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "中利集团股票还能买吗",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "华利集团股票",
+            "pos_query_count": 0,
+            "neg_query_count": 4,
+            "pos_user_count": 0,
+            "neg_user_count": 4
+          },
+          {
+            "query": "中利集团发布业绩预告",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中利集团走势",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中利集团会退市吗",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中利集团业绩预告",
+            "pos_query_count": 0,
+            "neg_query_count": 3,
+            "pos_user_count": 0,
+            "neg_user_count": 3
+          },
+          {
+            "query": "中利集团股票代码",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中利集团2026st概率",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中利集团解禁成本",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "002309中利集团行情",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中利集团值得买吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中利集团还会st吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "中利集团十大股东",
+            "pos_query_count": 0,
+            "neg_query_count": 2,
+            "pos_user_count": 0,
+            "neg_user_count": 2
+          },
+          {
+            "query": "实达集团股票走势",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中利集团停牌",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中利集团历史最高价",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中利集团解禁为什么禁股",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中利集团会重组",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中利集团002309股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          },
+          {
+            "query": "中利集团股票是做什么的",
+            "pos_query_count": 0,
+            "neg_query_count": 1,
+            "pos_user_count": 0,
+            "neg_user_count": 1
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "中利集团股票",
+            "pos_query_count": 0,
+            "neg_query_count": 39
+          },
+          {
+            "query": "中利集团股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 26
+          },
+          {
+            "query": "002309中利集团股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 10
+          },
+          {
+            "query": "中利集团利好最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 9
+          },
+          {
+            "query": "中利集团股票还能涨吗",
+            "pos_query_count": 0,
+            "neg_query_count": 7
+          },
+          {
+            "query": "股票走势",
+            "pos_query_count": 0,
+            "neg_query_count": 6
+          },
+          {
+            "query": "中利集团今天行情",
+            "pos_query_count": 0,
+            "neg_query_count": 5
+          },
+          {
+            "query": "中利集团三季报",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "中利集团会st吗",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "中利集团最新公告",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "中利集团股票还能买吗",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "华利集团股票",
+            "pos_query_count": 0,
+            "neg_query_count": 4
+          },
+          {
+            "query": "中利集团发布业绩预告",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中利集团走势",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中利集团会退市吗",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中利集团业绩预告",
+            "pos_query_count": 0,
+            "neg_query_count": 3
+          },
+          {
+            "query": "中利集团股票代码",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中利集团2026st概率",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中利集团解禁成本",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "002309中利集团行情",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中利集团值得买吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中利集团还会st吗",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "中利集团十大股东",
+            "pos_query_count": 0,
+            "neg_query_count": 2
+          },
+          {
+            "query": "实达集团股票走势",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中利集团停牌",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中利集团历史最高价",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中利集团解禁为什么禁股",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中利集团会重组",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中利集团002309股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          },
+          {
+            "query": "中利集团股票是做什么的",
+            "pos_query_count": 0,
+            "neg_query_count": 1
+          }
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 51,\n  \"theme\": \"对特定个股（中利集团）的实时行情、走势及风险状态高度关注的用户群体\",\n  \"crowd_profile\": \"用户聚焦于中利集团（002309）的实时股价表现、未来走势预测、财务公告、退市或ST风险等具体信息，表现出对个股命运的高度焦虑与决策依赖，但未体现主动选股或投资建议需求，更多是信息追踪与风险担忧。\",\n  \"positive_signals\": [\n    \"查询中利集团股票还能涨吗\",\n    \"查询中利集团股票还能买吗\",\n    \"查询中利集团会退市吗\",\n    \"查询中利集团会st吗\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"中利集团股票代码\",\n    \"中利集团最新公告\",\n    \"中利集团三季报\",\n    \"中利集团发布业绩预告\",\n    \"中利集团股吧\",\n    \"华利集团股票\"\n  ],\n  \"rules\": [\n    \"当用户查询中利集团（002309）且包含‘还能涨吗’‘还能买吗’‘会退市吗’‘会st吗’等带有决策倾向的疑问句时，判定为潜在推荐需求\",\n    \"若查询仅涉及股票代码、公告、财报、股吧等基础信息，且无明确投资决策类动词，应排除为正向信号\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管正样本数量极低（仅1条），但该簇lift高达2.16，且正向query集中在高决策意图的表达上，说明该簇虽小但具有高度特异性，可信度较高\"\n}"
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+[
+  {
+    "user_info": {
+      "mobile_md5": "b92d1e47fa3d8b89c1f9e3c44aa921ef",
+      "id": 391882174,
+      "user_id": "2390182345",
+      "baidu_id": "91E4A23FBC1287DDAA9821A12CC339EE",
+      "cuid": "E1C8A2A9C0F0DABAA2399C8D7711FF21E923F123ABCDEFFED",
+      "date": "2025-11-06 09:12:17"
+    },
+    "query_info": [
+      {
+        "date": "20251106 09:15:21",
+        "location": "深圳|广东",
+        "query": "小红书图文怎么做",
+        "query_type": "内容创作|图文创作|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251106-001.data",
+        "num": 2,
+        "merge_querys": [
+          "小红书图文怎么做x2"
+        ],
+        "merge_times": [
+          "20251106 09:15:21",
+          "20251106 09:15:34"
+        ]
+      },
+      {
+        "date": "20251106 09:18:03",
+        "location": "深圳|广东",
+        "query": "小红书封面模板",
+        "query_type": "设计素材|模板|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251106-001.data",
+        "num": 1,
+        "merge_querys": [
+          "小红书封面模板x1"
+        ],
+        "merge_times": [
+          "20251106 09:18:03"
+        ]
+      },
+      {
+        "date": "20251106 09:22:41",
+        "location": "深圳|广东",
+        "query": "canva图文排版教程",
+        "query_type": "工具教程|设计工具|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251106-001.data",
+        "num": 1,
+        "merge_querys": [
+          "canva图文排版教程x1"
+        ],
+        "merge_times": [
+          "20251106 09:22:41"
+        ]
+      },
+      {
+        "date": "20251106 10:03:12",
+        "location": "深圳|广东",
+        "query": "midjourney生成图文封面",
+        "query_type": "AI生成|图像生成|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251106-002.data",
+        "num": 1,
+        "merge_querys": [
+          "midjourney生成图文封面x1"
+        ],
+        "merge_times": [
+          "20251106 10:03:12"
+        ]
+      },
+      {
+        "date": "20251106 10:11:55",
+        "location": "深圳|广东",
+        "query": "公众号排版工具推荐",
+        "query_type": "内容创作|排版工具|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251106-002.data",
+        "num": 2,
+        "merge_querys": [
+          "公众号排版工具推荐x2"
+        ],
+        "merge_times": [
+          "20251106 10:11:55",
+          "20251106 10:12:08"
+        ]
+      },
+      {
+        "date": "20251106 11:02:19",
+        "location": "深圳|广东",
+        "query": "小红书爆款笔记",
+        "query_type": "内容消费|案例浏览|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251106-003.data",
+        "num": 1,
+        "merge_querys": [
+          "小红书爆款笔记x1"
+        ],
+        "merge_times": [
+          "20251106 11:02:19"
+        ]
+      },
+      {
+        "date": "20251106 11:05:33",
+        "location": "深圳|广东",
+        "query": "小红书图文是什么意思",
+        "query_type": "概念查询|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251106-003.data",
+        "num": 1,
+        "merge_querys": [
+          "小红书图文是什么意思x1"
+        ],
+        "merge_times": [
+          "20251106 11:05:33"
+        ]
+      },
+      {
+        "date": "20251106 11:21:40",
+        "location": "深圳|广东",
+        "query": "小红书好看的图文",
+        "query_type": "内容浏览|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251106-004.data",
+        "num": 2,
+        "merge_querys": [
+          "小红书好看的图文x2"
+        ],
+        "merge_times": [
+          "20251106 11:21:40",
+          "20251106 11:22:01"
+        ]
+      },
+      {
+        "date": "20251106 11:30:55",
+        "location": "深圳|广东",
+        "query": "公众号文章推荐",
+        "query_type": "阅读推荐|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251106-004.data",
+        "num": 1,
+        "merge_querys": [
+          "公众号文章推荐x1"
+        ],
+        "merge_times": [
+          "20251106 11:30:55"
+        ]
+      },
+     {
+        "date": "20251109 09:22:01",
+        "location": "上海|上海",
+        "query": "小红书图文怎么做",
+        "query_type": "内容创作|图文|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-001.data",
+        "num": 2,
+        "merge_querys": ["小红书图文怎么做x2"],
+        "merge_times": ["20251109 09:22:01", "20251109 09:22:19"]
+      },
+      {
+        "date": "20251109 09:24:38",
+        "location": "上海|上海",
+        "query": "图文排版有什么技巧",
+        "query_type": "内容创作|排版|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-001.data",
+        "num": 1,
+        "merge_querys": ["图文排版有什么技巧x1"],
+        "merge_times": ["20251109 09:24:38"]
+      },
+      {
+        "date": "20251109 09:26:55",
+        "location": "上海|上海",
+        "query": "canva做图文教程",
+        "query_type": "工具教程|设计|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-001.data",
+        "num": 1,
+        "merge_querys": ["canva做图文教程x1"],
+        "merge_times": ["20251109 09:26:55"]
+      },
+      {
+        "date": "20251109 09:28:41",
+        "location": "上海|上海",
+        "query": "公众号文章怎么配图",
+        "query_type": "内容创作|配图|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-001.data",
+        "num": 1,
+        "merge_querys": ["公众号文章怎么配图x1"],
+        "merge_times": ["20251109 09:28:41"]
+      },
+      {
+        "date": "20251109 09:30:12",
+        "location": "上海|上海",
+        "query": "ai生成图文封面",
+        "query_type": "AI生成|图文|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-002.data",
+        "num": 1,
+        "merge_querys": ["ai生成图文封面x1"],
+        "merge_times": ["20251109 09:30:12"]
+      },
+      {
+        "date": "20251109 09:32:09",
+        "location": "上海|上海",
+        "query": "midjourney做小红书配图",
+        "query_type": "AI绘图|内容创作|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-002.data",
+        "num": 1,
+        "merge_querys": ["midjourney做小红书配图x1"],
+        "merge_times": ["20251109 09:32:09"]
+      },
+      {
+        "date": "20251109 09:34:55",
+        "location": "上海|上海",
+        "query": "图文封面模板下载",
+        "query_type": "素材|模板|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-002.data",
+        "num": 2,
+        "merge_querys": ["图文封面模板下载x2"],
+        "merge_times": ["20251109 09:34:55", "20251109 09:35:07"]
+      },
+      {
+        "date": "20251109 09:38:14",
+        "location": "上海|上海",
+        "query": "公众号排版工具推荐",
+        "query_type": "工具|排版|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-003.data",
+        "num": 1,
+        "merge_querys": ["公众号排版工具推荐x1"],
+        "merge_times": ["20251109 09:38:14"]
+      },
+      {
+        "date": "20251109 09:41:02",
+        "location": "上海|上海",
+        "query": "长图文制作流程",
+        "query_type": "内容创作|流程|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-003.data",
+        "num": 1,
+        "merge_querys": ["长图文制作流程x1"],
+        "merge_times": ["20251109 09:41:02"]
+      },
+      {
+        "date": "20251109 09:43:19",
+        "location": "上海|上海",
+        "query": "ai写作加配图怎么做",
+        "query_type": "AI生成|图文|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-003.data",
+        "num": 1,
+        "merge_querys": ["ai写作加配图怎么做x1"],
+        "merge_times": ["20251109 09:43:19"]
+      },
+
+
+
+      {
+        "date": "20251109 09:45:52",
+        "location": "上海|上海",
+        "query": "图文内容怎么更有吸引力",
+        "query_type": "内容|方法|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-004.data",
+        "num": 1,
+        "merge_querys": ["图文内容怎么更有吸引力x1"],
+        "merge_times": ["20251109 09:45:52"]
+      },
+      {
+        "date": "20251109 09:47:38",
+        "location": "上海|上海",
+        "query": "新手适合做图文内容吗",
+        "query_type": "探索|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-004.data",
+        "num": 1,
+        "merge_querys": ["新手适合做图文内容吗x1"],
+        "merge_times": ["20251109 09:47:38"]
+      },
+      {
+        "date": "20251109 09:49:41",
+        "location": "上海|上海",
+        "query": "图文模板一般去哪找",
+        "query_type": "素材|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-004.data",
+        "num": 1,
+        "merge_querys": ["图文模板一般去哪找x1"],
+        "merge_times": ["20251109 09:49:41"]
+      },
+      {
+        "date": "20251109 09:52:08",
+        "location": "上海|上海",
+        "query": "小红书图文封面尺寸",
+        "query_type": "平台规则|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-004.data",
+        "num": 1,
+        "merge_querys": ["小红书图文封面尺寸x1"],
+        "merge_times": ["20251109 09:52:08"]
+      },
+      {
+        "date": "20251109 09:54:36",
+        "location": "上海|上海",
+        "query": "公众号图文排版规范",
+        "query_type": "平台规则|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-005.data",
+        "num": 1,
+        "merge_querys": ["公众号图文排版规范x1"],
+        "merge_times": ["20251109 09:54:36"]
+      },
+
+      
+
+      {
+        "date": "20251109 09:57:12",
+        "location": "上海|上海",
+        "query": "好看的小红书图文",
+        "query_type": "内容浏览|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251109-005.data",
+        "num": 1,
+        "merge_querys": ["好看的小红书图文x1"],
+        "merge_times": ["20251109 09:57:12"]
+      },
+      {
+        "date": "20251109 09:59:41",
+        "location": "上海|上海",
+        "query": "图文博主推荐",
+        "query_type": "内容消费|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251109-005.data",
+        "num": 1,
+        "merge_querys": ["图文博主推荐x1"],
+        "merge_times": ["20251109 09:59:41"]
+      },
+      {
+        "date": "20251109 10:02:03",
+        "location": "上海|上海",
+        "query": "小红书爆款图文",
+        "query_type": "案例浏览|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251109-006.data",
+        "num": 2,
+        "merge_querys": ["小红书爆款图文x2"],
+        "merge_times": ["20251109 10:02:03", "20251109 10:02:19"]
+      },
+      {
+        "date": "20251109 10:04:37",
+        "location": "上海|上海",
+        "query": "什么是图文内容",
+        "query_type": "概念|",
+        "log_source": "se",
+        "source": "raw_data/search/wise-20251109-006.data",
+        "num": 1,
+        "merge_querys": ["什么是图文内容x1"],
+        "merge_times": ["20251109 10:04:37"]
+      },
+      {
+        "date": "20251109 10:07:58",
+        "location": "上海|上海",
+        "query": "最近流行的图文风格",
+        "query_type": "趋势|浏览|",
+        "log_source": "click",
+        "source": "raw_data/search/wise-20251109-006.data",
+        "num": 1,
+        "merge_querys": ["最近流行的图文风格x1"],
+        "merge_times": ["20251109 10:07:58"]
+      },
+     {
+    "date": "20251109 10:11:23",
+    "location": "上海|上海",
+    "query": "公众号长图文怎么排版",
+    "query_type": "内容创作|排版|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-007.data",
+    "num": 1,
+    "merge_querys": ["公众号长图文怎么排版x1"],
+    "merge_times": ["20251109 10:11:23"]
+  },
+  {
+    "date": "20251109 10:13:46",
+    "location": "上海|上海",
+    "query": "图文封面标题怎么写",
+    "query_type": "内容创作|标题|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-007.data",
+    "num": 1,
+    "merge_querys": ["图文封面标题怎么写x1"],
+    "merge_times": ["20251109 10:13:46"]
+  },
+  {
+    "date": "20251109 10:15:52",
+    "location": "上海|上海",
+    "query": "小红书图文模板下载免费",
+    "query_type": "素材|模板|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-007.data",
+    "num": 2,
+    "merge_querys": ["小红书图文模板下载免费x2"],
+    "merge_times": ["20251109 10:15:52", "20251109 10:16:01"]
+  },
+  {
+    "date": "20251109 10:18:27",
+    "location": "上海|上海",
+    "query": "ai生成海报加文案",
+    "query_type": "AI生成|设计|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-008.data",
+    "num": 1,
+    "merge_querys": ["ai生成海报加文案x1"],
+    "merge_times": ["20251109 10:18:27"]
+  },
+  {
+    "date": "20251109 10:21:09",
+    "location": "上海|上海",
+    "query": "canva海报和图文一起做",
+    "query_type": "工具|图文设计|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-008.data",
+    "num": 1,
+    "merge_querys": ["canva海报和图文一起做x1"],
+    "merge_times": ["20251109 10:21:09"]
+  },
+  {
+    "date": "20251109 10:23:44",
+    "location": "上海|上海",
+    "query": "ai画图后怎么排版成图文",
+    "query_type": "AI生成|排版|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-008.data",
+    "num": 1,
+    "merge_querys": ["ai画图后怎么排版成图文x1"],
+    "merge_times": ["20251109 10:23:44"]
+  },
+  {
+    "date": "20251109 10:26:18",
+    "location": "上海|上海",
+    "query": "信息图制作步骤",
+    "query_type": "内容创作|信息图|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-009.data",
+    "num": 1,
+    "merge_querys": ["信息图制作步骤x1"],
+    "merge_times": ["20251109 10:26:18"]
+  },
+  {
+    "date": "20251109 10:29:03",
+    "location": "上海|上海",
+    "query": "图文内容配色技巧",
+    "query_type": "设计|技巧|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-009.data",
+    "num": 1,
+    "merge_querys": ["图文内容配色技巧x1"],
+    "merge_times": ["20251109 10:29:03"]
+  },
+  {
+    "date": "20251109 10:31:49",
+    "location": "上海|上海",
+    "query": "小红书图文封面用什么软件",
+    "query_type": "工具|平台|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-009.data",
+    "num": 1,
+    "merge_querys": ["小红书图文封面用什么软件x1"],
+    "merge_times": ["20251109 10:31:49"]
+  },
+  {
+    "date": "20251109 10:34:27",
+    "location": "上海|上海",
+    "query": "公众号图文头图设计",
+    "query_type": "内容创作|设计|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-010.data",
+    "num": 1,
+    "merge_querys": ["公众号图文头图设计x1"],
+    "merge_times": ["20251109 10:34:27"]
+  },
+
+
+
+  {
+    "date": "20251109 10:36:55",
+    "location": "上海|上海",
+    "query": "图文创作真的有必要配图吗",
+    "query_type": "讨论|创作|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-010.data",
+    "num": 1,
+    "merge_querys": ["图文创作真的有必要配图吗x1"],
+    "merge_times": ["20251109 10:36:55"]
+  },
+  {
+    "date": "20251109 10:39:31",
+    "location": "上海|上海",
+    "query": "新手做图文内容会不会太难",
+    "query_type": "讨论|探索|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-010.data",
+    "num": 1,
+    "merge_querys": ["新手做图文内容会不会太难x1"],
+    "merge_times": ["20251109 10:39:31"]
+  },
+  {
+    "date": "20251109 10:41:58",
+    "location": "上海|上海",
+    "query": "图文内容一定要原创吗",
+    "query_type": "规则|讨论|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-011.data",
+    "num": 1,
+    "merge_querys": ["图文内容一定要原创吗x1"],
+    "merge_times": ["20251109 10:41:58"]
+  },
+  {
+    "date": "20251109 10:44:12",
+    "location": "上海|上海",
+    "query": "公众号图文阅读量低怎么办",
+    "query_type": "运营|内容|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-011.data",
+    "num": 1,
+    "merge_querys": ["公众号图文阅读量低怎么办x1"],
+    "merge_times": ["20251109 10:44:12"]
+  },
+
+ 
+
+  {
+    "date": "20251109 10:46:47",
+    "location": "上海|上海",
+    "query": "最近有哪些好看的图文内容",
+    "query_type": "内容浏览|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251109-011.data",
+    "num": 1,
+    "merge_querys": ["最近有哪些好看的图文内容x1"],
+    "merge_times": ["20251109 10:46:47"]
+  },
+  {
+    "date": "20251109 10:49:03",
+    "location": "上海|上海",
+    "query": "图文博主日常都在发什么",
+    "query_type": "围观|内容|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251109-012.data",
+    "num": 1,
+    "merge_querys": ["图文博主日常都在发什么x1"],
+    "merge_times": ["20251109 10:49:03"]
+  },
+  {
+    "date": "20251109 10:51:26",
+    "location": "上海|上海",
+    "query": "图文内容看久了有点审美疲劳",
+    "query_type": "情绪|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251109-012.data",
+    "num": 1,
+    "merge_querys": ["图文内容看久了有点审美疲劳x1"],
+    "merge_times": ["20251109 10:51:26"]
+  },
+  {
+    "date": "20251109 10:53:48",
+    "location": "上海|上海",
+    "query": "现在图文内容是不是不行了",
+    "query_type": "观点|讨论|",
+    "log_source": "se",
+    "source": "raw_data/search/wise-20251109-012.data",
+    "num": 1,
+    "merge_querys": ["现在图文内容是不是不行了x1"],
+    "merge_times": ["20251109 10:53:48"]
+  },
+  {
+    "date": "20251109 10:56:12",
+    "location": "上海|上海",
+    "query": "刷到很多图文广告有点烦",
+    "query_type": "吐槽|",
+    "log_source": "click",
+    "source": "raw_data/search/wise-20251109-012.data",
+    "num": 1,
+    "merge_querys": ["刷到很多图文广告有点烦x1"],
+    "merge_times": ["20251109 10:56:12"]
+  }
+]
+  }
+]

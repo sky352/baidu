@@ -1,0 +1,142 @@
+{
+  "name": "yangsheng_intent",
+  "runtime_defaults": {
+    "input": "/ssd3/qianxiyu/task/yangsheng_task/ace_hierarchical_split_v1/source_p1.json",
+    "prior_errors": "/ssd3/qianxiyu/task/yangsheng_task/output_mtk_yangsheng_intention_dataset.json",
+    "out_dir": "/ssd3/qianxiyu/task/yangsheng_task/ace_run_select_video2_v1",
+    "rounds": 5,
+    "batch_size": 128,
+    "valid_ratio": 0.3,
+    "seed": 42,
+    "n_candidates": 6,
+    "search_mode": "mcts",
+    "mcts_iterations": 0,
+    "mcts_ucb_c": 1.4,
+    "mcts_max_depth": 2,
+    "enable_regression_refine": true,
+    "max_refine_attempts": 2,
+    "pareto_frontier_size": 5,
+    "regression_l2_soft_penalty": 0.002,
+    "init_rule_paths": [
+      "/ssd3/qianxiyu/task/yangsheng_task/select_video2_ace_initial_rules.txt"
+    ]
+  },
+  "input": {
+    "query_field": "query",
+    "gold_l1_field": "人工确认一级",
+    "gold_l2_field": "人工确认二级"
+  },
+  "output": {
+    "l1_fields": [
+      "一级",
+      "label"
+    ],
+    "l2_fields": [
+      "二级"
+    ]
+  },
+  "labels": {
+    "l1": [
+      "养生",
+      "泛健康",
+      "非养生"
+    ],
+    "positive_l1": [
+      "养生",
+      "泛健康"
+    ],
+    "l2_by_l1": {
+      "养生": [
+        "中成药/方剂咨询",
+        "中医体质调理",
+        "药食同源/食疗",
+        "经络穴位/典籍",
+        "四季时令养生",
+        "养生动作/方法",
+        "品牌评价"
+      ],
+      "泛健康": [
+        "医美/注射类",
+        "抗衰保健品(非传统)",
+        "疾病管理/治疗",
+        "医疗检查/手术相关",
+        "医疗机构/商业信息",
+        "药品相关"
+      ],
+      "非养生": []
+    }
+  },
+  "aliases": {
+    "l1": {
+      "泛健康非养生": "泛健康",
+      "泛健康类": "泛健康",
+      "非养生类": "非养生",
+      "养生类": "养生"
+    },
+    "l2": {}
+  },
+  "query_trigger_patterns": [
+    {
+      "name": "中医信号",
+      "pattern": "中医|中药|中成药|方剂|药材|食疗|针灸|经络|穴位|体质|阴虚|阳虚|气血|痰湿|血瘀|肝火|脾肾"
+    },
+    {
+      "name": "就医机构",
+      "pattern": "医院|医生|挂号|门诊|看什么科|国医馆|官网|研究所|排名|推荐|附近"
+    },
+    {
+      "name": "商业购买",
+      "pattern": "价格|费用|多少钱|购买|品牌|哪里买|哪个牌子|官网价"
+    },
+    {
+      "name": "联用副作用",
+      "pattern": "副作用|能不能一起吃|同服|联用|搭配|一起用|联合用药"
+    },
+    {
+      "name": "治疗决策",
+      "pattern": "治疗|怎么治|治不治|疗程|药|用药|吃什么药"
+    },
+    {
+      "name": "医美注射",
+      "pattern": "医美|注射|玻尿酸|胶原蛋白|减肥药|升白针|羊胎素"
+    },
+    {
+      "name": "普通生活",
+      "pattern": "食物|做法|烹饪|营养|招标|采购|职业|学业|考试|简历|面试"
+    },
+    {
+      "name": "辨证归类",
+      "pattern": "辨证|证型|归类"
+    },
+    {
+      "name": "功效调理",
+      "pattern": "功效|作用|适合|体质|调理|养护|保养|药膳|食疗"
+    }
+  ],
+  "faq": {
+    "enabled": false,
+    "paths": [
+      "../faq/yangsheng_faq_candidates.jsonl"
+    ],
+    "active_only": false,
+    "top_k": 6
+  },
+  "candidate_goals": [
+    "优先保护 非养生 边界，避免把普通食物/营养/生活/职业学业类话题误判成健康正类。",
+    "【保守收敛】优先修复 非养生 -> 养生 的误判，先收紧养生触发条件，再考虑泛健康边界。",
+    "优先降低 非养生 -> 泛健康 的误判，尤其是无明确中医语义的普通生活/商业/职业类查询。",
+    "优先降低 养生 -> 泛健康 的内部混淆，同时尽量不影响非养生边界。",
+    "优先降低 正类 -> 非养生 的漏判，尤其是带中医/方剂/调理/功效信号的查询。",
+    "优先保护 泛健康 边界，确保医院/挂号/价格/副作用/联用/医美类仍稳定归泛健康。",
+    "优先处理 persistent errors 和 regression errors，不要只盯 recent errors。",
+    "【二分类优先】集中消除误判(负->正)：凡是无中医信号/纯普通生活/职业/采购类查询被判为正类，须收紧规则使其归入非养生。",
+    "【二分类优先】集中消除漏判(正->负)：凡是含中医/养生信号的查询被误判为非养生，须补充规则使其回到正类。",
+    "【L2优先】重点提升养生二级分类准确率：区分中医体质调理 vs 药食同源/食疗 vs 中成药/方剂咨询。",
+    "【L2优先】重点提升泛健康二级分类准确率：区分疾病管理/治疗 vs 药品相关 vs 医疗机构/商业信息。",
+    "【L2优先】修复中医体质调理与中成药/方剂咨询的混淆：含体质词优先归中医体质调理。",
+    "【L2优先】修复药食同源/食疗与中成药/方剂咨询的混淆：无方剂名多味药材列表归药食同源，有方剂名归中成药。",
+    "【L2优先】修复养生动作/方法与经络穴位/典籍的混淆：艾灸/拔罐/泡脚归养生动作，穴位位置/针灸归经络穴位。"
+  ],
+  "prompt_template_path": "/ssd3/qianxiyu/task/yangsheng_task/select_video2_ace_prompt_template.txt",
+  "default_rules_text_path": "/ssd3/qianxiyu/task/yangsheng_task/select_video2_ace_initial_rules.txt"
+}

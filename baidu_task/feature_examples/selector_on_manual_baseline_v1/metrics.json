@@ -1,0 +1,52 @@
+{
+  "comparison": "historical no-selector manual_baseline vs frozen selector",
+  "feature_source": "manual_baseline MEG + Search vectors",
+  "model": "LightGBM GBDT, 100 rounds, historical parameters, seed=42",
+  "selector_source_hash": "sha256:5dc88c3367a7fe6a3f0dcbc31ab06e6659dfac7986f3d941b76963ec7216a321",
+  "selector_policy_hash": "sha256:dbb2d39da32d7e93c9b40e92713722be7e78562aacdb88dcff7e2d819836fdee",
+  "input_feature_count": 2346,
+  "selected_feature_count": 1131,
+  "removed_feature_count": 1215,
+  "removed_by_reason": {
+    "constant": 655,
+    "near_constant": 1201,
+    "duplicate": 676
+  },
+  "training_rows": 57703,
+  "validation_rows": 2673,
+  "holdout_rows": 2679,
+  "historical_no_selector_holdout_auc": 0.9094259608172041,
+  "selector_holdout_auc": 0.9067976303681434,
+  "independent_check_label_map": {
+    "no_selector": {
+      "labeled_rows": 7870,
+      "positive_labels": 766,
+      "roc_auc": 0.5453721508714982,
+      "prediction_std": 0.22883312909912978
+    },
+    "selector": {
+      "labeled_rows": 7870,
+      "positive_labels": 766,
+      "roc_auc": 0.5432982448015901,
+      "prediction_std": 0.2291631452772174
+    },
+    "selector_minus_no_selector_auc": -0.0020739060699080936
+  },
+  "independent_full_label_map": {
+    "no_selector": {
+      "labeled_rows": 202457,
+      "positive_labels": 285,
+      "roc_auc": 0.6621194789498328,
+      "prediction_std": 0.41384844044765323
+    },
+    "selector": {
+      "labeled_rows": 202457,
+      "positive_labels": 285,
+      "roc_auc": 0.6602389280484118,
+      "prediction_std": 0.41406213512275697
+    },
+    "selector_minus_no_selector_auc": -0.0018805509014210298
+  },
+  "no_selector_prediction_path": "/ssd3/qianxiyu/task/feature_examples/selector_on_manual_baseline_v1/manual_baseline_no_selector_submission.csv",
+  "selector_prediction_path": "/ssd3/qianxiyu/task/feature_examples/selector_on_manual_baseline_v1/selector_submission.csv"
+}

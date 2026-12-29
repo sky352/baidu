@@ -1,0 +1,2011 @@
+{
+  "source": "/ssd3/qianxiyu/task/Finance_task/candidate_cluster_eval_20260609/size100_pos2_lift2/query_cluster_summary.json",
+  "model": "/ssd3/qianxiyu/Qwen3-30B-A3B-Instruct-2507",
+  "summaries": [
+    {
+      "cluster_id": 59,
+      "cluster_metrics": {
+        "cluster_id": 59,
+        "confidence_lift": 12.937222601756993,
+        "pos_query_count": 3,
+        "neg_query_count": 107,
+        "pos_user_count": 3,
+        "neg_user_count": 107,
+        "total_query_count": 110,
+        "cluster_size": 108,
+        "top_terms": [],
+        "is_positive_cluster": true,
+        "top_positive_queries": [
+          {
+            "query": "中关村股吧000931",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "600802股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "601618 股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "旋极股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "恒为股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002828股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300390股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603978股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603987股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "szxx股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300825股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "920422股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "华信新材300717股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300340股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300490股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002079股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300990同飞股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002892股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002882股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603996 中新科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "中关村股吧000931",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600802股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "601618 股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "平安股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "盛屯股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "京北方股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002669康达新材股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300577股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "博杰股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000572 股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603166福达股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603325博隆技术股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000532 股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603137恒尚节能股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "公牛股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "真视股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603337股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600603股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "0022048股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "920115股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "北交所920050股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000917股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "400207股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "301157股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "159157股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002971行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "920751股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002132 股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "003041股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000727股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603929股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300068股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "601698 东方财富网",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          }
+        ],
+        "raw_examples": [
+          "旋极股份股吧",
+          "恒为股份股吧",
+          "002828股吧",
+          "300390股吧",
+          "603978股吧",
+          "603987股吧",
+          "szxx股吧",
+          "300825股吧",
+          "920422股吧",
+          "华信新材300717股吧",
+          "300340股吧",
+          "300490股吧",
+          "002079股吧",
+          "300990同飞股份股吧",
+          "002892股吧",
+          "002882股吧",
+          "603996 中新科技股吧",
+          "中关村股吧000931",
+          "600802股吧",
+          "601618 股吧",
+          "平安股吧",
+          "盛屯股吧",
+          "京北方股份股吧",
+          "002669康达新材股吧",
+          "300577股吧",
+          "博杰股份股票股吧",
+          "000572 股吧",
+          "603166福达股份股吧",
+          "603325博隆技术股吧",
+          "000532 股吧",
+          "603137恒尚节能股吧",
+          "公牛股份股吧",
+          "真视股份股吧",
+          "603337股票行情",
+          "600603股票",
+          "0022048股票",
+          "920115股吧",
+          "北交所920050股吧",
+          "000917股吧",
+          "400207股吧",
+          "301157股票股吧",
+          "159157股吧",
+          "002971行情",
+          "920751股吧",
+          "002132 股吧",
+          "003041股吧",
+          "000727股票股吧",
+          "603929股票行情",
+          "300068股票行情",
+          "601698 东方财富网",
+          "601698 东方财富网 股吧",
+          "002525股吧",
+          "601698股票最近行情",
+          "300342股吧",
+          "601866股票的行情",
+          "股票601689今日行情",
+          "603089股票公告",
+          "00460股吧",
+          "02777股吧",
+          "000027股票行情",
+          "300606股吧",
+          "605186 股吧",
+          "605168股吧",
+          "301016股吧",
+          "000038股吧",
+          "603919股吧",
+          "600675股吧",
+          "300076股票行情",
+          "股票行情002603",
+          "001280 股吧",
+          "二六三股票今日行情",
+          "股票600843",
+          "股票600121今天行情",
+          "003031股吧",
+          "300418股吧",
+          "300212股吧",
+          "002597股吧",
+          "600183股吧",
+          "002859股吧",
+          "301278股吧"
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 59,\n  \"theme\": \"关注个股股吧内容，主要为特定股票讨论区的访问行为\",\n  \"crowd_profile\": \"用户主要在访问特定股票的股吧页面，行为集中在查看个股社区讨论，属于信息获取型用户，未表现出明确的选股推荐或投资决策诉求，多为被动浏览或情绪性关注。\",\n  \"positive_signals\": [\n    \"查询包含股票代码+股吧的组合，且为正样本\",\n    \"查询中出现‘股吧’关键词并指向具体股票代码\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"仅查询股票代码+股吧，无明确投资意图表达\",\n    \"查询内容为非推荐类的个股社区入口，如‘旋极股份股吧’等\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘股吧’且为具体股票代码（如600802股吧），则标记为潜在非推荐意图\",\n    \"若 query 仅包含股票代码+股吧，且无‘推荐’‘选股’‘买入’‘建议’等关键词，则排除为正样本\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值较高（12.94），但正样本仅3条，且均为‘股票代码+股吧’的简单组合，缺乏明确的推荐或决策意图，可信度受限，需结合上下文判断，存在误伤风险\"\n}"
+    },
+    {
+      "cluster_id": 17,
+      "cluster_metrics": {
+        "cluster_id": 17,
+        "confidence_lift": 11.254331855362699,
+        "pos_query_count": 5,
+        "neg_query_count": 205,
+        "pos_user_count": 5,
+        "neg_user_count": 205,
+        "total_query_count": 210,
+        "cluster_size": 199,
+        "top_terms": [],
+        "is_positive_cluster": true,
+        "top_positive_queries": [
+          {
+            "query": "601231股票行情",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "603520股票行情",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "603080股票",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "600778股票行情",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "603128股票行情",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "603648股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "宏昌电子吧603002股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "001309股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688548股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688281股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688347股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688523股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688102股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688353股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688195股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688682股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688626股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603712七一二股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603300股票名称",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300681英搏尔股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "605056咸亨国际股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688563航材股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300121股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "380563股票吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "380563股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300202股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600819股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "股吧国轩高科",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "301246股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002498股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "天利高新股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "601231股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603520股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603080股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600778股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603128股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "003816股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "071301股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "111024股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "732402股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600543股票行情东方财富网",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300245股票行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603006联明股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603660苏州科达股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603316股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600221股市行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000988股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300440股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600210股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "诊股600210",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600210股的最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600210股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "838714股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "博菲股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "430208股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          }
+        ],
+        "raw_examples": [
+          "603648股吧",
+          "宏昌电子吧603002股吧",
+          "001309股吧",
+          "688548股吧",
+          "688281股吧",
+          "688347股吧",
+          "688523股吧",
+          "688102股吧",
+          "688353股吧",
+          "688195股票股吧",
+          "688682股票股吧",
+          "688626股票股吧",
+          "603712七一二股吧",
+          "603300股票名称",
+          "300681英搏尔股吧",
+          "605056咸亨国际股吧",
+          "688563航材股份股吧",
+          "300121股票",
+          "380563股票吧",
+          "380563股票",
+          "300202股票行情",
+          "600819股票行情",
+          "股吧国轩高科",
+          "301246股票",
+          "002498股吧",
+          "天利高新股吧",
+          "601231股票行情",
+          "603520股票行情",
+          "603080股票",
+          "600778股票行情",
+          "603128股票行情",
+          "003816股吧",
+          "071301股吧",
+          "111024股吧",
+          "732402股吧",
+          "600543股票行情东方财富网",
+          "300245股票行情",
+          "603006联明股份股吧",
+          "603660苏州科达股吧",
+          "603316股吧",
+          "600221股市行情",
+          "000988股吧",
+          "300440股吧",
+          "600210股吧",
+          "诊股600210",
+          "600210股的最新消息",
+          "600210股份股吧",
+          "838714股吧",
+          "博菲股吧",
+          "430208股吧",
+          "股票600016",
+          "601336股票",
+          "002237股吧",
+          "601098股票行情",
+          "000036股吧",
+          "香溢融通股吧",
+          "601689股吧",
+          "股票600243",
+          "603633 徕木股份股吧",
+          "603966法兰泰克股吧",
+          "300696股票行情",
+          "688717艾罗能源股吧",
+          "920392股吧",
+          "06666股票",
+          "06660股票现在能买吗",
+          "00607股吧",
+          "06660股票",
+          "06660股吧",
+          "600531行情",
+          "601699股票",
+          "603163股吧",
+          "qifenjinggong股吧",
+          "恰亚通股吧",
+          "薪华都股吧",
+          "300396股票",
+          "华阳股份股吧",
+          "300537广信材料股吧",
+          "603和688开头的股票",
+          "301678新恒汇股吧",
+          "688327股吧东方财富网"
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 17,\n  \"theme\": \"关注个股行情与股吧信息，但缺乏明确选股或投顾需求\",\n  \"crowd_profile\": \"用户主要在查询特定股票的行情信息或进入相关股吧页面，行为集中在信息获取和社区浏览，未表现出主动选股或投资决策意图，属于被动信息检索型用户。\",\n  \"positive_signals\": [\n    \"查询具体股票代码+‘股票行情’或‘股票’，且无股吧、社区等非决策类关键词\",\n    \"查询行为集中在单一股票，未涉及比较、推荐、分析等决策类表达\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"包含‘股吧’关键词，如‘603648股吧’、‘宏昌电子吧603002股吧’\",\n    \"查询‘股票名称’、‘股票’等泛化词，且无具体投资意图表达\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘股吧’或‘吧’，则判定为非正向意图\",\n    \"若 query 仅包含股票代码+‘股票行情’或‘股票’，且无‘推荐’‘分析’‘选’‘建议’等词，则视为潜在正向，但需结合用户历史行为验证\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值较高（11.25），但正样本仅5条，且均为单一股票行情查询，缺乏多样性与行为深度，可信度中等，需结合用户行为序列进一步验证\"\n}"
+    },
+    {
+      "cluster_id": 54,
+      "cluster_metrics": {
+        "cluster_id": 54,
+        "confidence_lift": 5.434372233411341,
+        "pos_query_count": 22,
+        "neg_query_count": 1868,
+        "pos_user_count": 22,
+        "neg_user_count": 1868,
+        "total_query_count": 1890,
+        "cluster_size": 112,
+        "top_terms": [],
+        "is_positive_cluster": true,
+        "top_positive_queries": [
+          {
+            "query": "贵金属融通金行情",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金今日最新价格",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金今日报价",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金白银今日行情",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金今日价格",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金行情报价",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金报价行情",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金行情查询",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "贵金属一一融通金",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金贵金属",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金大盘金价怎么看",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金今日最新消息",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金app手机版",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金上海黄金交易所",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "贵金属价格融通金",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "今日融通金白银价格",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "贵重金属一融通金",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "深圳融通金今日价格",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金白银",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "融通金价格",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "融通金白银价格",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金最新报价查询",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "贵金属融通金行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日最新价格",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日报价",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金白银今日行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金一贵金属行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日价格",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金金价看哪个",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通白银今日最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "贵金属一一融通金现货黄金",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金行情手机版",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金成都大盘今日价格",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日大盘价",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金app官方入口",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金有风险吗安全吗",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金黄金行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金行情报价",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金银行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金行情价格查询",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金贵金属行情最新",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日价格行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金行情中心",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金报价行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金行情手机版下载",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金贵金属行情报价",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金行情查询",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "贵金属一一融通金",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "贵金属行情一一融通金官方",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "贵金属行情融通金",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日查询",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "金融通贵金属价格",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日行情查询",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金贵金属行情app下载",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金贵金属行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金贵金属",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "下载融通金贵金属行情app",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金大盘价看哪个准",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金最新行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金大盘金价怎么看",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金今日最新消息",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金是个app吗",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "白银融通金价格",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金大盘实时报价",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金价格行情",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金大盘报价",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金大盘",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "融通金大盘报价最新",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "黄金融通金大盘价",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          }
+        ],
+        "raw_examples": [
+          "融通金白银价格",
+          "融通金最新报价查询",
+          "贵金属融通金行情",
+          "融通金今日最新价格",
+          "融通金今日报价",
+          "融通金白银今日行情",
+          "融通金一贵金属行情",
+          "融通金今日价格",
+          "融通金金价看哪个",
+          "融通白银今日最新消息",
+          "贵金属一一融通金现货黄金",
+          "融通金行情手机版",
+          "融通金成都大盘今日价格",
+          "融通金今日大盘价",
+          "融通金app官方入口",
+          "融通金有风险吗安全吗",
+          "融通金黄金行情",
+          "融通金行情报价",
+          "融通金银行情",
+          "融通金行情价格查询",
+          "融通金贵金属行情最新",
+          "融通金今日价格行情",
+          "融通金行情中心",
+          "融通金报价行情",
+          "融通金行情手机版下载",
+          "融通金贵金属行情报价",
+          "融通金行情查询",
+          "贵金属一一融通金",
+          "贵金属行情一一融通金官方",
+          "贵金属行情融通金",
+          "融通金今日查询",
+          "融通金行情",
+          "金融通贵金属价格",
+          "融通金今日行情查询",
+          "融通金贵金属行情app下载",
+          "融通金贵金属行情",
+          "融通金贵金属",
+          "下载融通金贵金属行情app",
+          "融通金大盘价看哪个准",
+          "融通金最新行情",
+          "融通金大盘金价怎么看",
+          "融通金今日最新消息",
+          "融通金是个app吗",
+          "白银融通金价格",
+          "融通金大盘实时报价",
+          "融通金价格行情",
+          "融通金大盘报价",
+          "融通金大盘",
+          "融通金大盘报价最新",
+          "黄金融通金大盘价",
+          "融通金app手机版",
+          "融通金大盘最新",
+          "融通金大盘价格查询",
+          "贵金属融通金",
+          "融通金大盘报价查询",
+          "融通金白银报价",
+          "融通金今日行情成都分析",
+          "融通金贵金属行情报价查询",
+          "融通金白银价格查询",
+          "融通金里的黄金大盘价看哪个",
+          "融通金黄金价格",
+          "融通金上海黄金交易所",
+          "融通金今日黄金价格",
+          "融通金怎么看大盘价",
+          "融通金的金价从哪里来",
+          "贵金属价格融通金",
+          "贵金属行情一融通金价格",
+          "今日融通金白银价格",
+          "贵金属行情一一融通金最新消息",
+          "融通金国际行情",
+          "上海融通金今日价格行情",
+          "贵重金属一融通金",
+          "融通金深圳报价",
+          "融通金报价",
+          "融通金实时报价",
+          "融通金官方",
+          "融通金深圳金属行情",
+          "深圳融通金今日价格",
+          "融通金深圳贵金属行情",
+          "融通金白银今日报价"
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 54,\n  \"theme\": \"关注融通金实时行情与价格查询的用户群体\",\n  \"crowd_profile\": \"用户主要关注融通金的实时价格、行情走势、报价信息及官方渠道，行为集中于获取贵金属投资产品的即时数据，具有明确的行情追踪意图，但未表现出选股、推荐或投资决策需求。\",\n  \"positive_signals\": [\n    \"查询融通金的实时价格、报价、行情\",\n    \"使用‘今日’‘最新’‘行情’‘报价’等关键词组合\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"查询融通金app下载、官方入口、手机版\",\n    \"询问融通金是否安全、有无风险\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘融通金’+‘价格’‘行情’‘报价’‘最新’等实时数据关键词，且不涉及‘推荐’‘选股’‘投资’‘买入’等决策类词，则判定为正向信号\",\n    \"若 query 包含‘app’‘下载’‘入口’‘安全’‘风险’等非行情类词，即使含‘融通金’也视为负样本或噪声\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"该簇 lift 值高达 5.43，正样本占比虽低但具有高度一致性，且正样本 query 均为精准行情查询，无明显误伤，可信度高\"\n}"
+    },
+    {
+      "cluster_id": 43,
+      "cluster_metrics": {
+        "cluster_id": 43,
+        "confidence_lift": 3.650534858159742,
+        "pos_query_count": 5,
+        "neg_query_count": 632,
+        "pos_user_count": 5,
+        "neg_user_count": 632,
+        "total_query_count": 637,
+        "cluster_size": 128,
+        "top_terms": [],
+        "is_positive_cluster": true,
+        "top_positive_queries": [
+          {
+            "query": "002310股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "st远智股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "300079 数码科技股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "中简科技股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "柘中股份股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "英洛华股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "宝武镁业股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "宝泰隆吧601011股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "智度股吧股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "智度股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "吉鑫科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "吉鑫科技601218股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002310股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "513310股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "华而泰股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "甬金股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "甬矽电子股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "920014股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "大庆华科股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300267股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "123262股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "诺德股份吧600110股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "莫高股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "华智数媒股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "宝泰隆股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300295三六五网股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000736股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000595股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000638股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002305股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002945股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300435中泰股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600110诺德股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "泰坦科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "曙光股份600303股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002609 捷顺科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "st远智股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "每日互动 股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "今日互动股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "手首都在线股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "001396股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "001278一彬科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000523红棉股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002909 集泰股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "淘股吧app官方下载",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600745闻泰科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000756股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002778股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300114股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300737科顺股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "华自科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "001369股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300661股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "920523股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300098高新兴股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          }
+        ],
+        "raw_examples": [
+          "英洛华股吧",
+          "宝武镁业股吧",
+          "宝泰隆吧601011股吧",
+          "智度股吧股吧",
+          "智度股票股吧",
+          "吉鑫科技股吧",
+          "吉鑫科技601218股吧",
+          "002310股吧",
+          "513310股吧",
+          "华而泰股票股吧",
+          "甬金股份股吧",
+          "甬矽电子股吧",
+          "920014股吧",
+          "大庆华科股吧",
+          "300267股吧",
+          "123262股吧",
+          "诺德股份吧600110股吧",
+          "莫高股份股票股吧",
+          "华智数媒股吧",
+          "宝泰隆股票股吧",
+          "300295三六五网股吧",
+          "000736股吧",
+          "000595股吧",
+          "000638股吧",
+          "002305股吧",
+          "002945股吧",
+          "300435中泰股份股吧",
+          "600110诺德股份股吧",
+          "泰坦科技股吧",
+          "曙光股份600303股吧",
+          "002609 捷顺科技股吧",
+          "st远智股吧",
+          "每日互动 股吧",
+          "今日互动股吧",
+          "手首都在线股吧",
+          "001396股票",
+          "001278一彬科技股吧",
+          "000523红棉股份股吧",
+          "002909 集泰股份股吧",
+          "淘股吧app官方下载",
+          "600745闻泰科技股吧",
+          "000756股吧",
+          "002778股吧",
+          "300114股吧",
+          "300737科顺股份股吧",
+          "华自科技股吧",
+          "001369股吧",
+          "300661股吧",
+          "920523股吧",
+          "300098高新兴股吧",
+          "吉比特股吧",
+          "300272股吧",
+          "001215股吧",
+          "002202股吧股吧",
+          "洛凯股份603829股吧",
+          "洛凯股份股吧",
+          "宝莫股份吧600019股吧",
+          "732352股吧",
+          "壹创壹网股吧",
+          "爱施德股吧",
+          "淘股吧app免费下载",
+          "002840股吧",
+          "华升股份股票股吧",
+          "300072股吧",
+          "603305股吧",
+          "欣锐科技股吧",
+          "欣锐科技300745股吧",
+          "金太阳300606股吧",
+          "中科江南股吧",
+          "民士达股吧",
+          "688268股吧",
+          "300168 万达信息股吧",
+          "300079 数码科技股吧",
+          "300445股吧",
+          "中利集团002309股吧",
+          "中利股票股吧",
+          "60322股吧",
+          "002309中利集团股吧",
+          "进入股吧000691",
+          "深桑达a股吧"
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 43,\n  \"theme\": \"关注个股股吧页面的用户，主要行为是查看特定股票的社区讨论\",\n  \"crowd_profile\": \"用户集中于访问特定股票的股吧页面，行为以查看个股社区讨论为主，表现出对某只股票的持续关注或情绪表达，但未表现出明确的选股、推荐或投资决策诉求，更多是信息获取或情绪宣泄。\",\n  \"positive_signals\": [\n    \"查询包含‘股吧’且股票代码明确的query，且为正样本\",\n    \"用户在正样本query中仅访问股吧页面，无其他推荐类行为\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"大量查询‘XX股吧’但无明确推荐意图的通用股吧访问\",\n    \"查询包含股票代码但无投资决策相关词（如推荐、选股、买入、分析）的纯社区访问\"\n  ],\n  \"rules\": [\n    \"若query包含股票代码+‘股吧’且无‘推荐’‘选股’‘分析’‘买入’等关键词，则判定为非推荐意图\",\n    \"若用户仅访问股吧页面且无其他投顾类行为，不纳入推荐人群\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管lift值较高（3.65），但正样本仅5条，且均为单一‘股票代码+股吧’结构，缺乏多样性，可能为噪声聚类，可信度中等偏低\"\n}"
+    },
+    {
+      "cluster_id": 57,
+      "cluster_metrics": {
+        "cluster_id": 57,
+        "confidence_lift": 2.4478918101290494,
+        "pos_query_count": 2,
+        "neg_query_count": 377,
+        "pos_user_count": 2,
+        "neg_user_count": 377,
+        "total_query_count": 379,
+        "cluster_size": 111,
+        "top_terms": [],
+        "is_positive_cluster": true,
+        "top_positive_queries": [
+          {
+            "query": "002183怡亚通股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          },
+          {
+            "query": "300433股吧",
+            "pos_query_count": 1,
+            "neg_query_count": 0,
+            "pos_user_count": 1,
+            "neg_user_count": 0
+          }
+        ],
+        "frequent_queries": [
+          {
+            "query": "600076股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "毅昌科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603617君禾股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "兴业科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603798股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603787股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603595股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "集智股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "603610股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "福星股份股吧600606股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "中国电健股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600628新世界股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "新世界股吧股",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "亿阳信通股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "腾景科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "万通股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "光启技术股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "天通股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "天通股份股吧东方财富网",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "通领科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "601777千里科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "天键股份股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "汉嗍科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "中国瑞林股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "中国瑞林股吧股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002734利民股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "华映科技股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300004南风股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300592 华凯创意股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002237吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "600372股吧股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "纳尔股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002339股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "享通光电股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "万智控股股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "400072众和股份股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "002183怡亚通股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688033天宜上佳股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "长光华芯股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "迎新发展股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "000620股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "盈兴发展股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "孟新发展股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "泰和科技股吧东方财富网",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "688522股票",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "东土科技股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "科创588000股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "588000股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "天箭科技股票股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          },
+          {
+            "query": "300580股吧",
+            "pos_query_count": 0,
+            "neg_query_count": 0
+          }
+        ],
+        "raw_examples": [
+          "600076股吧",
+          "毅昌科技股吧",
+          "603617君禾股份股吧",
+          "兴业科技股吧",
+          "603798股吧",
+          "603787股吧",
+          "603595股吧",
+          "集智股票股吧",
+          "603610股吧",
+          "福星股份股吧600606股吧",
+          "中国电健股吧",
+          "600628新世界股吧",
+          "新世界股吧股",
+          "亿阳信通股吧",
+          "腾景科技股吧",
+          "万通股份股吧",
+          "光启技术股票股吧",
+          "天通股份股吧",
+          "天通股份股吧东方财富网",
+          "通领科技股吧",
+          "601777千里科技股吧",
+          "天键股份股票股吧",
+          "汉嗍科技股吧",
+          "中国瑞林股吧",
+          "中国瑞林股吧股票",
+          "002734利民股份股吧",
+          "华映科技股票股吧",
+          "300004南风股份股吧",
+          "300592 华凯创意股吧",
+          "002237吧",
+          "600372股吧股吧",
+          "纳尔股份股吧",
+          "002339股吧",
+          "享通光电股吧",
+          "万智控股股吧",
+          "400072众和股份股吧",
+          "002183怡亚通股吧",
+          "688033天宜上佳股吧",
+          "长光华芯股吧",
+          "迎新发展股吧",
+          "000620股吧",
+          "盈兴发展股吧",
+          "孟新发展股吧",
+          "泰和科技股吧东方财富网",
+          "688522股票",
+          "东土科技股吧",
+          "科创588000股吧",
+          "588000股票股吧",
+          "天箭科技股票股吧",
+          "300580股吧",
+          "300326凯利泰股票股吧",
+          "300433股吧",
+          "汉朔科技股吧",
+          "东方中科股票股吧",
+          "传化智联002010股吧",
+          "400127腾邦国际股吧",
+          "400117股吧",
+          "欧菲光股票股吧",
+          "002436兴森科技股吧",
+          "000636股票股吧",
+          "688049炬芯科技股吧",
+          "002281股吧",
+          "688313仕佳光子股吧",
+          "000858股吧",
+          "002859洁美科技股吧",
+          "688313股吧",
+          "300083股吧",
+          "688805股吧",
+          "300751迈为股份股吧",
+          "688396股吧",
+          "688807股吧",
+          "300620光库科技股吧",
+          "步科股份股吧",
+          "601127赛力斯股吧",
+          "000063股吧",
+          "300389股吧",
+          "000155 股吧",
+          "688122股吧",
+          "300042股吧",
+          "300745欣锐科技股吧"
+        ]
+      },
+      "raw_output": "{\n  \"cluster_id\": 57,\n  \"theme\": \"关注个股股吧信息，主要为查看讨论区内容\",\n  \"crowd_profile\": \"用户主要行为是搜索特定股票的股吧页面，意图获取该股票的社区讨论、投资者观点和实时交流信息，属于信息获取型行为，而非主动寻求选股建议或投顾服务。\",\n  \"positive_signals\": [\n    \"查询带有明确股票代码和‘股吧’的组合，且正样本中包含个股股吧搜索\",\n    \"用户在正样本中仅搜索个股股吧，未涉及其他推荐类关键词\"\n  ],\n  \"negative_or_noise_signals\": [\n    \"大量仅包含股票代码或公司名称+‘股吧’的查询，无明确推荐或决策意图\",\n    \"搜索‘股吧’作为主要关键词，且无选股、推荐、分析等行为动词\"\n  ],\n  \"rules\": [\n    \"若 query 包含‘股吧’且仅包含股票代码或公司名，判定为非推荐意图\",\n    \"若 query 中无‘推荐’‘选股’‘分析’‘建议’‘投资’等关键词，且仅指向股吧页面，排除为正向样本\"\n  ],\n  \"stockholder_feature\": \"不能\",\n  \"confidence_comment\": \"尽管 lift 值较高（2.45），但正样本仅2条，且均为极简的个股股吧搜索，缺乏行为多样性，可信度中等，需结合上下文验证\"\n}"
+    }
+  ]
+}

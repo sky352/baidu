@@ -1,0 +1,19 @@
+# 基础依赖
+requests>=2.28.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Selenium（可选，用于爬取 mainUrl）
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# LLM 推理
+openai>=1.0.0
+transformers>=4.36.0
+torch>=2.1.0
+
+# vLLM（离线批量推理，需要 GPU）
+vllm>=0.4.0
+
+# 其他
+urllib3>=2.0.0

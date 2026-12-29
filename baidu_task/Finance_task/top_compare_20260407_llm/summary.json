@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "name": "all_top10",
+      "gpu": 2,
+      "returncode": 1,
+      "minutes": 0.67,
+      "output": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/all_top10.json",
+      "log": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/all_top10.log",
+      "metrics": null
+    },
+    {
+      "name": "all_top20",
+      "gpu": 4,
+      "returncode": 1,
+      "minutes": 0.67,
+      "output": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/all_top20.json",
+      "log": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/all_top20.log",
+      "metrics": null
+    },
+    {
+      "name": "all_top50",
+      "gpu": 5,
+      "returncode": 1,
+      "minutes": 0.67,
+      "output": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/all_top50.json",
+      "log": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/all_top50.log",
+      "metrics": null
+    },
+    {
+      "name": "se_top50",
+      "gpu": 5,
+      "returncode": 1,
+      "minutes": 0.33,
+      "output": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/se_top50.json",
+      "log": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/se_top50.log",
+      "metrics": null
+    },
+    {
+      "name": "se_top10",
+      "gpu": 2,
+      "returncode": 1,
+      "minutes": 0.67,
+      "output": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/se_top10.json",
+      "log": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/se_top10.log",
+      "metrics": null
+    },
+    {
+      "name": "se_top20",
+      "gpu": 4,
+      "returncode": 1,
+      "minutes": 0.67,
+      "output": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/se_top20.json",
+      "log": "/home/qianxiyu/task/Finance_task/top_compare_20260407_llm/se_top20.log",
+      "metrics": null
+    }
+  ]
+}

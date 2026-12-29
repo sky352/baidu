@@ -1,0 +1,15 @@
+{
+  "input": "/ssd3/qianxiyu/task/yangsheng_task/中医养生_多标签_intention_dataset.json",
+  "seed": 42,
+  "ratios": {
+    "source_p1": 0.7,
+    "dev": 0.15,
+    "holdout": 0.15000000000000005
+  },
+  "counts": {
+    "source_p1": 733,
+    "dev": 151,
+    "holdout": 170
+  },
+  "strata": 14
+}

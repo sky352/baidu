@@ -1,0 +1,201 @@
+{
+  "task_name": "检索 query 人群画像自动挖掘",
+  "goal": "验证能否通过全量 query 聚类、正负比例 lift 和大模型总结，自动挖掘金融正向人群画像，并观察是否能挖出股民/散户类特征。",
+  "data": {
+    "sample_file": "/ssd3/qianxiyu/task/Finance_task/test_sample.json",
+    "user_count": 4746,
+    "positive_user_count": 226,
+    "negative_user_count": 4520,
+    "query_filter": [
+      "du >= 0",
+      "query_type 一级类目为 金融"
+    ]
+  },
+  "clustering": {
+    "script": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining.py",
+    "summary_json": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/query_cluster_summary.json",
+    "report_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/query_cluster_report.md",
+    "llm_prompt_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/positive_cluster_llm_prompt.md",
+    "method": "jieba + char ngram + TF-IDF + MiniBatchKMeans",
+    "metrics": {
+      "raw_query_records": 96009,
+      "unique_queries": 67213,
+      "cluster_count": 120,
+      "global_pos_query_count": 5664,
+      "global_neg_query_count": 90345,
+      "global_pos_neg_ratio": 0.062693,
+      "positive_cluster_count": 53
+    },
+    "lift_definition": "lift = (cluster_pos / cluster_neg) / (global_pos_query_count / global_neg_query_count)",
+    "positive_cluster_rule": "lift > 1 表示该簇相对全局正向富集"
+  },
+  "positive_cluster_examples": [
+    {
+      "cluster_id": "cluster_60",
+      "lift": 2.0132,
+      "pos": 26,
+      "neg": 206,
+      "theme": "还有希望、会涨吗、怎么办"
+    },
+    {
+      "cluster_id": "cluster_23",
+      "lift": 1.908,
+      "pos": 50,
+      "neg": 418,
+      "theme": "目标价、2026目标价"
+    },
+    {
+      "cluster_id": "cluster_113",
+      "lift": 1.7428,
+      "pos": 46,
+      "neg": 421,
+      "theme": "估值、合理估值"
+    },
+    {
+      "cluster_id": "cluster_42",
+      "lift": 1.6232,
+      "pos": 52,
+      "neg": 511,
+      "theme": "股票股吧"
+    },
+    {
+      "cluster_id": "cluster_28",
+      "lift": 1.6085,
+      "pos": 24,
+      "neg": 238,
+      "theme": "重大利好"
+    }
+  ],
+  "llm_cluster_summary": {
+    "model": "/ssd3/qianxiyu/Qwen3-30B-A3B-Instruct-2507",
+    "script": "/ssd3/qianxiyu/task/Finance_task/summarize_query_clusters_llm.py",
+    "summary_json": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/cluster_llm_summaries.json",
+    "summary_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/cluster_llm_summaries.md",
+    "outputs": [
+      "cluster_id",
+      "theme",
+      "crowd_profile",
+      "positive_signals",
+      "negative_or_noise_signals",
+      "rules",
+      "stockholder_feature",
+      "confidence_comment"
+    ]
+  },
+  "overall_positive_persona": {
+    "script": "/ssd3/qianxiyu/task/Finance_task/summarize_cluster_overall_llm.py",
+    "query_based_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/overall_query_based_analysis.md",
+    "summary_based_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/overall_summary_based_analysis.md",
+    "compare_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/overall_cluster_analysis_compare.md",
+    "recommended_delivery": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/overall_summary_based_analysis.md",
+    "personas": [
+      "焦虑型散户：持仓被套，情绪主导决策",
+      "价值焦虑型投资者：长期持有者，反复验证决策合理性",
+      "技术依赖型散户：迷信主力行为与技术指标",
+      "信息整合型用户：主动筛选龙头股与概念股",
+      "未来预期型投资者：关注长期目标价与估值",
+      "事件驱动型投机者：追逐最受益、重大利好",
+      "社区互动型用户：深度参与股吧讨论"
+    ]
+  },
+  "stockholder_keyword_check": {
+    "file": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/stockholder_keyword_check.md",
+    "items": [
+      {
+        "keyword": "股民",
+        "pos_q": 4,
+        "neg_q": 94,
+        "lift": 0.679,
+        "conclusion": "字面词不强"
+      },
+      {
+        "keyword": "散户",
+        "pos_q": 27,
+        "neg_q": 210,
+        "lift": 2.051,
+        "conclusion": "正向富集"
+      },
+      {
+        "keyword": "跌停",
+        "pos_q": 35,
+        "neg_q": 201,
+        "lift": 2.777,
+        "conclusion": "正向富集"
+      }
+    ],
+    "conclusion": "没有直接挖出股民字面关键词，但挖出了泛化散户/股民型画像。"
+  },
+  "negative_persona": {
+    "script": "/ssd3/qianxiyu/task/Finance_task/summarize_negative_clusters_llm.py",
+    "negative_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/negative_overall_analysis.md",
+    "compare_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/positive_negative_persona_compare.md",
+    "combined_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/negative_and_compare_analysis.md",
+    "personas": [
+      "信息查询型用户",
+      "金融工具与服务使用者",
+      "基础金融知识学习者",
+      "市场情绪与热点追踪者",
+      "数据与图表查看者",
+      "长期价值观察者",
+      "平台与工具使用者"
+    ],
+    "core_difference": "正向人群是投资决策者，负向人群是信息消费者/工具使用者。"
+  },
+  "user_level_evaluation": {
+    "rule_version": {
+      "script": "/ssd3/qianxiyu/task/Finance_task/persona_rule_eval.py",
+      "json": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/persona_rule_eval_top20_d7.json",
+      "md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/persona_rule_eval_top20_d7.md",
+      "summary_md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/persona_rule_top20_d7_result_summary.md",
+      "top_n": 20,
+      "top_days": 7,
+      "precision": 0.0776,
+      "recall": 0.1504,
+      "f1": 0.1024,
+      "tp": 34,
+      "fp": 404,
+      "fn": 192,
+      "tn": 4116,
+      "qps": 508.14
+    },
+    "llm_simple_prompt_b1024": {
+      "script": "/ssd3/qianxiyu/task/Finance_task/persona_llm_judge.py",
+      "json": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/persona_llm_top20_d7_b1024.json",
+      "md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/persona_llm_top20_d7_b1024.md",
+      "top_n": 20,
+      "top_days": 7,
+      "batch_size": 1024,
+      "qps": 138.54,
+      "precision": 0.0559,
+      "recall": 0.7212,
+      "f1": 0.1038,
+      "tp": 163,
+      "fp": 2751,
+      "fn": 63,
+      "tn": 1769
+    },
+    "llm_full_prompt_b128": {
+      "script": "/ssd3/qianxiyu/task/Finance_task/persona_llm_full_prompt_judge.py",
+      "json": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/persona_llm_full_top20_d7.json",
+      "md": "/ssd3/qianxiyu/task/Finance_task/query_cluster_mining/persona_llm_full_top20_d7.md",
+      "top_n": 20,
+      "top_days": 7,
+      "batch_size": 128,
+      "qps": 31.18,
+      "precision": 0.0733,
+      "recall": 0.177,
+      "f1": 0.1036,
+      "tp": 40,
+      "fp": 506,
+      "fn": 186,
+      "tn": 4014
+    }
+  },
+  "conclusions": [
+    "聚类 + lift 能发现相对正向富集的 query 簇。",
+    "大模型能基于正向簇总结出泛化散户/股民型画像。",
+    "字面股民没有正向富集，但散户、跌停等泛化信号显著。",
+    "正向人群更偏投资决策、动作、情绪、求助；负向人群更偏查信息、看数据、用工具、学概念。",
+    "画像用于用户级判断有一定效果，但尚不能直接作为最终上线规则。"
+  ]
+}

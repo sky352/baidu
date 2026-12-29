@@ -5,11 +5,11 @@
 ## 包含内容
 
 - 源码与文档：`.py` / `.sh` / `.md` / `.yaml` / `.yml` / `.toml` / `.cfg` / `.ini` / `.ipynb` / `.html` / `.js` / `.css` / `Dockerfile` / `LICENSE` / `*.lock`
-- 中小型数据文件：`.json` / `.jsonl` / `.csv` / `.xlsx` / `.txt` / `.docx` / `.pdf` / `.pptx`（单文件 < 5MB）
+- 数据文件：`.json` / `.jsonl` / `.csv` / `.xlsx` / `.txt` / `.docx` / `.pdf` / `.pptx` / `.parquet` / `.pkl` 等（单文件 < 50MB）
 
 ## 未包含内容
 
-- 大文件：模型权重（`*.safetensors` / `*.pt` / `*.pth` / `*.pkl` / `*.bin`）、`*.parquet`、压缩包、日志（`*.log`）
+- 单文件 >= 50MB 的大文件、压缩包（`*.zip` / `*.tar*` / `*.gz`）、日志（`*.log`）、`*.db`、`*.pyc`
 - 目录：`output/`、`outputs/`、`output */`、`data/`、`dataset/`、`checkpoints/`、`checkpoint-*/`、`__pycache__/`、`.pytest_cache/`、`.git/`、`.venv/`、`logs/`
 - `LoongFlow/`：已直接放在本仓库根目录，不在此目录重复
 

@@ -123,7 +123,7 @@ class MLSummaryFinalizer(DefaultFinalizer):
         resp_generator = self.model.generate(
             CompletionRequest(
                 messages=messages,
-                tools=context.toolkit.get_declarations(),
+                tools=None,
                 response_format=response_format
             )
         )

@@ -45,6 +45,9 @@ class TaskConfig:
     gpu_count: int = 0
     hardware_info: str = ""
     task_dir_structure: str = ""
+    selector_enabled: bool = False
+    selector_source_hash: str = ""
+    selector_policy_hash: str = ""
 
     def to_dict(self) -> Dict[str, Any]:
         """
@@ -257,6 +260,9 @@ class PreprocessContextProvider(StageContextProvider):
                     "gpu_available": task_config.gpu_available,
                     "hardware_info": task_config.hardware_info,
                     "task_dir_structure": task_config.task_dir_structure,
+                    "selector_enabled": task_config.selector_enabled,
+                    "selector_source_hash": task_config.selector_source_hash,
+                    "selector_policy_hash": task_config.selector_policy_hash,
                 }
             )
         )
@@ -270,6 +276,9 @@ class PreprocessContextProvider(StageContextProvider):
                     "parent_code": task_config.parent_code,
                     "task_data_path": task_config.task_data_path,
                     "output_data_path": task_config.workspace_path,
+                    "selector_enabled": task_config.selector_enabled,
+                    "selector_source_hash": task_config.selector_source_hash,
+                    "selector_policy_hash": task_config.selector_policy_hash,
                 }
             )
         )
@@ -430,6 +439,9 @@ class WorkflowContextProvider(StageContextProvider):
                     "ensemble_code": task_config.code_deps.get(
                         "ensemble", "# ensemble code not available"
                     ),
+                    "selector_enabled": task_config.selector_enabled,
+                    "selector_source_hash": task_config.selector_source_hash,
+                    "selector_policy_hash": task_config.selector_policy_hash,
                 }
             )
         )
@@ -443,6 +455,9 @@ class WorkflowContextProvider(StageContextProvider):
                     "parent_code": task_config.parent_code,
                     "task_data_path": task_config.task_data_path,
                     "output_data_path": task_config.workspace_path,
+                    "selector_enabled": task_config.selector_enabled,
+                    "selector_source_hash": task_config.selector_source_hash,
+                    "selector_policy_hash": task_config.selector_policy_hash,
                 }
             )
         )

@@ -211,7 +211,12 @@ do_run() {
     fi
 
     # --- Determine task directory ---
-    local task_dir="$DEFAULT_TASK_BASE/$task_name"
+    local task_dir=""
+    if [ -d "$task_name" ]; then
+        task_dir="$(cd "$task_name" && pwd)"
+    else
+        task_dir="$DEFAULT_TASK_BASE/$task_name"
+    fi
 
     # Verify task directory exists
     if [ ! -d "$task_dir" ]; then

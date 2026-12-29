@@ -19,6 +19,7 @@ from agents.ml_agent.evocoder import (
     Stage,
     TaskConfig,
 )
+from agents.ml_agent.feature_selection import SelectorBundle, load_selector_bundle
 from agents.ml_agent.utils import utils
 from loongflow.agentsdk.logger import get_logger
 from loongflow.agentsdk.message import ContentElement, Message, MimeType, Role
@@ -108,7 +109,10 @@ class MLExecutorAgent(Worker):
             execution_ctx = self._load_execution_ctx(message)
 
             # 2. Prepare code for all stages, either by generating or reusing.
-            solutions = await self._execute_pipeline(context, execution_ctx)
+            selector_bundle = self._load_selector_bundle(context)
+            solutions = await self._execute_pipeline(
+                context, execution_ctx, selector_bundle
+            )
             logger.info("All pipeline stage codes are generated.")
 
             # save code
@@ -116,6 +120,13 @@ class MLExecutorAgent(Worker):
             for result in solutions.values():
                 best_code_path.joinpath(f"{result.name}.py").write_text(
                     result.code, encoding="utf-8"
+                )
+            if selector_bundle is not None:
+                best_code_path.joinpath("feature_selector.py").write_text(
+                    selector_bundle.source, encoding="utf-8"
+                )
+                best_code_path.joinpath("feature_selection_policy.py").write_text(
+                    selector_bundle.policy_source, encoding="utf-8"
                 )
 
             # 3. Evaluate the submission file to get a score.
@@ -125,8 +136,13 @@ class MLExecutorAgent(Worker):
                 solutions.get(Stage.WORKFLOW, CoderResult()).artifacts,
             )
 
+            workflow_artifacts = solutions.get(
+                Stage.WORKFLOW, CoderResult()
+            ).artifacts
+            workflow_result = workflow_artifacts.get("workflow", workflow_artifacts)
             evaluation.metrics["model_metrics"] = {
-                "prediction_stats": solutions.get(Stage.WORKFLOW, CoderResult()).artifacts.get("prediction_stats"),
+                "prediction_stats": workflow_result.get("prediction_stats"),
+                "selector": evaluation.metrics.get("selector"),
             }
 
             logger.info(f"evaluation successful. Final score: {evaluation.score}")
@@ -157,6 +173,28 @@ class MLExecutorAgent(Worker):
         except Exception as e:
             logger.error(f"An error occurred during MLExecutor execution: {e}.")
             raise e
+
+    @staticmethod
+    def _load_selector_bundle(context: Context) -> SelectorBundle | None:
+        """Load the fixed selector only for tasks that configure a policy."""
+
+        policy_path = context.metadata.get("feature_selector_policy_path")
+        if not policy_path:
+            return None
+        source_path = context.metadata.get("feature_selector_source_path")
+        if not source_path:
+            source_path = (
+                Path(__file__).resolve().parents[1]
+                / "feature_selection"
+                / "selector.py"
+            )
+        bundle = load_selector_bundle(source_path, policy_path)
+        logger.info(
+            "Loaded frozen feature selector: source_hash=%s, policy_hash=%s",
+            bundle.source_hash,
+            bundle.policy_hash,
+        )
+        return bundle
 
     def _load_execution_ctx(self, message: Message) -> ExecutionContext:
         """Loads plan, EDA report, and parent info from file paths in the message."""
@@ -247,6 +285,7 @@ class MLExecutorAgent(Worker):
         self,
         context: Context,
         execution_ctx: ExecutionContext,
+        selector_bundle: SelectorBundle | None,
     ) -> dict[Stage, CoderResult]:
         """
         Iterates through all stages, generating or reusing code as needed.
@@ -255,6 +294,13 @@ class MLExecutorAgent(Worker):
         dep = {
             "eda": execution_ctx.eda_code,
         }
+        if selector_bundle is not None:
+            dep.update(
+                {
+                    "feature_selector": selector_bundle.source,
+                    "feature_selection_policy": selector_bundle.policy_source,
+                }
+            )
         results = {}
         try:
             parent_codes = json.loads(execution_ctx.parent_info.get("solution", "{}"))
@@ -275,7 +321,10 @@ class MLExecutorAgent(Worker):
                 stage,
                 TaskConfig(
                     task_description=context.task,
-                    task_data_path=context.metadata.get("task_data_path"),
+                    task_data_path=context.metadata.get(
+                        "stage_task_data_path",
+                        context.metadata.get("task_data_path"),
+                    ),
                     eda_analysis=execution_ctx.eda_analysis,
                     plan=plan,
                     parent_code=parent_code,
@@ -285,6 +334,13 @@ class MLExecutorAgent(Worker):
                     gpu_count=context.metadata.get("gpu_count"),
                     hardware_info=context.metadata.get("hardware_info"),
                     task_dir_structure=context.metadata.get("task_dir_structure"),
+                    selector_enabled=selector_bundle is not None,
+                    selector_source_hash=(
+                        selector_bundle.source_hash if selector_bundle else ""
+                    ),
+                    selector_policy_hash=(
+                        selector_bundle.policy_hash if selector_bundle else ""
+                    ),
                 ),
             )
 
@@ -306,6 +362,10 @@ class MLExecutorAgent(Worker):
                     utils.get_evocoder_evaluate_path(context, stage.value)
                 ),
                 timeout=self.config.evo_coder_timeout,
+                task_data_path=task_config.task_data_path,
+                selector_enabled=task_config.selector_enabled,
+                selector_source_hash=task_config.selector_source_hash,
+                selector_policy_hash=task_config.selector_policy_hash,
             )
         )
 

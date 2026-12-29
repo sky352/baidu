@@ -6,6 +6,7 @@ This file provides implementation of the MLPlannerAgent.
 import json
 from dataclasses import dataclass
 from functools import partial
+from pathlib import Path
 from typing import Any
 
 from jinja2 import Environment
@@ -28,7 +29,13 @@ from agents.ml_agent.prompt.ml_evolve import (
 from agents.ml_agent.utils import solutions, utils
 from loongflow.agentsdk.logger import get_logger
 from loongflow.agentsdk.memory.grade import GradeMemory, MemoryConfig
-from loongflow.agentsdk.message import ContentElement, Message, MimeType, Role
+from loongflow.agentsdk.message import (
+    ContentElement,
+    Message,
+    MimeType,
+    Role,
+    ToolCallElement,
+)
 from loongflow.agentsdk.models import LiteLLMModel
 from loongflow.agentsdk.token import SimpleTokenCounter
 from loongflow.agentsdk.tools import Toolkit
@@ -118,6 +125,8 @@ class MLPlannerAgent(Worker):
                 token_usage=eda_token_usage,
             )
         )
+        if context.metadata.get("eda_cache_info_path"):
+            agent.context.toolkit.unregister_tool("eda_tool")
         # register select_solution_for_ensemble tool
         agent.context.toolkit.register_tool(build_ensemble_tool(context))
         agent.context.toolkit.register_tool(build_strategic_analysis_tool(context))
@@ -155,6 +164,9 @@ class MLPlannerAgent(Worker):
 
         # we need to find eda, but it should not change frequently
         eda_info = utils.get_latest_eda_info(context)
+        if not eda_info:
+            self._seed_eda_cache(context)
+            eda_info = utils.get_latest_eda_info(context)
         render_context = {
             "task_description": context.task,
             "parent_solution": parent_json if parent_dict else "",
@@ -175,16 +187,16 @@ class MLPlannerAgent(Worker):
             initial_message,
         )
 
-        content = result.get_elements(ContentElement)
-        if not content or len(content) == 0 or not content[0].data:
+        plan_payload = self._extract_plan_payload(result)
+        if plan_payload is None:
             raise ValueError("No plan generated")
 
         try:
-            ml_plan = MLPlan.model_validate(content[0].data)
+            ml_plan = MLPlan.model_validate(plan_payload)
         except Exception as e:
             logger.error(
                 f"Trace ID: {context.trace_id}: MLPlanner: ml plan result validate error: {e}, "
-                f"raw response: {content[0].data}"
+                f"raw response: {plan_payload}"
             )
             ml_plan = MLPlan()
         logger.info(
@@ -223,6 +235,67 @@ class MLPlannerAgent(Worker):
             data=results,
             mime_type=MimeType.APPLICATION_JSON,
         )
+
+    @staticmethod
+    def _seed_eda_cache(context: Context) -> None:
+        """Seed a fresh workspace from an explicitly configured EDA cache."""
+
+        info_path = context.metadata.get("eda_cache_info_path")
+        if not info_path:
+            return
+        try:
+            eda_info = Path(info_path).expanduser().read_text(encoding="utf-8")
+            if not eda_info.strip():
+                raise ValueError("Configured EDA report is empty")
+            utils.write_latest_eda_info(context, eda_info)
+
+            code_path = context.metadata.get("eda_cache_code_path")
+            if code_path:
+                eda_code = Path(code_path).expanduser().read_text(encoding="utf-8")
+                if eda_code.strip():
+                    utils.write_latest_eda_code(context, eda_code)
+            logger.info("Seeded fresh workspace from EDA cache: %s", info_path)
+        except Exception as error:
+            logger.warning("Unable to seed configured EDA cache: %s", error)
+
+    @staticmethod
+    def _extract_plan_payload(message: Message) -> dict[str, Any] | None:
+        """Recover structured output from content or an unexecuted tool call."""
+
+        stage_keys = {
+            "load_data",
+            "get_splitter",
+            "preprocess",
+            "train_and_predict",
+            "ensemble",
+            "workflow",
+        }
+        for element in message.get_elements(ContentElement):
+            if (
+                isinstance(element.data, dict)
+                and stage_keys.intersection(element.data)
+            ):
+                return element.data
+        for element in message.get_elements(ToolCallElement):
+            arguments = element.arguments
+            if not isinstance(arguments, dict) or not arguments:
+                continue
+            for candidate in (
+                arguments,
+                arguments.get("plan"),
+                arguments.get("ml_plan"),
+            ):
+                if (
+                    not isinstance(candidate, dict)
+                    or not stage_keys.intersection(candidate)
+                ):
+                    continue
+                try:
+                    MLPlan.model_validate(candidate)
+                except Exception:
+                    continue
+                return candidate
+        return None
 
     def _init_model(self) -> LiteLLMModel:
         """Initialize or reuse the LLM model."""

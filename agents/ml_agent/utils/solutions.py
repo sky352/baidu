@@ -3,6 +3,8 @@
 This file define solution utils
 """
 
+from collections.abc import Mapping
+
 
 def simplify_solution(func, fields=None):
     """simply solution result"""
@@ -14,6 +16,8 @@ def simplify_solution(func, fields=None):
         data = func(*args, **kwargs)
         if not data:
             return []
+        if isinstance(data, Mapping):
+            data = [data]
 
         if not fields:
             # keep default fields

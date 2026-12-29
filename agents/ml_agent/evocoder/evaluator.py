@@ -25,6 +25,10 @@ class EvoCoderEvaluatorConfig:
 
     workspace_path: str = None
     timeout: int = 1800
+    task_data_path: str = None
+    selector_enabled: bool = False
+    selector_source_hash: str = ""
+    selector_policy_hash: str = ""
 
 
 class EvoCoderEvaluator(LoongFlowEvaluator, abc.ABC):
@@ -33,12 +37,33 @@ class EvoCoderEvaluator(LoongFlowEvaluator, abc.ABC):
     """
 
     def __init__(self, config: EvoCoderEvaluatorConfig):
+        self.evaluator_config = config
         cfg = EvaluatorConfig(
             workspace_path=config.workspace_path,
             timeout=config.timeout,
             evaluate_code=self._get_evaluate_code(),
         )
         super().__init__(cfg)
+
+    def _runtime_setup(self) -> str:
+        """Inject task-local imports and immutable selector fingerprints."""
+
+        task_data_path = self.evaluator_config.task_data_path
+        paths = [task_data_path] if task_data_path else []
+        environment = {
+            "FEATURE_SELECTOR_SOURCE_HASH": self.evaluator_config.selector_source_hash,
+            "FEATURE_SELECTOR_POLICY_HASH": self.evaluator_config.selector_policy_hash,
+        }
+        return (
+            f"RUNTIME_PYTHON_PATHS = {paths!r}\n"
+            "for runtime_path in RUNTIME_PYTHON_PATHS:\n"
+            "    if runtime_path and runtime_path not in sys.path:\n"
+            "        sys.path.append(runtime_path)\n"
+            f"RUNTIME_ENVIRONMENT = {environment!r}\n"
+            "for runtime_key, runtime_value in RUNTIME_ENVIRONMENT.items():\n"
+            "    if runtime_value:\n"
+            "        os.environ[runtime_key] = runtime_value\n"
+        )
 
     @abc.abstractmethod
     def _get_evaluate_code(self) -> str:
@@ -238,6 +263,8 @@ class EDAEvaluator(EvoCoderEvaluator):
         return f"""
 import os, re, sys, traceback
 
+{self._runtime_setup()}
+
 def evaluate(temp_dir):
     report = None
     try:
@@ -289,6 +316,9 @@ class LoadDataEvaluator(EvoCoderEvaluator):
     def _get_evaluate_code(self) -> str:
         return f"""
 import sys,traceback
+import os
+
+{self._runtime_setup()}
 
 {COMMON_UTILS}
 
@@ -371,6 +401,8 @@ class GetSplitterEvaluator(EvoCoderEvaluator):
     def _get_evaluate_code(self) -> str:
         return f"""
 import sys, traceback, numpy as np, pandas as pd
+import os
+{self._runtime_setup()}
 {COMMON_UTILS}
 
 def evaluate(temp_dir):
@@ -451,7 +483,9 @@ class PreprocessEvaluator(EvoCoderEvaluator):
 
     def _get_evaluate_code(self) -> str:
         return f"""
-import sys,traceback,copy,pandas as pd,numpy as np
+import os,sys,traceback,copy,pandas as pd,numpy as np
+
+{self._runtime_setup()}
 
 {COMMON_UTILS}
 
@@ -464,6 +498,24 @@ def evaluate(temp_dir):
             sys.path.insert(0, temp_dir)
 
         import load_data
+        selector_enabled = {self.evaluator_config.selector_enabled!r}
+        expected_source_hash = {self.evaluator_config.selector_source_hash!r}
+        expected_policy_hash = {self.evaluator_config.selector_policy_hash!r}
+        selector_fit_calls = []
+        if selector_enabled:
+            if 'feature_selector' in sys.modules:
+                del sys.modules['feature_selector']
+            import feature_selector
+            original_selector_fit = feature_selector.FrozenFeatureSelector.fit
+
+            def audited_selector_fit(selector_instance, X_fit):
+                selector_fit_calls.append({{
+                    "rows": get_len(X_fit),
+                    "columns": list(X_fit.columns) if hasattr(X_fit, "columns") else None,
+                }})
+                return original_selector_fit(selector_instance, X_fit)
+
+            feature_selector.FrozenFeatureSelector.fit = audited_selector_fit
         import preprocess
 
         X_train, y_train, X_test, test_ids = load_data.load_data(validation_mode=True)
@@ -525,8 +577,108 @@ def evaluate(temp_dir):
             if set(c_train) != set(c_test):
                 return {{"score": 0.0, "status": "validation_failed", "summary": "Train/Test column names set mismatch."}}
 
+        selector_artifacts = {{}}
+        if selector_enabled:
+            if len(selector_fit_calls) != 1:
+                return {{
+                    "score": 0.0,
+                    "status": "validation_failed",
+                    "summary": f"FrozenFeatureSelector.fit must be called exactly once; got {{len(selector_fit_calls)}}",
+                }}
+            if selector_fit_calls[0]["rows"] != get_len(X_train):
+                return {{
+                    "score": 0.0,
+                    "status": "validation_failed",
+                    "summary": "FrozenFeatureSelector.fit did not receive all fold-training rows.",
+                }}
+            for getter_name in ("get_selector_manifest", "get_feature_manifest"):
+                if not callable(getattr(preprocess, getter_name, None)):
+                    return {{
+                        "score": 0.0,
+                        "status": "validation_failed",
+                        "summary": f"preprocess module must implement {{getter_name}}().",
+                    }}
+
+            selector_manifest = preprocess.get_selector_manifest()
+            feature_manifest = preprocess.get_feature_manifest()
+            if not isinstance(selector_manifest, dict):
+                raise TypeError("get_selector_manifest() must return a dict")
+            if not isinstance(feature_manifest, dict):
+                raise TypeError("get_feature_manifest() must return a dict")
+            required_selector_fields = [
+                "manifest_version", "selector_version", "fit_rows",
+                "input_feature_count", "selected_feature_count",
+                "removed_feature_count", "selected_columns",
+                "removed_by_reason", "source_hash", "policy_hash",
+                "input_schema_hash", "selected_schema_hash",
+                "uses_labels", "transforms",
+            ]
+            missing_selector_fields = [
+                key for key in required_selector_fields if key not in selector_manifest
+            ]
+            if missing_selector_fields:
+                raise ValueError(
+                    f"Selector manifest missing fields: {{missing_selector_fields}}"
+                )
+            if selector_manifest["source_hash"] != expected_source_hash:
+                raise ValueError("Selector source hash does not match the approved source")
+            if selector_manifest["policy_hash"] != expected_policy_hash:
+                raise ValueError("Selector policy hash does not match the approved policy")
+            if selector_manifest["uses_labels"] is not False:
+                raise ValueError("Selector manifest must report uses_labels=False")
+            if int(selector_manifest["fit_rows"]) != get_len(X_train):
+                raise ValueError("Selector manifest fit_rows is not fold-training row count")
+            selected_columns = list(selector_manifest["selected_columns"])
+            if len(selected_columns) != int(selector_manifest["selected_feature_count"]):
+                raise ValueError("Selector selected-column accounting is inconsistent")
+            removed_by_reason = selector_manifest["removed_by_reason"]
+            if not isinstance(removed_by_reason, dict):
+                raise TypeError("removed_by_reason must be a dict of column lists")
+            removed_count = sum(len(columns) for columns in removed_by_reason.values())
+            if removed_count != int(selector_manifest["removed_feature_count"]):
+                raise ValueError("Selector removed-feature accounting is inconsistent")
+            if (
+                int(selector_manifest["input_feature_count"])
+                != len(selected_columns) + removed_count
+            ):
+                raise ValueError("Selector input-feature accounting is inconsistent")
+            transform_roles = {{
+                item.get("dataset_role")
+                for item in selector_manifest["transforms"]
+                if isinstance(item, dict)
+            }}
+            if not {{"fold_train", "validation", "test"}}.issubset(transform_roles):
+                raise ValueError(
+                    "Selector must transform fold_train, validation, and test datasets"
+                )
+            required_feature_fields = [
+                "manifest_version", "input_feature_names",
+                "generated_feature_names", "selected_feature_names",
+            ]
+            missing_feature_fields = [
+                key for key in required_feature_fields if key not in feature_manifest
+            ]
+            if missing_feature_fields:
+                raise ValueError(
+                    f"Feature manifest missing fields: {{missing_feature_fields}}"
+                )
+            if list(feature_manifest["selected_feature_names"]) != selected_columns:
+                raise ValueError(
+                    "Feature manifest selected_feature_names must match selector selected_columns"
+                )
+            if hasattr(X_train_out, "columns") and list(X_train_out.columns) != selected_columns:
+                raise ValueError(
+                    "Model-ready training columns must be the selector's selected columns"
+                )
+            selector_artifacts = {{
+                "selector_manifest": selector_manifest,
+                "feature_manifest": feature_manifest,
+                "selector_fit_calls": selector_fit_calls,
+            }}
+
         return {{"score": 1.0, "status": "success",
-                "summary": f"Preprocess valid. Shape: ({{get_len(X_train_out)}}, {{get_cols(X_train_out)}})"}}
+                "summary": f"Preprocess valid. Shape: ({{get_len(X_train_out)}}, {{get_cols(X_train_out)}})",
+                "artifacts": selector_artifacts}}
 
     except Exception as e:
         return {{
@@ -544,7 +696,9 @@ class TrainAndPredictEvaluator(EvoCoderEvaluator):
 
     def _get_evaluate_code(self) -> str:
         return f"""
-import numpy as np,sys,traceback
+import os,numpy as np,sys,traceback
+
+{self._runtime_setup()}
 
 {COMMON_UTILS}
 
@@ -636,6 +790,9 @@ class EnsembleEvaluator(EvoCoderEvaluator):
     def _get_evaluate_code(self) -> str:
         return f"""
 import sys, traceback, numpy as np, pandas as pd
+import os
+
+{self._runtime_setup()}
 
 {COMMON_UTILS}
 
@@ -731,7 +888,83 @@ class WorkflowEvaluator(EvoCoderEvaluator):
 
     def _get_evaluate_code(self) -> str:
         return f"""
-import os, sys, time, pandas as pd, traceback
+import json, os, sys, time, pandas as pd, traceback
+
+{self._runtime_setup()}
+
+SELECTOR_ENABLED = {self.evaluator_config.selector_enabled!r}
+EXPECTED_SELECTOR_SOURCE_HASH = {self.evaluator_config.selector_source_hash!r}
+EXPECTED_SELECTOR_POLICY_HASH = {self.evaluator_config.selector_policy_hash!r}
+
+
+def _manifest_from_record(record):
+    if not isinstance(record, dict):
+        raise TypeError("Each manifest record must be a dict")
+    manifest = record.get("manifest", record)
+    if not isinstance(manifest, dict):
+        raise TypeError("Manifest payload must be a dict")
+    return manifest
+
+
+def _validate_selector_manifest(manifest):
+    required = [
+        "manifest_version", "selector_version", "fit_rows",
+        "input_feature_count", "selected_feature_count",
+        "removed_feature_count", "selected_columns",
+        "removed_by_reason", "source_hash", "policy_hash",
+        "input_schema_hash", "selected_schema_hash",
+        "uses_labels", "transforms",
+    ]
+    missing = [key for key in required if key not in manifest]
+    if missing:
+        raise ValueError(f"Selector manifest missing fields: {{missing}}")
+    if manifest["source_hash"] != EXPECTED_SELECTOR_SOURCE_HASH:
+        raise ValueError("Selector manifest source hash mismatch")
+    if manifest["policy_hash"] != EXPECTED_SELECTOR_POLICY_HASH:
+        raise ValueError("Selector manifest policy hash mismatch")
+    if manifest["uses_labels"] is not False:
+        raise ValueError("Selector manifest must report uses_labels=False")
+    if int(manifest["fit_rows"]) <= 0:
+        raise ValueError("Selector manifest fit_rows must be positive")
+    selected = list(manifest["selected_columns"])
+    if len(selected) != int(manifest["selected_feature_count"]):
+        raise ValueError("Selector selected-feature accounting is inconsistent")
+    removed = manifest["removed_by_reason"]
+    if not isinstance(removed, dict):
+        raise TypeError("Selector removed_by_reason must be a dict")
+    removed_count = sum(len(columns) for columns in removed.values())
+    if removed_count != int(manifest["removed_feature_count"]):
+        raise ValueError("Selector removed-feature accounting is inconsistent")
+    if int(manifest["input_feature_count"]) != len(selected) + removed_count:
+        raise ValueError("Selector input-feature accounting is inconsistent")
+    roles = {{
+        item.get("dataset_role")
+        for item in manifest["transforms"]
+        if isinstance(item, dict)
+    }}
+    if not {{"fold_train", "validation", "test"}}.issubset(roles):
+        raise ValueError(
+            "Each selector manifest must audit fold_train, validation, and test transforms"
+        )
+    return selected
+
+
+def _validate_feature_manifest(manifest, selected_columns):
+    required = [
+        "manifest_version", "input_feature_names",
+        "generated_feature_names", "selected_feature_names",
+    ]
+    missing = [key for key in required if key not in manifest]
+    if missing:
+        raise ValueError(f"Feature manifest missing fields: {{missing}}")
+    for key in required[1:]:
+        if not isinstance(manifest[key], list):
+            raise TypeError(f"Feature manifest {{key}} must be a list")
+    if list(manifest["selected_feature_names"]) != selected_columns:
+        raise ValueError(
+            "Feature manifest selected_feature_names does not match selector"
+        )
+
 
 def evaluate(temp_dir):
     try:
@@ -765,6 +998,13 @@ def evaluate(temp_dir):
             "oof_coverage",
             "prediction_stats",
         ]
+        if SELECTOR_ENABLED:
+            REQUIRED_KEYS.extend([
+                "selector_manifests",
+                "feature_manifests",
+                "selector_manifest_path",
+                "feature_manifest_path",
+            ])
         missing_keys = [k for k in REQUIRED_KEYS if k not in result]
         if missing_keys:
             return {{
@@ -890,6 +1130,66 @@ def evaluate(temp_dir):
                     "oof_answer_columns": list(oof_answer_df.columns),
                 }}
             }}
+
+        if SELECTOR_ENABLED:
+            selector_manifests = result["selector_manifests"]
+            feature_manifests = result["feature_manifests"]
+            if not isinstance(selector_manifests, dict):
+                raise TypeError("selector_manifests must be a dict")
+            if not isinstance(feature_manifests, dict):
+                raise TypeError("feature_manifests must be a dict")
+            selector_folds = selector_manifests.get("folds")
+            feature_folds = feature_manifests.get("folds")
+            if not isinstance(selector_folds, list) or not selector_folds:
+                raise ValueError("selector_manifests.folds must be a non-empty list")
+            if not isinstance(feature_folds, list) or not feature_folds:
+                raise ValueError("feature_manifests.folds must be a non-empty list")
+            if len(selector_folds) != len(feature_folds):
+                raise ValueError("Selector and feature fold manifest counts differ")
+            if not isinstance(selector_manifests.get("final_refit"), dict):
+                raise ValueError("selector_manifests.final_refit is required")
+            if not isinstance(feature_manifests.get("final_refit"), dict):
+                raise ValueError("feature_manifests.final_refit is required")
+
+            for selector_record, feature_record in zip(selector_folds, feature_folds):
+                selector_manifest = _manifest_from_record(selector_record)
+                feature_manifest = _manifest_from_record(feature_record)
+                selected_columns = _validate_selector_manifest(selector_manifest)
+                _validate_feature_manifest(feature_manifest, selected_columns)
+
+            final_selector_manifest = _manifest_from_record(
+                selector_manifests["final_refit"]
+            )
+            final_feature_manifest = _manifest_from_record(
+                feature_manifests["final_refit"]
+            )
+            final_selected_columns = _validate_selector_manifest(
+                final_selector_manifest
+            )
+            _validate_feature_manifest(
+                final_feature_manifest, final_selected_columns
+            )
+
+            selector_manifest_path = result["selector_manifest_path"]
+            feature_manifest_path = result["feature_manifest_path"]
+            for manifest_path in (selector_manifest_path, feature_manifest_path):
+                if not os.path.isfile(manifest_path):
+                    raise FileNotFoundError(
+                        f"Manifest artifact not found: {{manifest_path}}"
+                    )
+            with open(selector_manifest_path, "r", encoding="utf-8") as handle:
+                persisted_selector_manifests = json.load(handle)
+            with open(feature_manifest_path, "r", encoding="utf-8") as handle:
+                persisted_feature_manifests = json.load(handle)
+            if persisted_selector_manifests != selector_manifests:
+                raise ValueError(
+                    "Persisted selector manifests differ from workflow result"
+                )
+            if persisted_feature_manifests != feature_manifests:
+                raise ValueError(
+                    "Persisted feature manifests differ from workflow result"
+                )
+
         # check prediction_stats structure
         prediction_stats = result["prediction_stats"]
         assert isinstance(prediction_stats, dict), "prediction_stats must be a dict."

@@ -581,6 +581,21 @@ File: get_splitter.py
 4. The TECHNICAL SPECIFICATION is your contract — implement every detail faithfully, no simplified substitutes or placeholders.
 5. When fixing errors, address the root cause — do not degrade quality to bypass the problem
 6. Use print() at appropriate points to track execution progress.
+{% if selector_enabled %}
+
+## IMMUTABLE FEATURE SELECTOR CONTRACT
+The executor injects two immutable modules into the candidate project:
+- `feature_selector.py`, exporting `FrozenFeatureSelector`
+- `feature_selection_policy.py`, exporting `FROZEN_POLICY`,
+  `FROZEN_SOURCE_HASH`, and `FROZEN_POLICY_HASH`
+
+Approved fingerprints:
+- selector source: `{{selector_source_hash}}`
+- selector policy: `{{selector_policy_hash}}`
+
+You MUST import and use those exact modules. Do not copy, replace, subclass,
+wrap, or alter the selector implementation or policy.
+{% endif %}
 """
     USER = """
 Implement the `preprocess` function to transform raw data into model-ready format.
@@ -656,12 +671,54 @@ def preprocess(
         - Test completeness: X_test_processed must cover all unique identifiers from X_test — no sample may be dropped.
         - Output must contain NO NaN or Infinity values
         - Do not attempt fallback handling that could mask issues affecting output quality — let errors propagate
+{% if selector_enabled %}
+        - Feature selection is mandatory and label-free:
+            * Build the complete engineered feature DataFrames first.
+            * Construct `FrozenFeatureSelector(policy=FROZEN_POLICY,
+              source_hash=FROZEN_SOURCE_HASH,
+              policy_hash=FROZEN_POLICY_HASH)`.
+            * Call `selector.fit(X_train_features)` exactly once. Never pass
+              `y_train` or any label-derived value to the selector.
+            * Transform train, validation, and test with the same fitted
+              instance and explicit roles `fold_train`, `validation`, `test`.
+            * Pass only the selected matrices downstream for imputation,
+              encoding, scaling, model training, and prediction.
+            * Fit every post-selection transformer on selected fold-training
+              rows only.
+        - The module MUST retain defensive copies of the latest selector and
+          feature manifests and implement:
+
+          `get_selector_manifest() -> dict`
+
+          `get_feature_manifest() -> dict`
+
+          `get_selector_manifest()` must return the exact selector manifest
+          after all three transforms. `get_feature_manifest()` must contain:
+            * `manifest_version`
+            * `input_feature_names`
+            * `generated_feature_names`
+            * `selected_feature_names`
+
+          `selected_feature_names` must exactly equal the selector manifest's
+          `selected_columns`. Both getters must fail before preprocess has run
+          and must return deep copies.
+{% endif %}
     \"\"\"
     # Step 1: Fit all transformations on training data only (avoid data leakage)
     # Step 2: Apply transformations to train, val, and test sets consistently
     # Step 3: Validate output format (no NaN/Inf, consistent structure)
     # Step 4: Return transformed data
     pass
+
+{% if selector_enabled %}
+def get_selector_manifest() -> dict:
+    \"\"\"Return a deep copy of the latest immutable selector manifest.\"\"\"
+    pass
+
+def get_feature_manifest() -> dict:
+    \"\"\"Return a deep copy of the latest generated-feature lineage.\"\"\"
+    pass
+{% endif %}
 </python_code>
 
 ## CRITICAL OUTPUT REQUIREMENT
@@ -1127,6 +1184,15 @@ File: ensemble.py
 6. The TECHNICAL SPECIFICATION is your contract — implement every detail faithfully, no simplified substitutes or placeholders.
 7. When fixing errors, address the root cause — do not degrade quality to bypass the problem
 8. Use print() at appropriate points to track execution progress.
+{% if selector_enabled %}
+9. The preprocess manifest getters are part of the immutable integration
+   contract. Capture them immediately after every fold preprocess call and
+   immediately after the final full-training refit; later calls overwrite the
+   module's "latest" state.
+10. Do not modify selector manifests or substitute inferred manifests.
+    Their approved hashes are `{{selector_source_hash}}` and
+    `{{selector_policy_hash}}`.
+{% endif %}
 """
     USER = """
 Please implement the Python code for the 'workflow' stage by integrating the functions provided in system prompt.
@@ -1177,6 +1243,12 @@ def workflow() -> dict:
               - 'oof_answer_file_path': Path to the OOF ground-truth file aligned with OOF rows
               - 'oof_coverage': Fraction of train rows covered by OOF predictions, value in [0.0, 1.0]
               - 'prediction_stats': Prediction distribution statistics (see format below)
+{% if selector_enabled %}
+              - 'selector_manifests': {"folds": [...], "final_refit": {...}}
+              - 'feature_manifests': {"folds": [...], "final_refit": {...}}
+              - 'selector_manifest_path': Path to selector_manifests JSON
+              - 'feature_manifest_path': Path to feature_manifests JSON
+{% endif %}
 
               Optional keys:
               - Additional task-specific metrics or file paths
@@ -1189,6 +1261,21 @@ def workflow() -> dict:
         - Return value must be JSON-serializable (primitive types, lists, dicts only)
         - Save any non-serializable objects (models, arrays, DataFrames) to files under `{{output_data_path}}`
         - Do not attempt fallback handling that could mask issues affecting output quality — let errors propagate
+{% if selector_enabled %}
+        - Import `get_selector_manifest` and `get_feature_manifest` from
+          preprocess.
+        - Immediately after each fold's preprocess call, append both getter
+          results to their fold lists. Add `fold_index` to an outer record;
+          do not mutate the returned manifest itself.
+        - Run one final preprocess call fitted on all training rows for the
+          final test prediction, then immediately capture both final-refit
+          manifests.
+        - Every selector manifest must report `uses_labels == False`,
+          `source_hash == "{{selector_source_hash}}"`, and
+          `policy_hash == "{{selector_policy_hash}}"`.
+        - Persist the complete aggregate objects as JSON files under
+          `{{output_data_path}}`; return both objects and both paths.
+{% endif %}
 
     prediction_stats Format:
         {
@@ -1231,6 +1318,18 @@ def workflow() -> dict:
             "oof": {"mean": float(xx), "std": float(xx), "min": float(xx), "max": float(xx)},
             "test": {"mean": float(xx), "std": float(xx), "min": float(xx), "max": float(xx)},
         },
+{% if selector_enabled %}
+        "selector_manifests": {
+            "folds": selector_fold_records,
+            "final_refit": final_selector_manifest,
+        },
+        "feature_manifests": {
+            "folds": feature_fold_records,
+            "final_refit": final_feature_manifest,
+        },
+        "selector_manifest_path": selector_manifest_path,
+        "feature_manifest_path": feature_manifest_path,
+{% endif %}
     }
     return output_info
 </python_code>

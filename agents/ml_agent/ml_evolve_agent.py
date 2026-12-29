@@ -54,7 +54,11 @@ class MLAgent(BasePESRunner):
         if "metadata" not in config["evolve"]:
             config["evolve"]["metadata"] = {}
 
-        config["evolve"]["metadata"]["task_data_path"] = args.task_data_path
+        configured_stage_path = config["evolve"]["metadata"].get(
+            "stage_task_data_path"
+        )
+        effective_task_data_path = configured_stage_path or args.task_data_path
+        config["evolve"]["metadata"]["task_data_path"] = effective_task_data_path
 
         # Load task description from description.md if not provided via CLI
         try:
@@ -73,6 +77,16 @@ class MLAgent(BasePESRunner):
         if not config["evolve"].get("task"):
             print("Error: Task description not provided", file=sys.stderr)
 
+        optimization_constraints = config["evolve"]["metadata"].get(
+            "optimization_constraints"
+        )
+        if optimization_constraints:
+            config["evolve"]["task"] = (
+                config["evolve"]["task"]
+                + "\n\n## Runtime optimization constraints\n\n"
+                + str(optimization_constraints).strip()
+            )
+
         # Add hardware and environment metadata
         hardware_context = system.get_hardware_context()
         config["evolve"]["metadata"]["hardware_info"] = hardware_context.get(
@@ -85,7 +99,7 @@ class MLAgent(BasePESRunner):
             "gpu_count", 0
         )
         config["evolve"]["metadata"]["task_dir_structure"] = (
-            system.get_directory_structure(args.task_data_path)
+            system.get_directory_structure(effective_task_data_path)
         )
 
         return config
